@@ -18,7 +18,9 @@ export const routes: Routes = [
     },
     {
         path: 'about',
-        loadComponent: () => inject(BrandingService).isLumen()
+        loadComponent: () => inject(BrandingService).isNana()
+          ? import('./features/nana/nana-about/nana-about.component').then(m => m.NanaAboutComponent)
+          : inject(BrandingService).isLumen()
           ? import('./features/lumen/lumen-about/lumen-about.component').then(m => m.LumenAboutComponent)
           : inject(BrandingService).isNoli()
           ? import('./features/about/about.component').then(m => m.AboutComponent)

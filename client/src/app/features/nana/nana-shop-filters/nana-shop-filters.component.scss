@@ -1,0 +1,232 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+  color: var(--nana-ink);
+}
+button,
+input,
+select {
+  font-family: var(--font-body);
+  color: inherit;
+}
+app-noli-icon {
+  width: 16px;
+  height: 16px;
+}
+
+// One calm line: categories on the left, search and the filter switch on the right.
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+}
+.types {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+}
+.types::-webkit-scrollbar {
+  display: none;
+}
+.types button {
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.types button:hover {
+  color: var(--nana-ink);
+}
+.types button.active {
+  background: var(--nana-soft);
+  color: var(--nana-ink);
+}
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--nana-soft);
+  color: var(--color-text-tertiary);
+  transition: background 0.2s;
+}
+.search:focus-within {
+  background: var(--nana-soft-strong);
+  color: var(--nana-ink);
+}
+.search input {
+  width: 140px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 13px;
+}
+.search input::placeholder {
+  color: var(--color-text-tertiary);
+}
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+.more:hover,
+.more.open {
+  background: var(--nana-soft);
+  color: var(--nana-ink);
+}
+
+// Panel blends into the page: a faint wash instead of a framed box.
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px 32px;
+  padding: 18px 20px;
+  border-radius: var(--nana-radius-lg);
+  background: var(--nana-soft);
+  animation: panel-in 0.25s ease;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.label {
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+}
+.price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-tertiary);
+}
+.price input,
+.field select {
+  height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-bg-primary) 75%, transparent);
+  font-size: 13px;
+  outline: 0;
+}
+.price input {
+  width: 96px;
+}
+.price input:focus,
+.field select:focus {
+  background: var(--color-bg-primary);
+}
+.soft-toggle {
+  height: 36px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-bg-primary) 75%, transparent);
+  font-size: 13px;
+  cursor: pointer;
+}
+.soft-toggle.active {
+  background: var(--nana-ink);
+  color: var(--color-bg-primary);
+}
+
+// Active filters: small soft pills that remove themselves on click.
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 10px 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--nana-soft);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.chip:hover {
+  background: var(--nana-soft-strong);
+}
+.chip app-noli-icon {
+  width: 12px;
+  height: 12px;
+  opacity: 0.6;
+}
+.clear {
+  height: 30px;
+  padding: 0 8px;
+  border: 0;
+  background: none;
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.clear:hover {
+  color: var(--nana-ink);
+}
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@media (max-width: 767px) {
+  .toolbar {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  .tools {
+    justify-content: space-between;
+  }
+  .search {
+    flex: 1;
+  }
+  .search input {
+    width: 100%;
+  }
+  .panel {
+    padding: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel {
+    animation: none;
+  }
+}

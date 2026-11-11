@@ -79,14 +79,8 @@ app-noli-icon {
   position: relative;
   aspect-ratio: 4 / 5;
   overflow: hidden;
+  border-radius: var(--nana-radius-lg);
   background: var(--nana-card);
-  border: 1px solid var(--nana-card-edge);
-  box-shadow: var(--nana-card-shadow);
-  transition: box-shadow 0.4s ease, transform 0.4s ease;
-}
-.piece:hover {
-  box-shadow: var(--nana-card-shadow-hover);
-  transform: translateY(-2px);
 }
 .piece.placeholder {
   animation: nana-breathe 1.6s ease-in-out infinite alternate;
@@ -114,8 +108,9 @@ app-noli-icon {
   gap: 8px;
   min-height: 38px;
   padding: 0 16px;
-  border: 1px solid color-mix(in srgb, var(--nana-ink) 14%, transparent);
-  background: color-mix(in srgb, var(--color-bg-primary) 62%, transparent);
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-bg-primary) 66%, transparent);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   color: var(--nana-ink);
@@ -158,14 +153,11 @@ app-noli-icon {
   display: flex;
   align-items: center;
   gap: 18px;
-  padding: 20px 24px;
-  background: var(--nana-card);
-  border: 1px solid var(--nana-card-edge);
-  box-shadow: var(--nana-card-shadow);
+  padding: 12px 4px;
 }
 .benefit app-noli-icon {
-  width: 34px;
-  height: 34px;
+  width: 30px;
+  height: 30px;
   color: var(--nana-brown);
 }
 .benefit h2 {
@@ -189,6 +181,7 @@ app-noli-icon {
 }
 .packaging img {
   display: block;
+  border-radius: var(--nana-radius-lg);
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
@@ -245,7 +238,7 @@ app-noli-icon {
     grid-template-columns: 1fr;
   }
   .benefit {
-    padding: 16px 18px;
+    padding: 8px 4px;
   }
   .packaging {
     grid-template-columns: 1fr 1fr;

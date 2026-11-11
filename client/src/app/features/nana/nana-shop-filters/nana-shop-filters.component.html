@@ -1,0 +1,67 @@
+<div class="toolbar">
+  <nav class="types" [attr.aria-label]="'NANA.CATEGORIES' | translate">
+    <button type="button" [class.active]="!activeTypes().length" [attr.aria-pressed]="!activeTypes().length" (click)="showAll()">
+      {{ 'NANA.ALL' | translate }}
+    </button>
+    @for (type of types(); track type) {
+      <button type="button" [class.active]="isActive(type)" [attr.aria-pressed]="isActive(type)" (click)="toggleType(type)">
+        {{ type | catalogText }}
+      </button>
+    }
+  </nav>
+  <div class="tools">
+    <label class="search">
+      <app-noli-icon name="search" />
+      <span class="sr-only">{{ 'NANA.SEARCH' | translate }}</span>
+      <input #searchInput type="search" [value]="search()" [placeholder]="'NANA.SEARCH' | translate"
+        (keydown.enter)="applySearch(searchInput.value)" (search)="applySearch(searchInput.value)" (blur)="searchInput.value !== search() && applySearch(searchInput.value)" />
+    </label>
+    <button type="button" class="more" [class.open]="panelOpen()" (click)="panelOpen.set(!panelOpen())"
+      [attr.aria-expanded]="panelOpen()" aria-controls="nana-filter-panel">
+      <app-noli-icon name="filter" />
+      <span>{{ 'NANA.FILTER' | translate }}</span>
+    </button>
+  </div>
+</div>
+
+@if (panelOpen()) {
+  <div id="nana-filter-panel" class="panel">
+    <div class="field">
+      <span class="label">{{ 'NANA.PRICE' | translate }}</span>
+      <div class="price">
+        <input #minInput type="number" min="0" inputmode="decimal" [value]="minPrice()" [placeholder]="'NANA.FROM' | translate"
+          [attr.aria-label]="('NANA.PRICE' | translate) + ' ' + ('NANA.FROM' | translate)" (change)="applyPrice(minInput.value, maxInput.value)" />
+        <span aria-hidden="true">–</span>
+        <input #maxInput type="number" min="0" inputmode="decimal" [value]="maxPrice()" [placeholder]="'NANA.TO' | translate"
+          [attr.aria-label]="('NANA.PRICE' | translate) + ' ' + ('NANA.TO' | translate)" (change)="applyPrice(minInput.value, maxInput.value)" />
+      </div>
+    </div>
+    @if (sortOptions().length) {
+      <label class="field">
+        <span class="label">{{ 'NANA.SORT' | translate }}</span>
+        <select #sortSelect (change)="applySort(sortSelect.value)">
+          @for (option of sortOptions(); track option.label; let i = $index) {
+            <option [value]="i" [selected]="i === sortIndex()">{{ option.label | translate }}</option>
+          }
+        </select>
+      </label>
+    }
+    @if (hasActiveDiscounts() || discountedOnly()) {
+      <button type="button" class="soft-toggle" [class.active]="discountedOnly()" [attr.aria-pressed]="discountedOnly()" (click)="toggleDiscounted()">
+        {{ 'NANA.ON_SALE' | translate }}
+      </button>
+    }
+  </div>
+}
+
+@if (chips().length) {
+  <div class="chips">
+    @for (chip of chips(); track chip.label) {
+      <button type="button" class="chip" (click)="remove(chip)" [attr.aria-label]="'NANA.REMOVE_FILTER' | translate: { name: chip.label }">
+        {{ chip.label | catalogText }}
+        <app-noli-icon name="close" />
+      </button>
+    }
+    <button type="button" class="clear" (click)="clearAll()">{{ 'NANA.CLEAR_ALL' | translate }}</button>
+  </div>
+}

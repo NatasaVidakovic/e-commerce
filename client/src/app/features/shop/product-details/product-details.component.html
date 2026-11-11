@@ -52,6 +52,10 @@
           <!-- Product Info -->
           <div class="pd-info">
 
+            <!-- Nana shows the category as a quiet link above the name. -->
+            @if (branding.isNana() && (product.productType?.name || product.type)) {
+              <a class="nana-pd-type" routerLink="/shop" [queryParams]="{ type: product.productType?.name || product.type }">{{ (product.productType?.name || product.type) | catalogText }}</a>
+            }
             <!-- Name -->
             <h1 class="pd-name">{{ (product.name) | catalogText }}</h1>
 

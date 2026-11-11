@@ -1,7 +1,7 @@
 import { inject } from '@angular/core';
 import { BrandingService } from '../../core/services/branding.service';
-import { Component, OnInit, ViewChild, OnDestroy, signal } from '@angular/core';
-import { NoliIconComponent } from '../../shared/components/noli-icon/noli-icon.component';
+import { Component, OnInit, ViewChild, OnDestroy } from '@angular/core';
+import { NanaShopFiltersComponent } from '../nana/nana-shop-filters/nana-shop-filters.component';
 import { loadNanaCatalog, NANA_CATALOG_FILTERS } from '../nana/nana-catalog';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ShopService } from '../../core/services/shop.service';
@@ -37,14 +37,13 @@ export interface ActiveFilterChip {
     DynamicFilterBarComponent,
     MatIcon,
     MatProgressSpinnerModule,
-    NoliIconComponent
+    NanaShopFiltersComponent
   ],
   templateUrl: './shop.component.html',
   styleUrls: ['./shop.component.scss']
 })
 export class ShopComponent implements OnInit, OnDestroy {
   readonly branding = inject(BrandingService);
-  readonly filtersOpen = signal(false);
   @ViewChild(DynamicFilterBarComponent) filterBar?: DynamicFilterBarComponent;
   private routeSubscription?: Subscription;
   private updatingUrl = false;

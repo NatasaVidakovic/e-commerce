@@ -1972,6 +1972,19 @@
     "BENEFIT_GIFT": "Spremno za poklon",
     "BENEFIT_GIFT_TEXT": "Upakovano u bijelo, uz karticu.",
     "BENEFIT_SECURE": "Sigurno plaćanje",
-    "BENEFIT_SECURE_TEXT": "Jednostavno i bezbjedno."
+    "BENEFIT_SECURE_TEXT": "Jednostavno i bezbjedno.",
+    "CATEGORIES": "Kategorije",
+    "ALL": "Sve",
+    "SEARCH": "Pretraga",
+    "PRICE": "Cijena",
+    "FROM": "od",
+    "TO": "do",
+    "SORT": "Redoslijed",
+    "ON_SALE": "Na akciji",
+    "REMOVE_FILTER": "Ukloni filter {{name}}",
+    "CLEAR_ALL": "Očisti sve",
+    "ABOUT_TITLE": "O Nani",
+    "ABOUT_TEXT_1": "Nana je mali studio skulpturalnih predmeta za dom: lampe, vaze i tihi komadi u mekoj bijeloj.",
+    "ABOUT_TEXT_2": "Biramo forme koje nježno drže svjetlo i svaki komad pažljivo pakujemo prije nego što krene do tebe."
   }
 }

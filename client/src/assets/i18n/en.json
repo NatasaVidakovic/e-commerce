@@ -1972,6 +1972,19 @@
     "BENEFIT_GIFT": "Gift ready",
     "BENEFIT_GIFT_TEXT": "Wrapped in white, with a card.",
     "BENEFIT_SECURE": "Secure checkout",
-    "BENEFIT_SECURE_TEXT": "Safe, simple payment."
+    "BENEFIT_SECURE_TEXT": "Safe, simple payment.",
+    "CATEGORIES": "Categories",
+    "ALL": "All",
+    "SEARCH": "Search",
+    "PRICE": "Price",
+    "FROM": "from",
+    "TO": "to",
+    "SORT": "Order",
+    "ON_SALE": "On sale",
+    "REMOVE_FILTER": "Remove filter {{name}}",
+    "CLEAR_ALL": "Clear all",
+    "ABOUT_TITLE": "About Nana",
+    "ABOUT_TEXT_1": "Nana is a small studio for sculptural home objects: lamps, vases and quiet pieces in soft white.",
+    "ABOUT_TEXT_2": "We choose forms that hold light gently, and wrap every piece with care before it travels to you."
   }
 }

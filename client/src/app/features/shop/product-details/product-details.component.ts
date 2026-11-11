@@ -2,6 +2,8 @@ import { BrandingService } from '../../../core/services/branding.service';
 import { CatalogTextPipe } from '../../../shared/pipes/catalog-text-pipe';
 import { Component, inject, OnInit, OnDestroy, HostListener, signal } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
+import { isNanaPiece, NANA_CATALOG_FILTERS } from '../../nana/nana-catalog';
+import { BaseDataViewModelRequest } from '../../../shared/models/dynamic-filtering';
 import { Subject } from 'rxjs';
 import { takeUntil } from 'rxjs/operators';
 import { ShopService } from '../../../core/services/shop.service';
@@ -153,7 +155,7 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
   }
 
   loadSuggestedProducts(product: Product) {
-    const request = {
+    const request: BaseDataViewModelRequest = {
       currentPage: 1,
       pageSize: 5,
       column: 'Name',
@@ -171,10 +173,11 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
         multipleValues: false
       }]] : []
     };
+    if (this.branding.isNana()) request.filters = [...request.filters, ...NANA_CATALOG_FILTERS];
     this.shopService.filterProducts(request).subscribe({
       next: response => {
         this.suggestedProducts = (response.data || [])
-          .filter(p => p.id !== product.id)
+          .filter(p => p.id !== product.id && (!this.branding.isNana() || isNanaPiece(p)))
           .slice(0, 4);
       },
       error: () => {}
