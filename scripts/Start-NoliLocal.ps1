@@ -22,6 +22,7 @@ $env:ASPNETCORE_ENVIRONMENT = 'Development'
 $env:ConnectionStrings__DefaultConnection = "Server=$SqlServer;Database=$Database;Trusted_Connection=True;TrustServerCertificate=True"
 $env:ConnectionStrings__Redis = 'localhost:6381,abortConnect=false'
 $env:NoliDemo__SeedCatalog = 'true'
+$env:NanaDemo__SeedCatalog = 'true'
 $env:UseMockPaymentService = 'true'
 $env:ImageStorage__Provider = 'local'
 $env:REDIS_CACHING = 'false'

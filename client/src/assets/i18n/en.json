@@ -1942,5 +1942,36 @@
       "GOLDEN_DETAILS": "Golden details",
       "GOLDEN_DETAILS_ALT": "Gold necklaces with blue stone and crescent pendants"
     }
+  },
+  "NANA": {
+    "THEME_DESCRIPTION": "Quiet white, warm taupe and square lines. Sculptural home objects with Playfair and Montserrat.",
+    "PAGE_TITLE": "Nana | Sculptural Home Objects",
+    "HOME": "Nana, home",
+    "SHOP": "Shop",
+    "STORY": "Our story",
+    "ACCOUNT": "Account",
+    "ALL_OBJECTS": "All objects",
+    "HERO_TITLE": "Sculptural Home Objects",
+    "HERO_TITLE_1": "Sculptural",
+    "HERO_TITLE_2": "Home Objects",
+    "HERO_ALT": "White ribbed mushroom lamp glowing beside a wavy vase with white blossoms and stacked books",
+    "SHOP_NOW": "Shop now",
+    "LOAD_ERROR": "The collection could not be loaded right now.",
+    "PACKAGING_EYEBROW": "Packaging",
+    "PACK_BOX_ALT": "Closed white gift box with the Nana logo",
+    "PACK_OPEN_ALT": "Open white box with a ribbed vase in tissue paper and a Nana card",
+    "PACK_BAG_ALT": "White shopping bag with the Nana logo",
+    "SHOP_TITLE": "All objects",
+    "ACCOUNT_NOTE": "New to Nana?",
+    "FILTER": "Filter",
+    "ADD": "Add to bag",
+    "SOLD_OUT": "Sold out",
+    "BENEFITS": "Why Nana",
+    "BENEFIT_DELIVERY": "Home delivery",
+    "BENEFIT_DELIVERY_TEXT": "Carefully sent to your door.",
+    "BENEFIT_GIFT": "Gift ready",
+    "BENEFIT_GIFT_TEXT": "Wrapped in white, with a card.",
+    "BENEFIT_SECURE": "Secure checkout",
+    "BENEFIT_SECURE_TEXT": "Safe, simple payment."
   }
 }

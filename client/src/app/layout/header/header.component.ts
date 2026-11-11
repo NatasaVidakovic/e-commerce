@@ -43,7 +43,7 @@ export class HeaderComponent implements OnInit {
 
   logoSrc = computed(() => {
     const config = this.themeService.themeConfig();
-    return config.logoUrl || (this.branding.isLumen() ? '/brand/lumen/favicon.svg' : this.branding.isNoli() ? '/brand/noli-mascot.png' : '/images/logo.png');
+    return config.logoUrl || (this.branding.isNana() ? '/brand/nana/favicon.svg' : this.branding.isLumen() ? '/brand/lumen/favicon.svg' : this.branding.isNoli() ? '/brand/noli-mascot.png' : '/images/logo.png');
   });
 
   private router = inject(Router);
@@ -76,6 +76,7 @@ export class HeaderComponent implements OnInit {
   private updatePageTitle(): void {
     if (this.branding.isNoli()) document.title = this.translate.instant('NOLI.PAGE_TITLE');
     if (this.branding.isLumen()) document.title = this.translate.instant('LUMEN.PAGE_TITLE');
+    if (this.branding.isNana()) document.title = this.translate.instant('NANA.PAGE_TITLE');
   }
 
   toggleMobileMenu() {

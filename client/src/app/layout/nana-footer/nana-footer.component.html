@@ -1,0 +1,28 @@
+<footer class="nana-footer">
+  <div class="footer-top">
+    <a routerLink="/" class="footer-brand" [attr.aria-label]="'NANA.HOME' | translate"><app-nana-logo /></a>
+  </div>
+  <div class="footer-links">
+    <div>
+      <span class="nana-eyebrow">{{ 'NANA.SHOP' | translate }}</span>
+      <a routerLink="/shop">{{ 'NANA.ALL_OBJECTS' | translate }}</a>
+      <a routerLink="/favourites">{{ 'NAVIGATION.FAVOURITES' | translate }}</a>
+      <a routerLink="/cart">{{ 'NAVIGATION.CART' | translate }}</a>
+    </div>
+    <div>
+      <span class="nana-eyebrow">Nana</span>
+      <a routerLink="/about">{{ 'NANA.STORY' | translate }}</a>
+      @for (link of config().socialMediaLinks; track link.platform) {
+        <a [href]="link.url" target="_blank" rel="noopener noreferrer">{{ link.platform }}</a>
+      }
+    </div>
+    <div>
+      <span class="nana-eyebrow">{{ 'NANA.ACCOUNT' | translate }}</span>
+      <a routerLink="/account/login">{{ 'NAVIGATION.LOG_IN' | translate }}</a>
+      <a routerLink="/orders">{{ 'NAVIGATION.ORDERS' | translate }}</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© {{ currentYear }} Nana. {{ 'FOOTER.ALL_RIGHTS' | translate }}</span>
+  </div>
+</footer>

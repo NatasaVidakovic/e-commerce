@@ -49,4 +49,15 @@ describe('Optional Noli branding', () => {
     expect(doc.querySelector('link[rel="stylesheet"]')?.getAttribute('href')).toContain('Fraunces');
     expect(doc.head.innerHTML).not.toContain('noli-mascot');
   });
+  it('enables Nana with Playfair/Montserrat, its own favicon and isolated theme storage', () => {
+    const {doc, service} = create('nana');
+    expect(service.isNana()).toBeTrue();
+    expect(service.isLumen()).toBeFalse();
+    expect(service.usesStudioLayout()).toBeTrue();
+    expect(service.storageKey).toBe('nana-theme-config');
+    expect(doc.title).toContain('Nana');
+    expect(doc.documentElement.dataset['brand']).toBe('nana');
+    expect(doc.querySelector('link[rel="icon"]')?.getAttribute('href')).toBe('/brand/nana/favicon.svg');
+    expect(doc.querySelector('link[rel="stylesheet"]')?.getAttribute('href')).toContain('Playfair+Display');
+  });
 });

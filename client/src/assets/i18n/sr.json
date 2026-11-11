@@ -1942,5 +1942,36 @@
       "GOLDEN_DETAILS": "Zlatni detalji",
       "GOLDEN_DETAILS_ALT": "Zlatne ogrlice s privjescima plavog kamena i polumjeseca"
     }
+  },
+  "NANA": {
+    "THEME_DESCRIPTION": "Tiha bijela, topla bež i ravne linije. Skulpturalni predmeti za dom uz Playfair i Montserrat.",
+    "PAGE_TITLE": "Nana | Skulpturalni predmeti za dom",
+    "HOME": "Nana, početna",
+    "SHOP": "Prodavnica",
+    "STORY": "Naša priča",
+    "ACCOUNT": "Nalog",
+    "ALL_OBJECTS": "Svi predmeti",
+    "HERO_TITLE": "Skulpturalni predmeti za dom",
+    "HERO_TITLE_1": "Skulpturalni",
+    "HERO_TITLE_2": "predmeti za dom",
+    "HERO_ALT": "Bijela rebrasta lampa u obliku pečurke svijetli pored talasaste vaze s bijelim cvjetovima i naslaganih knjiga",
+    "SHOP_NOW": "Kupi sada",
+    "LOAD_ERROR": "Kolekciju trenutno nije moguće učitati.",
+    "PACKAGING_EYEBROW": "Pakovanje",
+    "PACK_BOX_ALT": "Zatvorena bijela poklon kutija s Nana logom",
+    "PACK_OPEN_ALT": "Otvorena bijela kutija s rebrastom vazom u svilenom papiru i Nana karticom",
+    "PACK_BAG_ALT": "Bijela kesa s Nana logom",
+    "SHOP_TITLE": "Svi predmeti",
+    "ACCOUNT_NOTE": "Prvi put u Nani?",
+    "FILTER": "Filter",
+    "ADD": "U korpu",
+    "SOLD_OUT": "Rasprodato",
+    "BENEFITS": "Zašto Nana",
+    "BENEFIT_DELIVERY": "Dostava na adresu",
+    "BENEFIT_DELIVERY_TEXT": "Pažljivo poslano do tvojih vrata.",
+    "BENEFIT_GIFT": "Spremno za poklon",
+    "BENEFIT_GIFT_TEXT": "Upakovano u bijelo, uz karticu.",
+    "BENEFIT_SECURE": "Sigurno plaćanje",
+    "BENEFIT_SECURE_TEXT": "Jednostavno i bezbjedno."
   }
 }

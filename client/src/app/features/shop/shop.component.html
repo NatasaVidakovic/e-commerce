@@ -1,9 +1,17 @@
 <div class="shop-container">
   @if (branding.isNoli()) {   <section class="noli-shop-intro"><img src="/brand/noli-mascot.png" alt="Noli" width="68" height="68"><span>{{ 'NOLI.LITTLE_WORLD' | translate }}</span><h1>{{ 'NOLI.SHOP_TITLE' | translate }}</h1><p>{{ 'NOLI.SHOP_TEXT' | translate }}</p></section> }
+  @if (branding.isNana()) { <section class="nana-page-intro"><h1>{{ 'NANA.SHOP_TITLE' | translate }}</h1><span class="nana-rule" aria-hidden="true"></span></section> }
   @if (branding.isLumen()) { <section class="lumen-shop-intro"><span class="lumen-eyebrow">LUMEN STUDIO</span><h1>{{ 'LUMEN.SHOP_TITLE' | translate }}</h1><p>{{ 'LUMEN.SHOP_NOTE' | translate }}</p></section> }
 
-  <!-- Filter Bar - Full Width -->
+  <!-- Filter Bar - Full Width (collapsed behind a quiet toggle in Nana) -->
   @if (filterDefinitions.length > 0) {
+    @if (branding.isNana()) {
+      <button type="button" class="nana-filter-toggle" (click)="filtersOpen.set(!filtersOpen())"
+        [attr.aria-expanded]="filtersOpen()" aria-controls="shop-filters">
+        <app-noli-icon name="filter" />{{ 'NANA.FILTER' | translate }}<app-noli-icon [name]="filtersOpen() ? 'minus' : 'plus'" />
+      </button>
+    }
+    <div id="shop-filters" class="filter-wrap" [class.nana-filters-closed]="branding.isNana() && !filtersOpen()">
     <app-dynamic-filter-bar
       [filterDefinitions]="filterDefinitions"
       [sortOptions]="sortOptions"
@@ -18,6 +26,7 @@
       (rawValuesChanged)="onRawValuesChanged($event)"
       (viewLayoutChange)="toggleViewLayout($event)">
     </app-dynamic-filter-bar>
+    </div>
   }
 
   <!-- Quick discount filter toggle -->

@@ -1,0 +1,256 @@
+:host {
+  display: block;
+  color: var(--nana-ink);
+}
+h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  color: var(--nana-ink);
+}
+app-noli-icon {
+  width: 16px;
+  height: 16px;
+}
+
+// Hero
+.nana-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+  align-items: center;
+  min-height: min(76svh, 660px);
+  padding-top: var(--nana-header-height);
+}
+.hero-copy {
+  padding: clamp(32px, 5vw, 72px) clamp(20px, 5vw, 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+.hero-copy h1 {
+  font-style: italic;
+  font-size: clamp(38px, 4.8vw, 70px);
+  line-height: 1.08;
+}
+.hero-copy p {
+  max-width: 360px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--color-text-secondary);
+}
+.hero-media {
+  align-self: stretch;
+  position: relative;
+  overflow: hidden;
+  min-height: 360px;
+}
+.hero-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 40% 50%;
+  mix-blend-mode: multiply;
+  mask-image: linear-gradient(90deg, transparent 0, #000 24%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24%);
+}
+.nana-hero.text-only {
+  grid-template-columns: 1fr;
+  min-height: 0;
+  text-align: center;
+}
+.nana-hero.text-only .hero-copy {
+  align-items: center;
+  margin: 0 auto;
+  padding-block: clamp(64px, 10vw, 120px);
+}
+
+// Gallery: image first, nothing else but a soft add-to-bag button.
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(6px, 1vw, 14px);
+  padding: clamp(24px, 4vw, 56px) clamp(12px, 3vw, 48px) 0;
+}
+.piece {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--nana-card);
+  border: 1px solid var(--nana-card-edge);
+  box-shadow: var(--nana-card-shadow);
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+.piece:hover {
+  box-shadow: var(--nana-card-shadow-hover);
+  transform: translateY(-2px);
+}
+.piece.placeholder {
+  animation: nana-breathe 1.6s ease-in-out infinite alternate;
+}
+.piece-image,
+.piece-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.piece-image img {
+  object-fit: cover;
+  mix-blend-mode: multiply;
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.4s;
+}
+.piece:hover .piece-image img {
+  transform: scale(1.035);
+}
+.piece-add {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 16px;
+  border: 1px solid color-mix(in srgb, var(--nana-ink) 14%, transparent);
+  background: color-mix(in srgb, var(--color-bg-primary) 62%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: var(--nana-ink);
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+  opacity: 0;
+  transform: translate(-50%, 6px);
+  transition: opacity 0.3s, transform 0.3s, background 0.2s;
+}
+.piece:hover .piece-add,
+.piece:focus-within .piece-add {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.piece-add:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-bg-primary) 85%, transparent);
+}
+.piece-add:disabled {
+  cursor: default;
+  color: var(--color-text-tertiary);
+}
+// Touch screens have no hover, so the button stays visible there.
+@media (hover: none) {
+  .piece-add {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.2vw, 16px);
+  padding: clamp(40px, 6vw, 80px) clamp(12px, 3vw, 48px) 0;
+}
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  background: var(--nana-card);
+  border: 1px solid var(--nana-card-edge);
+  box-shadow: var(--nana-card-shadow);
+}
+.benefit app-noli-icon {
+  width: 34px;
+  height: 34px;
+  color: var(--nana-brown);
+}
+.benefit h2 {
+  margin: 0 0 2px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--nana-ink);
+}
+.benefit p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+}
+.packaging {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(6px, 1vw, 14px);
+  padding: clamp(48px, 7vw, 96px) clamp(12px, 3vw, 48px) 0;
+}
+.packaging img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.collection-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 48px 16px 0;
+  color: var(--color-text-secondary);
+}
+@keyframes nana-breathe {
+  to {
+    opacity: 0.55;
+  }
+}
+
+@media (max-width: 1023px) {
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .nana-hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .hero-media {
+    order: -1;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+  .hero-media img {
+    mask-image: linear-gradient(180deg, #000 78%, transparent);
+    -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent);
+  }
+  .hero-copy {
+    align-items: center;
+    text-align: center;
+    padding-top: 8px;
+    gap: 22px;
+  }
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .piece-add {
+    bottom: 8px;
+    min-height: 34px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+  .benefits {
+    grid-template-columns: 1fr;
+  }
+  .benefit {
+    padding: 16px 18px;
+  }
+  .packaging {
+    grid-template-columns: 1fr 1fr;
+  }
+  .packaging img:first-child {
+    grid-column: 1 / -1;
+  }
+}

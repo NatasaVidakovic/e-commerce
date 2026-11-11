@@ -12,9 +12,10 @@ import { AccountService } from '../../../core/services/account.service';
 import { TranslatePipe } from '@ngx-translate/core';
 import { switchMap } from 'rxjs';
 import { LumenLogoComponent } from '../../../shared/components/lumen-logo/lumen-logo.component';
+import { NanaLogoComponent } from '../../../shared/components/nana-logo/nana-logo.component';
 @Component({
   selector: 'app-login',
-  imports: [LumenLogoComponent, CommonModule, ReactiveFormsModule, MatCard, MatFormField, MatInput, MatButton, MatIconButton, MatLabel, MatSuffix, MatIcon, RouterLink, TranslatePipe],
+  imports: [LumenLogoComponent, NanaLogoComponent, CommonModule, ReactiveFormsModule, MatCard, MatFormField, MatInput, MatButton, MatIconButton, MatLabel, MatSuffix, MatIcon, RouterLink, TranslatePipe],
   templateUrl: './login.component.html',
   styleUrl: './login.component.scss'
 })

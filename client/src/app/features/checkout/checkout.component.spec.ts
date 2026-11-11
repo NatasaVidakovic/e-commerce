@@ -39,7 +39,7 @@ describe('Base and Lumen checkout configuration', () => {
   for (const paymentMethods of ['stripe', 'cash', 'both'] as const) {
     it(`honours the administrator's ${paymentMethods} setting in ${brand}`, async () => {
       TestBed.configureTestingModule({providers: [
-        {provide: BrandingService, useValue: {isNoli: () => false, isLumen: () => brand === 'lumen'}},
+        {provide: BrandingService, useValue: {isNoli: () => false, isLumen: () => brand === 'lumen', usesStudioLayout: () => brand !== 'default'}},
         {provide: AccountService, useValue: {currentUser: () => ({email: 'buyer@test.com'})}},
         {provide: SiteConfigService, useValue: {siteConfig: () => ({paymentMethods, allowedCountries: []})}},
         {provide: CartService, useValue: {}}, {provide: OrderService, useValue: {}},

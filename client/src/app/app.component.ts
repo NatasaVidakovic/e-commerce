@@ -14,10 +14,12 @@ import { catchError, of } from 'rxjs';
 import { NoliToTopComponent } from './shared/components/noli-to-top/noli-to-top.component';
 import { LumenHeaderComponent } from './layout/lumen-header/lumen-header.component';
 import { LumenFooterComponent } from './layout/lumen-footer/lumen-footer.component';
+import { NanaHeaderComponent } from './layout/nana-header/nana-header.component';
+import { NanaFooterComponent } from './layout/nana-footer/nana-footer.component';
 
 @Component({
   selector: 'app-root',
-  imports: [BaseHeaderComponent, BaseFooterComponent, HeaderComponent, FooterComponent, LumenHeaderComponent, LumenFooterComponent, RouterOutlet, NoliToTopComponent],
+  imports: [BaseHeaderComponent, BaseFooterComponent, HeaderComponent, FooterComponent, LumenHeaderComponent, LumenFooterComponent, NanaHeaderComponent, NanaFooterComponent, RouterOutlet, NoliToTopComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })

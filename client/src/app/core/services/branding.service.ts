@@ -1,7 +1,7 @@
 import { DOCUMENT } from '@angular/common';
 import { computed, inject, Injectable, signal } from '@angular/core';
 
-export type StorefrontBrand = 'default' | 'noli' | 'lumen';
+export type StorefrontBrand = 'default' | 'noli' | 'lumen' | 'nana';
 
 @Injectable({
   providedIn: 'root',
@@ -12,6 +12,7 @@ export class BrandingService {
   readonly activeBrand = this.brand.asReadonly();
   readonly isNoli = computed(() => this.brand() === 'noli');
   readonly isLumen = computed(() => this.brand() === 'lumen');
+  readonly isNana = computed(() => this.brand() === 'nana');
   readonly usesStudioLayout = computed(() => this.brand() !== 'default');
 
   get storageKey(): string {
@@ -24,10 +25,21 @@ export class BrandingService {
 
   // Loaded from the server before constructing theme-dependent services.
   initialize(brand: unknown): void {
-    this.brand.set(brand === 'noli' || brand === 'lumen' ? brand : 'default');
+    this.brand.set(brand === 'noli' || brand === 'lumen' || brand === 'nana' ? brand : 'default');
     this.document.documentElement.dataset['brand'] = this.activeBrand();
     if (this.usesStudioLayout()) this.document.documentElement.dataset['studio'] = '';
     else delete this.document.documentElement.dataset['studio'];
+    if (this.isNana()) {
+      this.document.title = 'Nana | Sculptural Home Objects';
+      const icon = this.document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+      if (icon) { icon.href = '/brand/nana/favicon.svg'; icon.type = 'image/svg+xml'; }
+      this.setMeta('name="description"', 'Nana. Skulpturalni predmeti za dom: lampe, vaze, dekoracije i svijećnjaci u bijelom.');
+      this.setMeta('property="og:title"', this.document.title);
+      this.setMeta('property="og:description"', 'Sculptural home objects in quiet white.');
+      this.addStylesheet('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap');
+      this.addStylesheet('https://fonts.googleapis.com/icon?family=Material+Icons+Outlined');
+      return;
+    }
     if (this.isLumen()) {
       this.document.title = 'LUMEN | Candles & Jewellery';
       const icon = this.document.querySelector<HTMLLinkElement>('link[rel="icon"]');

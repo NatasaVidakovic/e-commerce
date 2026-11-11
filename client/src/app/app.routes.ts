@@ -8,7 +8,9 @@ import { notAdminGuard } from './core/guards/not-admin.guard';
 export const routes: Routes = [
     {
         path: '',
-        loadComponent: () => inject(BrandingService).isLumen()
+        loadComponent: () => inject(BrandingService).isNana()
+          ? import('./features/nana/nana-home/nana-home.component').then(m => m.NanaHomeComponent)
+          : inject(BrandingService).isLumen()
           ? import('./features/lumen/lumen-home/lumen-home.component').then(m => m.LumenHomeComponent)
           : inject(BrandingService).isNoli()
           ? import('./features/home/home.component').then(m => m.HomeComponent)

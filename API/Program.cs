@@ -506,6 +506,10 @@ try
             {
                 await NoliCatalogSeed.SeedAsync(context);
             }
+            if (builder.Configuration.GetValue<bool>("NanaDemo:SeedCatalog"))
+            {
+                await NanaCatalogSeed.SeedAsync(context);
+            }
             logger.LogInformation("Database setup completed successfully.");
         }
         catch (SqlException ex) when (ex.Number == 1801) // Database already exists

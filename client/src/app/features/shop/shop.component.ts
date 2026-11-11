@@ -1,6 +1,8 @@
 import { inject } from '@angular/core';
 import { BrandingService } from '../../core/services/branding.service';
-import { Component, OnInit, ViewChild, OnDestroy } from '@angular/core';
+import { Component, OnInit, ViewChild, OnDestroy, signal } from '@angular/core';
+import { NoliIconComponent } from '../../shared/components/noli-icon/noli-icon.component';
+import { loadNanaCatalog, NANA_CATALOG_FILTERS } from '../nana/nana-catalog';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ShopService } from '../../core/services/shop.service';
 import { FavouritesService } from '../../core/services/favourites.service';
@@ -34,13 +36,15 @@ export interface ActiveFilterChip {
     TranslateModule,
     DynamicFilterBarComponent,
     MatIcon,
-    MatProgressSpinnerModule
+    MatProgressSpinnerModule,
+    NoliIconComponent
   ],
   templateUrl: './shop.component.html',
   styleUrls: ['./shop.component.scss']
 })
 export class ShopComponent implements OnInit, OnDestroy {
   readonly branding = inject(BrandingService);
+  readonly filtersOpen = signal(false);
   @ViewChild(DynamicFilterBarComponent) filterBar?: DynamicFilterBarComponent;
   private routeSubscription?: Subscription;
   private updatingUrl = false;
@@ -220,11 +224,13 @@ export class ShopComponent implements OnInit, OnDestroy {
       types: this.shopService.fetchTypes(),
       discounts: this.discountService.getActiveDiscountsSummary().pipe(
         catchError(() => of([]))
-      )
+      ),
+      // Nana offers filter options only for the pieces it shows.
+      nana: this.branding.isNana() ? loadNanaCatalog(this.shopService, 200).pipe(catchError(() => of(null))) : of(null)
     }).subscribe({
-      next: ({ brands, types, discounts }) => {
-        this.brands = brands;
-        this.types = types;
+      next: ({ brands, types, discounts, nana }) => {
+        this.brands = nana?.brands ?? brands;
+        this.types = nana?.types ?? types;
         this.hasActiveDiscounts = discounts?.some(d => d.productCount > 0) ?? false;
         this.initializeFilterDefinitions();
         this.loadFavourites();
@@ -272,7 +278,7 @@ export class ShopComponent implements OnInit, OnDestroy {
   loadProducts() {
     this.loading = true;
     this.shopService.filterProducts({
-      filters: this.lastFilters,
+      filters: this.branding.isNana() ? [...this.lastFilters, ...NANA_CATALOG_FILTERS] : this.lastFilters,
       currentPage: this.pageNumber,
       pageSize: this.pageSize,
       column: this.lastSort.column,

@@ -832,6 +832,16 @@ export class ReportsTabComponent implements OnInit, OnDestroy {
 
   /* ── Currency formatting ── */
   .currency { font-weight: 600; color: #1e293b; }
+${this.branding.isNana() ? `
+  body { color: #3e332c; background: #ffffff; }
+  .doc-header { border-color: #6b5a4e; }
+  .brand-icon, th { background: #6b5a4e; color: #ffffff; border-radius: 0; }
+  .brand-name { color: #6b5a4e; font-family: 'Playfair Display', Georgia, serif; }
+  .brand-sub, .summary-title, .table-title, .metric-label { color: #8a7a6e; }
+  .metric-value, .report-info h2 { color: #3e332c; }
+  .metric-card, tr.alt td { background: #f8f6f3; border-radius: 0; }
+  .metric-card, .print-footer, tbody tr:last-child td { border-color: #e0d5cd; }
+` : ''}
 ${this.branding.isLumen() ? `
   body { color: #173c29; background: #faf9f4; }
   .doc-header { border-color: #1f4a34; }
@@ -852,7 +862,7 @@ ${this.branding.isLumen() ? `
     <div class="brand">
       <div class="brand-icon">♡</div>
       <div>
-        <div class="brand-name">${this.branding.isLumen() ? 'LUMEN' : this.branding.isNoli() ? 'noli' : 'Web Shop'}</div>
+        <div class="brand-name">${this.branding.isNana() ? 'Nana' : this.branding.isLumen() ? 'LUMEN' : this.branding.isNoli() ? 'noli' : 'Web Shop'}</div>
         <div class="brand-sub">${esc(this.translate.instant('NAVIGATION.REPORTS'))} (${currentCurrency.code})</div>
       </div>
     </div>

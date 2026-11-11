@@ -1,0 +1,67 @@
+<section class="nana-hero" [class.text-only]="!showHeroImage()">
+  <div class="hero-copy">
+    @if (heroTitle()) {
+      <h1>{{ heroTitle() }}</h1>
+    } @else {
+      <h1>{{ 'NANA.HERO_TITLE_1' | translate }}<br />{{ 'NANA.HERO_TITLE_2' | translate }}</h1>
+    }
+    @if (heroSubtitle()) {
+      <p>{{ heroSubtitle() }}</p>
+    }
+    <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
+  </div>
+  @if (showHeroImage()) {
+    <div class="hero-media">
+      <img [src]="heroImage()" [alt]="'NANA.HERO_ALT' | translate" fetchpriority="high" />
+    </div>
+  }
+</section>
+
+<section class="gallery" [attr.aria-label]="'NANA.ALL_OBJECTS' | translate">
+  @for (product of collectionProducts; track product.id) {
+    <article class="piece">
+      <a class="piece-image" [routerLink]="['/shop', product.id]" [attr.aria-label]="product.name" [title]="product.name">
+        <img [src]="product.pictureUrl" [alt]="product.name" loading="lazy" />
+      </a>
+      @if (!account.isAdmin()) {
+        <button type="button" class="piece-add" (click)="addToBag(product)"
+          [disabled]="isAdding(product.id) || product.quantityInStock === 0" [attr.aria-busy]="isAdding(product.id)"
+          [attr.aria-label]="'NOLI.ADD_PRODUCT' | translate: { name: product.name }">
+          <app-noli-icon name="bag" />
+          <span>{{ (product.quantityInStock === 0 ? 'NANA.SOLD_OUT' : 'NANA.ADD') | translate }}</span>
+        </button>
+      }
+    </article>
+  }
+</section>
+
+@if (collectionLoading && !collectionProducts.length) {
+  <div class="gallery" aria-hidden="true">
+    @for (i of [1, 2, 3, 4]; track i) { <div class="piece placeholder"></div> }
+  </div>
+}
+
+@if (collectionError) {
+  <div class="collection-status" role="alert">
+    <p>{{ 'NANA.LOAD_ERROR' | translate }}</p>
+    <button type="button" class="nana-button" (click)="loadCollection()">{{ 'NOLI.RETRY' | translate }}</button>
+  </div>
+}
+
+<section class="benefits" [attr.aria-label]="'NANA.BENEFITS' | translate">
+  @for (benefit of benefits; track benefit.icon) {
+    <div class="benefit">
+      <app-noli-icon [name]="benefit.icon" />
+      <div>
+        <h2>{{ benefit.title | translate }}</h2>
+        <p>{{ benefit.text | translate }}</p>
+      </div>
+    </div>
+  }
+</section>
+
+<section class="packaging" [attr.aria-label]="'NANA.PACKAGING_EYEBROW' | translate">
+  @for (item of packaging; track item.image) {
+    <img [src]="item.image" [alt]="item.alt | translate" loading="lazy" />
+  }
+</section>

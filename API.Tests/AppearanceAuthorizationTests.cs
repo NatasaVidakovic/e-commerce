@@ -63,6 +63,7 @@ public class AppearanceAuthorizationTests : IAsyncLifetime
     [InlineData("default")]
     [InlineData("noli")]
     [InlineData("lumen")]
+    [InlineData("nana")]
     public async Task Update_AsAdmin_PersistsChoiceForAnonymousVisitors(string brand)
     {
         client.DefaultRequestHeaders.Add("X-Test-Role", "Admin");
@@ -82,6 +83,7 @@ public class AppearanceAuthorizationTests : IAsyncLifetime
     [InlineData("blue")]
     [InlineData("NOLI")]
     [InlineData("LUMEN")]
+    [InlineData("NANA")]
     [InlineData(" noli ")]
     public async Task Update_WithInvalidBrand_RejectsRequestWithoutChangingSetting(string? brand)
     {
