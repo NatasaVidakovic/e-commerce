@@ -1,198 +1,243 @@
 :host {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  margin-bottom: 20px;
-  color: var(--nana-ink);
+  // The host steps aside so the toolbar can stick within the whole shop column, not just this element.
+  display: contents;
 }
 button,
 input,
-select {
+select,
+fieldset,
+legend {
   font-family: var(--font-body);
   color: inherit;
 }
 app-noli-icon {
   width: 16px;
   height: 16px;
+  flex-shrink: 0;
 }
 
-// One calm line: categories on the left, search and the filter switch on the right.
+// ---------------------------------------------------------------------------
+// Toolbar: sticky under the header on the same soft translucent material.
+// ---------------------------------------------------------------------------
 .toolbar {
+  position: sticky;
+  top: var(--nana-header-height, 64px);
+  z-index: 20;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px 24px;
+  gap: 12px 24px;
+  margin: 0 calc(-1 * var(--nana-gutter)) clamp(20px, 2.4vw, 32px);
+  padding: 10px var(--nana-gutter);
+  background: var(--nana-material-thick);
+  backdrop-filter: var(--nana-blur);
+  -webkit-backdrop-filter: var(--nana-blur);
+  color: var(--nana-ink);
 }
+
+// Categories: quiet text pills; the chosen one sits on the soft wash.
 .types {
   display: flex;
-  gap: 4px;
+  gap: 2px;
+  min-width: 0;
   overflow-x: auto;
   scrollbar-width: none;
-  min-width: 0;
 }
 .types::-webkit-scrollbar {
   display: none;
 }
 .types button {
   flex-shrink: 0;
-  min-height: 36px;
+  height: var(--nana-target);
   padding: 0 14px;
   border: 0;
   border-radius: 999px;
   background: transparent;
-  font-size: 13px;
-  color: var(--color-text-tertiary);
+  font-size: var(--nana-text-subhead);
+  color: var(--color-text-secondary);
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition: color 0.2s var(--nana-ease), background 0.25s var(--nana-ease);
 }
 .types button:hover {
   color: var(--nana-ink);
+  background: var(--nana-soft);
 }
 .types button.active {
-  background: var(--nana-soft);
   color: var(--nana-ink);
+  font-weight: 500;
+  background: var(--nana-soft-strong);
 }
+
 .tools {
   display: flex;
   align-items: center;
   gap: 8px;
   flex-shrink: 0;
 }
-.search {
-  display: flex;
+
+// ---------------------------------------------------------------------------
+// One control style for search, price, sort, sale and filter: a soft pill like the
+// add-to-bag buttons. Hover and focus deepen the wash; focus adds a soft ring.
+// ---------------------------------------------------------------------------
+.control {
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  height: 36px;
-  padding: 0 14px;
+  height: var(--nana-target);
+  padding: 0 16px;
+  border: 0;
   border-radius: 999px;
   background: var(--nana-soft);
-  color: var(--color-text-tertiary);
-  transition: background 0.2s;
+  font-size: var(--nana-text-subhead);
+  line-height: 1;
+  color: var(--color-text-secondary);
+  outline: 0;
+  cursor: pointer;
+  transition: background 0.25s var(--nana-ease), color 0.2s var(--nana-ease), box-shadow 0.25s var(--nana-ease);
 }
-.search:focus-within {
+.control:hover,
+.control.active {
   background: var(--nana-soft-strong);
   color: var(--nana-ink);
 }
-.search input {
-  width: 140px;
+.control.active {
+  font-weight: 500;
+}
+.control:focus-within,
+.control:focus-visible {
+  background: var(--nana-soft-strong);
+  color: var(--nana-ink);
+  box-shadow: 0 0 0 3px var(--nana-focus);
+}
+.control :is(input, select) {
+  height: 100%;
   border: 0;
   outline: 0;
   background: transparent;
-  font-size: 13px;
-}
-.search input::placeholder {
-  color: var(--color-text-tertiary);
-}
-.more {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  height: 36px;
-  padding: 0 14px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  font-size: 13px;
-  color: var(--color-text-secondary);
-  cursor: pointer;
-}
-.more:hover,
-.more.open {
-  background: var(--nana-soft);
+  font-size: inherit;
   color: var(--nana-ink);
 }
-
-// Panel blends into the page: a faint wash instead of a framed box.
-.panel {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  gap: 16px 32px;
-  padding: 18px 20px;
-  border-radius: var(--nana-radius-lg);
-  background: var(--nana-soft);
-  animation: panel-in 0.25s ease;
-}
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-.label {
-  font-size: 12px;
+.control input::placeholder,
+input.control::placeholder {
   color: var(--color-text-tertiary);
 }
+
+.search {
+  justify-content: flex-start;
+  width: 200px;
+  cursor: text;
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+}
+.search input::-webkit-search-cancel-button {
+  display: none;
+}
+.clear-search {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-right: -6px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+}
+.clear-search app-noli-icon {
+  width: 12px;
+  height: 12px;
+}
+.clear-search:hover {
+  color: var(--nana-ink);
+  background: var(--nana-soft);
+}
+
+.sort {
+  padding-right: 12px;
+}
+.sort select {
+  max-width: 150px;
+  padding-right: 4px;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+
 .price {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: var(--color-text-tertiary);
 }
-.price input,
-.field select {
-  height: 36px;
-  padding: 0 14px;
-  border: 0;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--color-bg-primary) 75%, transparent);
-  font-size: 13px;
-  outline: 0;
-}
-.price input {
-  width: 96px;
-}
-.price input:focus,
-.field select:focus {
-  background: var(--color-bg-primary);
-}
-.soft-toggle {
-  height: 36px;
+input.control {
+  width: 104px;
   padding: 0 16px;
-  border: 0;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--color-bg-primary) 75%, transparent);
-  font-size: 13px;
-  cursor: pointer;
+  color: var(--nana-ink);
+  cursor: text;
+  -moz-appearance: textfield;
 }
-.soft-toggle.active {
-  background: var(--nana-ink);
-  color: var(--color-bg-primary);
+input.control::-webkit-inner-spin-button,
+input.control::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
-// Active filters: small soft pills that remove themselves on click.
+// Filter button with a small count of active filters.
+.count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--nana-ink);
+  color: var(--color-bg-primary);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+// ---------------------------------------------------------------------------
+// Active filter chips under the toolbar.
+// ---------------------------------------------------------------------------
 .chips {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
+  margin: -8px 0 24px;
 }
 .chip {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   height: 30px;
-  padding: 0 10px 0 14px;
+  padding: 0 10px 0 12px;
   border: 0;
   border-radius: 999px;
   background: var(--nana-soft);
-  font-size: 12px;
+  font-size: var(--nana-text-footnote);
+  color: var(--nana-ink);
   cursor: pointer;
-  transition: background 0.2s;
+  animation: fade-in 0.25s var(--nana-ease-out);
+  transition: background 0.2s var(--nana-ease);
 }
 .chip:hover {
   background: var(--nana-soft-strong);
 }
 .chip app-noli-icon {
-  width: 12px;
-  height: 12px;
+  width: 11px;
+  height: 11px;
   opacity: 0.6;
 }
 .clear {
   height: 30px;
-  padding: 0 8px;
+  padding: 0 4px;
   border: 0;
   background: none;
-  font-size: 12px;
+  font-size: var(--nana-text-footnote);
   color: var(--color-text-tertiary);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -201,32 +246,246 @@ app-noli-icon {
 .clear:hover {
   color: var(--nana-ink);
 }
-@keyframes panel-in {
+
+// ---------------------------------------------------------------------------
+// Filter sheet (phones: from the bottom; tablets: from the right).
+// ---------------------------------------------------------------------------
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: color-mix(in srgb, var(--nana-ink) 18%, transparent);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  animation: fade-in 0.3s var(--nana-ease-out);
+}
+.sheet {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 201;
+  display: flex;
+  flex-direction: column;
+  max-height: min(86svh, 720px);
+  border-radius: 24px 24px 0 0;
+  // Nearly opaque so the filters stay readable; the blur still hints at the page behind.
+  background: color-mix(in srgb, var(--color-bg-primary) 96%, transparent);
+  backdrop-filter: var(--nana-blur);
+  -webkit-backdrop-filter: var(--nana-blur);
+  box-shadow: 0 -12px 48px #3d332c1f;
+  color: var(--nana-ink);
+  animation: sheet-up 0.4s var(--nana-ease-out);
+}
+// Grab handle, as on native sheets.
+.sheet::before {
+  content: "";
+  align-self: center;
+  width: 36px;
+  height: 4px;
+  margin-top: 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--nana-ink) 18%, transparent);
+}
+.sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 20px 4px 24px;
+}
+.sheet-head h2 {
+  margin: 0;
+  font-size: var(--nana-text-title3);
+  font-weight: var(--nana-display-weight);
+}
+.sheet-close {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+}
+.sheet-close:hover {
+  background: var(--nana-soft);
+}
+.sheet-close app-noli-icon {
+  width: 18px;
+  height: 18px;
+}
+.sheet-body {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 24px 16px;
+}
+.group {
+  min-inline-size: 0; // fieldsets default to min-content and would push the price fields off-screen
+  margin: 0;
+  padding: 12px 0 16px;
+  border: 0;
+}
+.group legend {
+  float: left;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 0;
+  font-size: var(--nana-text-footnote);
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+}
+.pills {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.group .price {
+  clear: both;
+}
+.group .price input.control {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+}
+.sheet-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 24px calc(16px + env(safe-area-inset-bottom));
+}
+.sheet-foot .link {
+  height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  font-size: var(--nana-text-subhead);
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.sheet-foot .link:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.sheet-foot .primary {
+  flex: 1;
+  max-width: 260px;
+  height: 48px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--nana-ink);
+  color: var(--color-bg-primary);
+  font-size: var(--nana-text-callout);
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s var(--nana-ease);
+}
+.sheet-foot .primary:hover {
+  opacity: 0.9;
+}
+
+@keyframes sheet-up {
   from {
-    opacity: 0;
-    transform: translateY(-4px);
+    transform: translateY(100%);
   }
 }
-@media (max-width: 767px) {
-  .toolbar {
-    flex-direction: column-reverse;
-    align-items: stretch;
+@keyframes sheet-left {
+  from {
+    transform: translateX(100%);
   }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Responsive switch.
+// ---------------------------------------------------------------------------
+.wide-only {
+  display: none !important;
+}
+
+// Phones and tablets: search fills the row, the Filter button sits at its end.
+@media (max-width: 1279px) {
   .tools {
-    justify-content: space-between;
+    flex: 1;
+    min-width: 0;
   }
   .search {
     flex: 1;
+    width: auto;
+    min-width: 0;
   }
-  .search input {
-    width: 100%;
+  .more {
+    flex-shrink: 0;
   }
-  .panel {
-    padding: 16px;
+}
+
+// Tablets: the sheet slides in from the right as a side panel.
+@media (min-width: 768px) and (max-width: 1279px) {
+  .sheet {
+    inset: 0 0 0 auto;
+    width: min(420px, 90vw);
+    max-height: none;
+    border-radius: 24px 0 0 24px;
+    box-shadow: -12px 0 48px #3d332c1f;
+    animation-name: sheet-left;
+  }
+  .sheet::before {
+    display: none;
+  }
+  .sheet-head {
+    padding-top: 20px;
+  }
+}
+
+// Wide screens: all categories remain visible above the search and price controls.
+@media (min-width: 1280px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding-block: 14px;
+  }
+  .types {
+    flex-wrap: wrap;
+    overflow: visible;
+    gap: 4px;
+  }
+  .tools {
+    justify-content: flex-end;
+  }
+  .search {
+    flex: 1;
+    max-width: 360px;
+  }
+  .narrow-only {
+    display: none !important;
+  }
+  .types.wide-only,
+  .price.wide-only {
+    display: flex !important;
+  }
+  .control.wide-only {
+    display: inline-flex !important;
+  }
+}
+
+@media (pointer: coarse) {
+  .chip,
+  .clear {
+    height: 40px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .panel {
+  .chip,
+  .sheet,
+  .sheet-backdrop {
     animation: none;
   }
 }

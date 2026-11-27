@@ -3,7 +3,7 @@ import { HttpBackend, HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { firstValueFrom, Observable } from 'rxjs';
 import { environment } from '../../../environments/environment';
-import { BrandingService, StorefrontBrand } from './branding.service';
+import { BrandingService, DEFAULT_STOREFRONT_BRAND, StorefrontBrand } from './branding.service';
 
 export interface StorefrontAppearance {
   brand: StorefrontBrand;
@@ -25,7 +25,7 @@ export class StorefrontAppearanceService {
       const appearance = await firstValueFrom(this.startupHttp.get<StorefrontAppearance>(this.url));
       this.branding.initialize(appearance.brand);
     } catch {
-      this.branding.initialize('default');
+      this.branding.initialize(DEFAULT_STOREFRONT_BRAND);
     }
   }
 

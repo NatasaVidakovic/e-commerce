@@ -25,7 +25,9 @@ public class ProductMapping : BaseMapping<ProductDto, Product>
             Rating = product.Reviews != null && product.Reviews.Any()
                 ? (float)Math.Round(product.Reviews.Average(r => (double)(r.Rating ?? 0)), 2)
                 : 0,
-            ReviewsCount = product.Reviews?.Count ?? 0
+            ReviewsCount = product.Reviews?.Count ?? 0,
+            IsPersonalizable = product.IsPersonalizable,
+            ColorOptions = product.GetColorOptions()
         };
 
         // Find active discounts and calculate actual discount amounts

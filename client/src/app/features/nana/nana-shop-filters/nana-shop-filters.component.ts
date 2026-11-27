@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, computed, inject, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, Injector, afterNextRender, computed, inject, input, signal } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Params, Router } from '@angular/router';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
@@ -9,7 +10,8 @@ import { CurrencyService } from '../../../core/services/currency.service';
 interface Chip { label: string; remove: Params; }
 
 /**
- * Quiet shop toolbar for Nana. The shop already reads search, type, price, sort and discount
+ * Quiet shop toolbar for Nana. Wide screens show one line (categories, live search, price, sort);
+ * phones and tablets show search plus a Filter button that opens a standard filter sheet. The shop already reads search, type, price, sort and discount
  * from the URL, so this toolbar only rewrites query parameters and the shop reloads itself.
  */
 @Component({
@@ -30,6 +32,9 @@ export class NanaShopFiltersComponent {
   readonly hasActiveDiscounts = input(false);
 
   readonly panelOpen = signal(false);
+  private searchTimer?: ReturnType<typeof setTimeout>;
+  private readonly doc = inject(DOCUMENT);
+  private readonly injector = inject(Injector);
   private readonly params = toSignal(this.route.queryParams, { initialValue: this.route.snapshot.queryParams });
 
   readonly activeTypes = computed(() => String(this.params()['type'] ?? '').split(',').filter(Boolean));
@@ -45,7 +50,6 @@ export class NanaShopFiltersComponent {
       label: type,
       remove: { type: this.activeTypes().filter(t => t !== type).join(',') || null },
     }));
-    if (this.search()) chips.push({ label: `“${this.search()}”`, remove: { search: null } });
     const min = this.minPrice(), max = this.maxPrice();
     if (min !== '' || max !== '') {
       const format = (v: unknown) => this.currency.formatCurrency(Number(v));
@@ -61,6 +65,37 @@ export class NanaShopFiltersComponent {
     return chips;
   });
 
+  /** Number of active filters, shown on the Filter button. */
+  readonly activeCount = computed(() => this.chips().length);
+
+  constructor() {
+    inject(DestroyRef).onDestroy(() => {
+      clearTimeout(this.searchTimer);
+      this.doc.documentElement.classList.remove('nana-sheet-open');
+    });
+  }
+
+  openSheet(): void {
+    this.panelOpen.set(true);
+    this.doc.documentElement.classList.add('nana-sheet-open');
+    afterNextRender(() => this.doc.querySelector<HTMLElement>('#nana-filter-sheet .sheet-close')?.focus(), { injector: this.injector });
+  }
+
+  closeSheet(): void {
+    this.panelOpen.set(false);
+    this.doc.documentElement.classList.remove('nana-sheet-open');
+    this.doc.querySelector<HTMLElement>('app-nana-shop-filters .more')?.focus();
+  }
+
+  // Results follow the typing: a short pause batches keystrokes, and the URL is replaced, not stacked.
+  onSearchInput(value: string): void {
+    clearTimeout(this.searchTimer);
+    this.searchTimer = setTimeout(() => {
+      const search = value.trim() || null;
+      if ((search ?? '') !== this.search()) this.update({ search }, true);
+    }, 250);
+  }
+
   isActive(type: string): boolean {
     return this.activeTypes().includes(type);
   }
@@ -72,10 +107,6 @@ export class NanaShopFiltersComponent {
 
   showAll(): void {
     this.update({ type: null });
-  }
-
-  applySearch(value: string): void {
-    this.update({ search: value.trim() || null });
   }
 
   applyPrice(min: string, max: string): void {
@@ -98,7 +129,7 @@ export class NanaShopFiltersComponent {
     this.update({ type: null, search: null, minPrice: null, maxPrice: null, discountedOnly: null, discountId: null, discountName: null });
   }
 
-  private update(changes: Params): void {
-    this.router.navigate([], { relativeTo: this.route, queryParams: { ...changes, page: null }, queryParamsHandling: 'merge' });
+  private update(changes: Params, replaceUrl = false): void {
+    this.router.navigate([], { relativeTo: this.route, queryParams: { ...changes, page: null }, queryParamsHandling: 'merge', replaceUrl });
   }
 }

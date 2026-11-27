@@ -10,6 +10,9 @@ public class AppearanceController(ISiteSettingsService siteSettingsService) : Ba
 {
     private const string BrandSettingKey = "StorefrontBrand";
 
+    /// <summary>Nana (the 3D printed home decor store) is shown until an administrator picks another appearance.</summary>
+    public const string DefaultBrand = "nana";
+
     // The storefront needs the selected appearance before rendering, including for guests.
     [AllowAnonymous]
     [HttpGet]
@@ -17,7 +20,7 @@ public class AppearanceController(ISiteSettingsService siteSettingsService) : Ba
     public async Task<ActionResult<StorefrontAppearanceDto>> Get()
     {
         var brand = await siteSettingsService.GetValueAsync(BrandSettingKey);
-        return Ok(new StorefrontAppearanceDto { Brand = brand is "noli" or "lumen" or "nana" ? brand : "default" });
+        return Ok(new StorefrontAppearanceDto { Brand = brand is "default" or "noli" or "lumen" or "nana" ? brand : DefaultBrand });
     }
 
     [Authorize(Roles = "Admin")]

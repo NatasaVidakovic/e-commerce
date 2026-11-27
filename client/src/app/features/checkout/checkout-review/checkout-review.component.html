@@ -36,13 +36,20 @@
   <div class="border-b" style="border-color: var(--color-border-primary);">
     <table class="w-full text-center">
       <tbody class="divide-y" style="border-color: var(--color-border-primary);">
-        @for (item of cartService.cart()?.items; track item.productId) {
+        @for (item of cartService.cart()?.items; track item.productId + (item.personalization ?? "") + (item.color ?? "")) {
         <tr>
           <td class="py-4">
             <div class="flex items-center gap-4">
               <img src="{{item.pictureUrl}}" alt="{{ 'COMMON.PRODUCT_IMAGE' | translate }}"
                   class="w-10 h-10">
-              <span style="color: var(--color-text-primary);">{{ (item.productName) | catalogText }}</span>
+              <span style="color: var(--color-text-primary);">{{ (item.productName) | catalogText }}
+                @if (item.color) {
+                  <span class="block text-xs" style="color: var(--color-text-secondary);">{{ 'PRODUCT.COLOR_LABEL' | translate }}: {{ ('COLORS.' + item.color) | translate }}</span>
+                }
+                @if (item.personalization) {
+                  <span class="block text-xs" style="color: var(--color-text-secondary);">{{ 'PRODUCT.PERSONALIZATION_SHORT' | translate }}: {{ item.personalization }}</span>
+                }
+              </span>
             </div>
           </td>
           <td class="p-4" style="color: var(--color-text-secondary);">x{{ item.quantity }}</td>

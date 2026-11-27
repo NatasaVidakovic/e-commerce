@@ -154,6 +154,10 @@ export class CheckoutComponent implements OnInit, OnDestroy {
     });
   }
 
+  get isGuestEmailValid(): boolean {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(this.guestForm.email ?? '');
+  }
+
   get isGuestInfoValid(): boolean {
     if (!this.isGuest) return true;
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

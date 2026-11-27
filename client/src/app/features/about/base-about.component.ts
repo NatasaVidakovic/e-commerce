@@ -136,7 +136,7 @@ export class BaseAboutComponent extends AboutComponent implements AfterViewInit 
     const content = document.createElement('div');
 
     const icon = document.createElement('span');
-    icon.className = 'material-icons';
+    icon.className = 'material-symbols-rounded';
     icon.textContent = 'location_on';
     icon.style.fontSize = '48px';
     icon.style.marginBottom = '10px';

@@ -62,8 +62,17 @@
 
     <!-- Loading state -->
     @if (loading) {
-      <div class="shop-loading">
-        <div class="loading-spinner"></div>
+      <!-- Skeleton cards keep the grid's shape while products load, so nothing jumps when they arrive. -->
+      <div class="product-container product-grid shop-skeleton" role="status" aria-busy="true">
+        <span class="sr-only">{{ 'COMMON.LOADING' | translate }}</span>
+        @for (i of skeletonCards; track i) {
+          <div class="skeleton-card" aria-hidden="true" [style.--i]="i">
+            <div class="skeleton-block skeleton-image"></div>
+            <div class="skeleton-block skeleton-line"></div>
+            <div class="skeleton-block skeleton-line short"></div>
+            <div class="skeleton-block skeleton-button"></div>
+          </div>
+        }
       </div>
     }
 

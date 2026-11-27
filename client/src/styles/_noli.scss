@@ -164,7 +164,6 @@ h1, h2, h3 { font-family: var(--font-display); }
 .noli-particle { position: absolute; top: 0; left: 0; line-height: 1; color: #d9967d; font-family: Georgia, serif; font-size: 15px; will-change: transform, opacity; }
 .noli-particle--hearts { font-size: 19px; color: #cf8e83; }
 
-.mat-icon.material-icons { font-family: 'Material Icons Round'; }
 body .mat-mdc-card { border-radius: 22px; box-shadow: var(--shadow-sm); }
 body .mat-mdc-unelevated-button, body .mat-mdc-outlined-button, body .mat-mdc-raised-button { border-radius: 28px; }
 button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }

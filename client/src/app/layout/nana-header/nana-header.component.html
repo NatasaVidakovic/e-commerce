@@ -7,19 +7,14 @@
     @if (themeService.themeConfig().logoUrl) {
       <img class="custom-logo" [src]="logoSrc()" alt="Nana" />
     } @else {
-      <app-nana-logo class="desktop-logo" />
-      <app-nana-logo class="mobile-logo" [stacked]="true" />
+      <app-nana-logo />
     }
   </a>
   <nav class="desktop-navigation" [attr.aria-label]="'NOLI.NAV' | translate">
-    <a routerLink="/shop" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">{{ 'NANA.SHOP' | translate }}</a>
-    @for (type of types(); track type) {
-      <a routerLink="/shop" [queryParams]="{ type: type }">{{ type | catalogText }}</a>
-    }
+    <a routerLink="/shop" routerLinkActive="active">{{ 'NANA.SHOP' | translate }}</a>
     <a routerLink="/about" routerLinkActive="active">{{ 'NANA.STORY' | translate }}</a>
   </nav>
   <div class="header-actions">
-    <a routerLink="/shop" class="icon-button desktop-only" [attr.aria-label]="'BUTTONS.SEARCH_PRODUCTS' | translate"><app-noli-icon name="search" /></a>
     @if (!accountService.isAdmin()) {
       <a routerLink="/favourites" class="icon-button desktop-only" [attr.aria-label]="'NAVIGATION.FAVOURITES' | translate"><app-noli-icon name="heart" /></a>
     }
@@ -58,9 +53,6 @@
   <div class="mobile-overlay">
     <nav id="nana-navigation" [attr.aria-label]="'NOLI.NAV' | translate">
       <a routerLink="/shop" (click)="closeMobileMenu()">{{ 'NANA.SHOP' | translate }}</a>
-      @for (type of types(); track type) {
-        <a routerLink="/shop" [queryParams]="{ type: type }" (click)="closeMobileMenu()">{{ type | catalogText }}</a>
-      }
       <a routerLink="/about" (click)="closeMobileMenu()">{{ 'NANA.STORY' | translate }}</a>
       <span class="menu-rule" aria-hidden="true"></span>
       @if (accountService.currentUser()) {

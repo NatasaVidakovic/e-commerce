@@ -1,7 +1,7 @@
 import { computed, inject, Injectable, signal } from '@angular/core';
 import { environment } from '../../../environments/environment';
 import { HttpClient } from '@angular/common/http';
-import { Cart, CartItem, Coupon, Voucher } from '../../shared/models/cart';
+import { Cart, CartItem, Coupon, isSameCartLine, Voucher } from '../../shared/models/cart';
 import { Product } from '../../shared/models/product';
 import { firstValueFrom, map, tap } from 'rxjs';
 import { DeliveryMethod } from '../../shared/models/deliveryMethod';
@@ -100,7 +100,7 @@ export class CartService {
     )
   }
 
-  async addItemToCart(item: CartItem | Product, quantity = 1) {
+  async addItemToCart(item: CartItem | Product, quantity = 1, personalization?: string, color?: string) {
     try {
       let cart = this.cart();
 
@@ -112,6 +112,9 @@ export class CartService {
       // Convert product to cart item if needed
       if (this.isProduct(item)) {
         item = this.mapProductToCartItem(item);
+        const name = personalization?.trim();
+        if (name) item.personalization = name;
+        if (color) item.color = color;
       }
 
       // Add or update the item in the cart
@@ -128,10 +131,10 @@ export class CartService {
     }
   }
 
-  async removeItemFromCart(productId: number, quantity = 1) {
+  async removeItemFromCart(productId: number, quantity = 1, personalization?: string, color?: string) {
     const cart = this.cart();
     if (!cart) return;
-    const index = cart.items.findIndex(i => i.productId === productId);
+    const index = cart.items.findIndex(i => isSameCartLine(i, productId, personalization, color));
     if (index !== -1) {
       if (cart.items[index].quantity > quantity) {
         cart.items[index].quantity -= quantity;
@@ -156,7 +159,7 @@ export class CartService {
   }
 
   private addOrUpdateItem(items: CartItem[], item: CartItem, quantity: number) {
-    const index = items.findIndex(i => i.productId === item.productId);
+    const index = items.findIndex(i => isSameCartLine(i, item.productId, item.personalization, item.color));
     if (index === -1) {
       item.quantity = quantity;
       items.push(item);
@@ -174,7 +177,9 @@ export class CartService {
       quantity: 0,
       pictureUrl: product.pictureUrl,
       brand: product.brand,
-      type: product.productType?.name || product.type
+      type: product.productType?.name || product.type,
+      // Quick add from a product card uses the default (first) colour.
+      color: product.colorOptions?.[0]
     };
   }
 

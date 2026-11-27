@@ -1,5 +1,5 @@
 import { Component, computed, inject, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
 import { HomeComponent } from '../../home/home.component';
 import { ThemeService } from '../../../core/services/theme.service';
@@ -9,7 +9,8 @@ import { SnackbarService } from '../../../core/services/snackbar.service';
 import { NoliIconComponent } from '../../../shared/components/noli-icon/noli-icon.component';
 import { Product } from '../../../shared/models/product';
 import { ShopService } from '../../../core/services/shop.service';
-import { loadNanaCatalog } from '../nana-catalog';
+import { loadNanaCatalog, nanaCategoryRank } from '../nana-catalog';
+import { NANA_PRODUCT_DATA } from '../nana-product-data';
 
 // The Nana homepage is a quiet gallery: every product as an image with one add-to-bag button.
 @Component({
@@ -22,16 +23,22 @@ export class NanaHomeComponent extends HomeComponent {
   private readonly nanaTheme = inject(ThemeService);
   private readonly cart = inject(CartService);
   private readonly snack = inject(SnackbarService);
+  private readonly nanaRouter = inject(Router);
   readonly account = inject(AccountService);
   private readonly nanaShop = inject(ShopService);
   private readonly adding = signal<ReadonlySet<number>>(new Set());
 
-  readonly heroImage = computed(() => this.nanaTheme.themeConfig().welcomeImageUrl || '/brand/nana/hero.jpg');
+  readonly heroImage = computed(() => {
+    const configured = this.nanaTheme.themeConfig().welcomeImageUrl;
+    return configured && configured !== '/brand/nana/hero.jpg'
+      ? configured : '/brand/nana/products/decor/cumulis-lampa-studio.png';
+  });
   readonly showHeroImage = computed(() => this.nanaTheme.themeConfig().showWelcomeImage !== false);
+  // Real photographs of printed pieces at home.
   readonly packaging = [
-    { image: '/brand/nana/pack-box.jpg', alt: 'NANA.PACK_BOX_ALT' },
-    { image: '/brand/nana/pack-open.jpg', alt: 'NANA.PACK_OPEN_ALT' },
-    { image: '/brand/nana/pack-bag.jpg', alt: 'NANA.PACK_BAG_ALT' },
+    { image: '/brand/nana/story/story-kitchen.jpg', alt: 'NANA.STORY_KITCHEN_ALT' },
+    { image: '/brand/nana/story/story-detail.jpg', alt: 'NANA.STORY_DETAIL_ALT' },
+    { image: '/brand/nana/story/story-simple.jpg', alt: 'NANA.STORY_SIMPLE_ALT' },
   ];
 
   readonly benefits = [
@@ -39,6 +46,11 @@ export class NanaHomeComponent extends HomeComponent {
     { icon: 'gift', title: 'NANA.BENEFIT_GIFT', text: 'NANA.BENEFIT_GIFT_TEXT' },
     { icon: 'shield', title: 'NANA.BENEFIT_SECURE', text: 'NANA.BENEFIT_SECURE_TEXT' },
   ];
+
+  get collectionCategories(): string[] {
+    const present = [...new Set(this.collectionProducts.map(p => p.productType?.name || p.type).filter(Boolean))];
+    return present.sort((a, b) => nanaCategoryRank(a) - nanaCategoryRank(b) || a.localeCompare(b));
+  }
 
   override ngOnInit(): void {
     super.ngOnInit();
@@ -50,7 +62,15 @@ export class NanaHomeComponent extends HomeComponent {
     this.collectionLoading = true;
     this.collectionError = false;
     loadNanaCatalog(this.nanaShop).subscribe({
-      next: ({ products }) => { this.collectionProducts = products; this.collectionLoading = false; },
+      next: ({ products }) => {
+        // One natural flow: category by category, then the curated order, then by name.
+        this.collectionProducts = [...products].sort((a, b) =>
+          nanaCategoryRank(a.productType?.name || a.type) - nanaCategoryRank(b.productType?.name || b.type)
+          || (NANA_PRODUCT_DATA[a.name]?.homeOrder ?? Number.MAX_SAFE_INTEGER)
+          - (NANA_PRODUCT_DATA[b.name]?.homeOrder ?? Number.MAX_SAFE_INTEGER)
+          || a.name.localeCompare(b.name));
+        this.collectionLoading = false;
+      },
       error: () => { this.collectionError = true; this.collectionLoading = false; },
     });
   }
@@ -61,6 +81,8 @@ export class NanaHomeComponent extends HomeComponent {
 
   async addToBag(product: Product): Promise<void> {
     if (this.isAdding(product.id) || product.quantityInStock === 0) return;
+    // Personalizable pieces need a name first, which is entered on the product page.
+    if (product.isPersonalizable) { this.nanaRouter.navigate(['/shop', product.id]); return; }
     this.adding.update(ids => new Set(ids).add(product.id));
     const added = await this.cart.addItemToCart(product);
     this.adding.update(ids => { const next = new Set(ids); next.delete(product.id); return next; });

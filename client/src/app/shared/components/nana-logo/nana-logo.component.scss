@@ -6,16 +6,17 @@
 .nana-logo {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: calc(10px * var(--nana-logo-scale, 1));
 }
+// Hosts can scale the whole mark with --nana-logo-scale.
 .emblem {
-  width: 26px;
-  height: 33px;
+  width: calc(26px * var(--nana-logo-scale, 1));
+  height: calc(33px * var(--nana-logo-scale, 1));
   flex-shrink: 0;
 }
 .wordmark {
   font-family: "Playfair Display", Georgia, serif;
-  font-size: 32px;
+  font-size: calc(32px * var(--nana-logo-scale, 1));
   font-weight: 400;
   letter-spacing: 0.005em;
   transform: translateY(2px);

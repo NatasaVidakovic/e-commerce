@@ -61,7 +61,7 @@
                         <mat-form-field appearance="fill" class="w-full">
                             <mat-label>{{ 'FORM.EMAIL' | translate }}</mat-label>
                             <input matInput type="email" [(ngModel)]="guestForm.email" (ngModelChange)="validateGuestInfo()" required>
-                            @if (guestForm.email && !isGuestInfoValid) {
+                            @if (guestForm.email && !isGuestEmailValid) {
                                 <mat-hint style="color: var(--color-error);">{{ 'FORM.ERRORS.INVALID_EMAIL' | translate }}</mat-hint>
                             }
                         </mat-form-field>

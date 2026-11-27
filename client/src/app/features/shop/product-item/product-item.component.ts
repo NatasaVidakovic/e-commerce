@@ -6,7 +6,7 @@ import { MatCard, MatCardActions, MatCardContent } from '@angular/material/card'
 import { MatIcon } from '@angular/material/icon';
 import { CommonModule } from '@angular/common';
 import { MatButtonModule } from '@angular/material/button';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { CartService } from '../../../core/services/cart.service';
 import { FavouritesService } from '../../../core/services/favourites.service';
 import { Output, EventEmitter } from '@angular/core';
@@ -49,12 +49,15 @@ export class ProductItemComponent {
   private cdr = inject(ChangeDetectorRef);
   private reaction = inject(NoliReactionService);
   private snackbar = inject(SnackbarService);
+  private router = inject(Router);
   readonly addingToCart = signal(false);
   readonly savingFavourite = signal(false);
 
   async addToCart(event: MouseEvent): Promise<void> {
     event.stopPropagation();
     if (!this.product || this.addingToCart()) return;
+    // Personalizable pieces need a name first, which is entered on the product page.
+    if (this.product.isPersonalizable) { this.router.navigate(['/shop', this.product.id]); return; }
     const button = event.currentTarget as HTMLElement;
     this.addingToCart.set(true);
     const added = await this.cartService.addItemToCart(this.product);

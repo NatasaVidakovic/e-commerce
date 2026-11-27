@@ -16,10 +16,19 @@
     </div>
   }
 </section>
-
-<section class="gallery" [attr.aria-label]="'NANA.ALL_OBJECTS' | translate">
-  @for (product of collectionProducts; track product.id) {
-    <article class="piece">
+@if (collectionCategories.length) {
+  <nav class="collection-categories" [attr.aria-label]="'NANA.CATEGORIES' | translate">
+    <a routerLink="/shop">{{ 'NANA.ALL_OBJECTS' | translate }}</a>
+    @for (type of collectionCategories; track type) {
+      <a routerLink="/shop" [queryParams]="{ type }">{{ type }}</a>
+    }
+  </nav>
+}
+@if (collectionProducts.length) {
+<section class="collection-group">
+  <div class="gallery" [attr.aria-label]="'NANA.ALL_OBJECTS' | translate">
+  @for (product of collectionProducts; track product.id; let i = $index) {
+    <article class="piece" [style.--i]="i">
       <a class="piece-image" [routerLink]="['/shop', product.id]" [attr.aria-label]="product.name" [title]="product.name">
         <img [src]="product.pictureUrl" [alt]="product.name" loading="lazy" />
       </a>
@@ -28,12 +37,14 @@
           [disabled]="isAdding(product.id) || product.quantityInStock === 0" [attr.aria-busy]="isAdding(product.id)"
           [attr.aria-label]="'NOLI.ADD_PRODUCT' | translate: { name: product.name }">
           <app-noli-icon name="bag" />
-          <span>{{ (product.quantityInStock === 0 ? 'NANA.SOLD_OUT' : 'NANA.ADD') | translate }}</span>
+          <span>{{ (product.quantityInStock === 0 ? 'NANA.SOLD_OUT' : product.isPersonalizable ? 'NANA.ADD_NAME' : 'NANA.ADD') | translate }}</span>
         </button>
       }
     </article>
   }
+  </div>
 </section>
+}
 
 @if (collectionLoading && !collectionProducts.length) {
   <div class="gallery" aria-hidden="true">
@@ -60,7 +71,7 @@
   }
 </section>
 
-<section class="packaging" [attr.aria-label]="'NANA.PACKAGING_EYEBROW' | translate">
+<section class="packaging" [attr.aria-label]="'NANA.STORY_IN_HOME' | translate">
   @for (item of packaging; track item.image) {
     <img [src]="item.image" [alt]="item.alt | translate" loading="lazy" />
   }

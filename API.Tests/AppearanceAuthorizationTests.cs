@@ -99,9 +99,17 @@ public class AppearanceAuthorizationTests : IAsyncLifetime
     [Theory]
     [InlineData(null)]
     [InlineData("invalid")]
-    public async Task Get_WithoutRecognizedSetting_UsesBaseAppearance(string? brand)
+    public async Task Get_WithoutRecognizedSetting_UsesNanaAppearance(string? brand)
     {
         if (brand != null) await settings.SetAsync("StorefrontBrand", brand);
+        var appearance = await client.GetFromJsonAsync<StorefrontAppearanceDto>("/api/appearance");
+        Assert.Equal("nana", appearance!.Brand);
+    }
+
+    [Fact]
+    public async Task Get_WithOriginalAppearanceSelected_KeepsIt()
+    {
+        await settings.SetAsync("StorefrontBrand", "default");
         var appearance = await client.GetFromJsonAsync<StorefrontAppearanceDto>("/api/appearance");
         Assert.Equal("default", appearance!.Brand);
     }

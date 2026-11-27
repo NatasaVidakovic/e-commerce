@@ -9,4 +9,6 @@ public class OrderItemDto
     public required string PictureUrl { get; set; }
     public decimal Price { get; set; }
     public int Quantity { get; set; }
+    public string? Personalization { get; set; }
+    public string? Color { get; set; }
 }

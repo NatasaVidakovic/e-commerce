@@ -13,23 +13,34 @@ describe('Optional Noli branding', () => {
     return {doc, service};
   }
 
-  for (const brand of [undefined, 'default', 'unknown']) {
-    it(`uses the original application for ${brand || 'missing'} configuration`, () => {
+  for (const brand of [undefined, 'unknown']) {
+    it(`uses the Nana storefront for ${brand || 'missing'} configuration`, () => {
       const {doc, service} = create(brand);
+      expect(service.isNana()).toBeTrue();
       expect(service.isNoli()).toBeFalse();
-      expect(service.storageKey).toBe('app-theme-config');
-      expect(doc.title).toBe('Web Shop | Online Store');
-      expect(doc.querySelectorAll('link[rel="stylesheet"]').length).toBe(0);
-      expect(doc.documentElement.dataset['brand']).toBe('default');
+      expect(service.storageKey).toBe('nana-theme-config');
+      expect(doc.title).toContain('Nana');
+      expect(doc.documentElement.dataset['brand']).toBe('nana');
     });
   }
+  it('uses the original application, with its own metadata, when it is selected', () => {
+    const {doc, service} = create('default');
+    doc.title = 'Nana | 3D printani predmeti za dom';
+    service.initialize('default');
+    expect(service.isNana()).toBeFalse();
+    expect(service.storageKey).toBe('app-theme-config');
+    expect(doc.title).toBe('Web Shop | Online Store');
+    expect(doc.querySelector('link[rel="icon"]')?.getAttribute('href')).toBe('favicon.ico');
+    expect(doc.querySelectorAll('link[rel="stylesheet"]').length).toBe(0);
+    expect(doc.documentElement.dataset['brand']).toBe('default');
+  });
   it('enables Noli metadata, assets and separate theme storage only when selected', () => {
     const {doc, service} = create('noli');
     expect(service.isNoli()).toBeTrue();
     expect(service.storageKey).toBe('noli-theme-config');
     expect(doc.title).toContain('noli');
     expect(doc.querySelector('link[rel="icon"]')?.getAttribute('href')).toBe('/brand/noli-mascot.png');
-    expect(doc.querySelectorAll('link[rel="stylesheet"]').length).toBe(2);
+    expect(doc.querySelectorAll('link[rel="stylesheet"]').length).toBe(1); // fonts only; icons come from the shared Material Symbols font in index.html
   });
   it('does not trust a locally edited document attribute as the saved brand', () => {
     const {doc, service} = create('default');

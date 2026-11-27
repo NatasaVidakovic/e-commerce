@@ -5,13 +5,13 @@ import { BrandingService } from '../../../core/services/branding.service';
   selector: 'app-noli-icon',
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" [attr.stroke-width]="nana ? 1.1 : 1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" [attr.stroke-width]="nana ? 1.4 : 1.55" [class.even-stroke]="nana" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
       @if (nana) {
         <!-- Nana: thin, geometric line icons without decorative details. -->
         @switch (name()) {
           @case ('bag') { <path d="M5 8h14v12H5z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/> }
           @case ('heart') { <path [attr.fill]="filled() ? 'currentColor' : 'none'" d="M12 19.5 4.6 12.3a4.2 4.2 0 0 1 6-6L12 7.7l1.4-1.4a4.2 4.2 0 0 1 6 6Z"/> }
-          @case ('search') { <circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/> }
+          @case ('search') { <circle cx="11" cy="11" r="6.5"/><path d="m15.8 15.8 3.7 3.7"/> }
           @case ('user') { <circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/> }
           @case ('menu') { <path d="M4 8h16M4 16h16"/> }
           @case ('close') { <path d="m6 6 12 12M6 18 18 6"/> }
@@ -40,7 +40,9 @@ import { BrandingService } from '../../../core/services/branding.service';
       }
       }
     </svg>`,
-  styles: `:host { display: inline-flex; width: 1.4rem; height: 1.4rem; flex-shrink: 0; vertical-align: middle; } svg { display: block; width: 100%; height: 100%; overflow: visible; }`
+  styles: `:host { display: inline-flex; width: 1.4rem; height: 1.4rem; flex-shrink: 0; vertical-align: middle; } svg { display: block; width: 100%; height: 100%; overflow: visible; }
+    /* Nana: the same 1.4px line at every icon size (16px, 20px, 24px), matching the icon font weight. */
+    svg.even-stroke * { vector-effect: non-scaling-stroke; }`
 })
 export class NoliIconComponent {
   protected readonly nana = inject(BrandingService).isNana();

@@ -17,6 +17,7 @@ import { provideNativeDateAdapter } from '@angular/material/core';
 import { provideCharts, withDefaultRegisterables } from 'ng2-charts';
 import { GlobalErrorHandler } from './core/services/global-error-handler.service';
 import { StorefrontAppearanceService } from './core/services/storefront-appearance.service';
+import { IconSystemService } from './core/services/icon-system.service';
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -37,6 +38,7 @@ export const appConfig: ApplicationConfig = {
     provideHttpClient(withInterceptors([errorInterceptor, loadingInterceptor, authInterceptor])),
     provideAppInitializer(async () => {
       inject(ViewportScroller).setOffset(() => [0, (document.querySelector('app-header header, app-base-header header, app-lumen-header header, app-nana-header header')?.getBoundingClientRect().height || 72) + 16]);
+      inject(IconSystemService).init();
       const initService = inject(InitService);
       const appearance = inject(StorefrontAppearanceService);
       await appearance.load();

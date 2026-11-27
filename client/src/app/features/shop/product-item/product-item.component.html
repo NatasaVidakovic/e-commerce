@@ -277,7 +277,7 @@
         mat-stroked-button
         class="w-full add-to-cart-btn"
         [attr.aria-label]="'ARIA_LABELS.ADD_PRODUCT' | translate: {name: product.name}"
-        (click)="cartService.addItemToCart(product)">
+        (click)="addToCart($event)">
         <mat-icon>add_shopping_cart</mat-icon>
         {{ 'BUTTONS.ADD_TO_CART' | translate }}
       </button>
@@ -313,7 +313,7 @@
           *ngIf="!accountService.isAdmin()"
           class="list-cart-btn"
           [attr.aria-label]="'ARIA_LABELS.ADD_PRODUCT' | translate: {name: product.name}"
-          (click)="cartService.addItemToCart(product)">
+          (click)="addToCart($event)">
           <mat-icon>add_shopping_cart</mat-icon>
           {{ 'BUTTONS.ADD_TO_CART' | translate }}
         </button>

@@ -1,4 +1,5 @@
 import { BrandingService } from '../../../core/services/branding.service';
+import { NANA_PRODUCT_DATA } from '../../nana/nana-product-data';
 import { CatalogTextPipe } from '../../../shared/pipes/catalog-text-pipe';
 import { Component, inject, OnInit, OnDestroy, HostListener, signal } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
@@ -7,7 +8,8 @@ import { BaseDataViewModelRequest } from '../../../shared/models/dynamic-filteri
 import { Subject } from 'rxjs';
 import { takeUntil } from 'rxjs/operators';
 import { ShopService } from '../../../core/services/shop.service';
-import { Product } from '../../../shared/models/product';
+import { PERSONALIZATION_MAX_LENGTH, Product, PRODUCT_COLOR_SWATCHES } from '../../../shared/models/product';
+import { isSameCartLine } from '../../../shared/models/cart';
 import { CommonModule } from '@angular/common';
 import { MatIcon } from '@angular/material/icon';
 import { CartService } from '../../../core/services/cart.service';
@@ -47,8 +49,17 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
   readonly savingCart = signal(false);
   readonly savingFavourite = signal(false);
   product?: Product & { reviews?: any[] };
+  get nanaProductData() {
+    return this.branding.isNana() && this.product?.brand === 'Nana'
+      ? NANA_PRODUCT_DATA[this.product.name] : undefined;
+  }
   quantityInCart = 0;
   quantity = 1;
+  /** Name the customer wants on a personalizable product. */
+  personalization = '';
+  readonly personalizationMax = PERSONALIZATION_MAX_LENGTH;
+  /** Colour the piece will be printed in (first option by default). */
+  selectedColor?: string;
   currentImageIndex = 0;
   lightboxOpen = false;
   lightboxIndex = 0;
@@ -122,6 +133,33 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
     if (this.quantity > 1) this.quantity--;
   }
 
+  /** A personalizable product cannot go into the bag without a name. */
+  get needsName(): boolean {
+    return !!this.product?.isPersonalizable && !this.personalization.trim();
+  }
+
+  onPersonalizationInput(value: string): void {
+    this.personalization = value.slice(0, this.personalizationMax);
+    this.updateQuantityInBasket();
+  }
+
+  get colorOptions(): string[] {
+    return this.product?.colorOptions ?? [];
+  }
+
+  swatch(color: string): string {
+    return PRODUCT_COLOR_SWATCHES[color] ?? color;
+  }
+
+  selectColor(color: string): void {
+    this.selectedColor = color;
+    this.updateQuantityInBasket();
+  }
+
+  private get cartPersonalization(): string | undefined {
+    return this.product?.isPersonalizable ? this.personalization.trim() || undefined : undefined;
+  }
+
   ngOnInit() {
     window.scrollTo({ top: 0, behavior: 'instant' });
     this.activatedRoute.paramMap.pipe(takeUntil(this.destroy$)).subscribe(params => {
@@ -143,6 +181,8 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
     this.shopService.getProduct(id).subscribe({
       next: product => {
         this.product = product;
+        this.personalization = '';
+        this.selectedColor = product.colorOptions?.[0];
         this.updateQuantityInBasket();
         this.loadSuggestedProducts(product);
         // Only check favorite status for logged-in non-admin users
@@ -186,11 +226,12 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
 
   async updateCart(event: MouseEvent): Promise<void> {
     if (!this.product || this.savingCart()) return;
+    if (this.needsName) { this.snackbar.error('PRODUCT.PERSONALIZATION_REQUIRED'); return; }
     const button = event.currentTarget as HTMLElement;
     this.savingCart.set(true);
     if (this.quantity > this.quantityInCart) {
       const itemsToAdd = this.quantity - this.quantityInCart;
-      const added = await this.cartService.addItemToCart(this.product, itemsToAdd);
+      const added = await this.cartService.addItemToCart(this.product, itemsToAdd, this.cartPersonalization, this.selectedColor);
       if (added) {
         this.quantityInCart = this.quantity;
         this.reaction.burst(button, 'stars');
@@ -199,7 +240,7 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
     } else {
       const itemsToRemove = this.quantityInCart - this.quantity;
       try {
-        await this.cartService.removeItemFromCart(this.product.id, itemsToRemove);
+        await this.cartService.removeItemFromCart(this.product.id, itemsToRemove, this.cartPersonalization, this.selectedColor);
         this.quantityInCart = this.quantity;
       } catch { this.snackbar.error(this.branding.isNoli() ? 'NOLI.CART_ERROR' : 'UI.CART_ERROR'); }
     }
@@ -208,15 +249,19 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
 
   async buyNow(): Promise<void> {
     if (!this.product || this.savingCart()) return;
+    if (this.needsName) { this.snackbar.error('PRODUCT.PERSONALIZATION_REQUIRED'); return; }
     this.savingCart.set(true);
-    const added = await this.cartService.addItemToCart(this.product, this.quantity);
+    const added = await this.cartService.addItemToCart(this.product, this.quantity, this.cartPersonalization, this.selectedColor);
     this.savingCart.set(false);
     if (added) this.router.navigate(['/cart']);
     else this.snackbar.error(this.branding.isNoli() ? 'NOLI.CART_ERROR' : 'UI.CART_ERROR');
   }
 
   updateQuantityInBasket() {
-    this.quantityInCart = this.cartService.cart()?.items.find(item => item.productId === this.product?.id)?.quantity || 0;
+    const product = this.product;
+    this.quantityInCart = product
+      ? this.cartService.cart()?.items.find(item => isSameCartLine(item, product.id, this.cartPersonalization, this.selectedColor))?.quantity || 0
+      : 0;
     this.quantity = this.quantityInCart || 1;
   }
 

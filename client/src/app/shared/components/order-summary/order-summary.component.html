@@ -32,9 +32,12 @@
     </div>
 
     @if (location.path() !== '/checkout') {
-    <div class="flex flex-col gap-2 md:flex-row">
-      <button routerLink="/checkout" mat-flat-button>{{ 'CART.CHECKOUT' | translate }}</button>
-      <button routerLink="/shop" mat-button>{{ 'CART.CONTINUE_SHOPPING' | translate }}</button>
+    <div class="summary-actions flex flex-col gap-2">
+      <button routerLink="/checkout" mat-flat-button class="w-full summary-actions__primary">
+        {{ 'CART.CHECKOUT' | translate }}
+        <mat-icon iconPositionEnd>arrow_forward</mat-icon>
+      </button>
+      <button routerLink="/shop" mat-button class="w-full">{{ 'CART.CONTINUE_SHOPPING' | translate }}</button>
     </div>
     }
   </div>

@@ -29,7 +29,9 @@ public static class ProductMappingExtensions
             Rating = product.Reviews != null && product.Reviews.Any()
                 ? (float)Math.Round(product.Reviews.Average(r => (double)(r.Rating ?? 0)), 2)
                 : 0,
-            ReviewsCount = product.Reviews?.Count ?? 0
+            ReviewsCount = product.Reviews?.Count ?? 0,
+            IsPersonalizable = product.IsPersonalizable,
+            ColorOptions = product.GetColorOptions()
         };
 
         // Find active discount
@@ -116,6 +118,8 @@ public static class ProductMappingExtensions
             Id = product.Id,
             Reviews = reviews,
             Rating = CalculateEffectiveRating(product, reviews),
+            IsPersonalizable = product.IsPersonalizable,
+            ColorOptions = product.GetColorOptions(),
             Images = product.Images?.OrderBy(i => i.DisplayOrder).Select(i => new ProductImageDto
             {
                 Id           = i.Id,

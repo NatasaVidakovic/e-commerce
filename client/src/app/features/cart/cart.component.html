@@ -3,7 +3,7 @@
 
   <div class="cart-container">
     <div class="cart-items">
-      @for (item of cartService.cart()?.items; track item.productId) {
+      @for (item of cartService.cart()?.items; track item.productId + (item.personalization ?? "") + (item.color ?? "")) {
       <app-cart-item [item]="item"></app-cart-item>
       }
     </div>

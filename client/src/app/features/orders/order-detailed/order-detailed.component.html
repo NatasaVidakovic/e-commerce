@@ -159,14 +159,21 @@
                         </tr>
                     </thead>
                     <tbody class="divide-y" style="border-color: var(--color-border-primary);">
-                        @for (item of order.orderItems; track item.productId) {
+                        @for (item of order.orderItems; track $index) {
                         <tr>
                             <td class="py-4 px-4">
                                 <div class="flex items-center gap-4">
                                     <img [src]="item.pictureUrl"
                                         [alt]="'PRODUCT.IMAGE_ALT' | translate: { name: item.productName }"
                                         class="w-10 h-10 object-cover rounded flex-shrink-0">
-                                    <span class="text-left" style="color: var(--color-text-primary);">{{ (item.productName) | catalogText }}</span>
+                                    <span class="text-left" style="color: var(--color-text-primary);">{{ (item.productName) | catalogText }}
+                                        @if (item.color) {
+                                            <span class="block text-xs" style="color: var(--color-text-secondary);">{{ 'PRODUCT.COLOR_LABEL' | translate }}: {{ ('COLORS.' + item.color) | translate }}</span>
+                                        }
+                                        @if (item.personalization) {
+                                            <span class="block text-xs" style="color: var(--color-text-secondary);">{{ 'PRODUCT.PERSONALIZATION_SHORT' | translate }}: {{ item.personalization }}</span>
+                                        }
+                                    </span>
                                 </div>
                             </td>
                             <td class="p-4" style="color: var(--color-text-secondary);">x{{ item.quantity }}</td>
@@ -179,7 +186,7 @@
 
             <!-- Mobile View -->
             <div class="md:hidden space-y-4">
-                @for (item of order.orderItems; track item.productId) {
+                @for (item of order.orderItems; track $index) {
                 <div class="border rounded-lg p-4" style="border-color: var(--color-border-primary); background: var(--color-surface-variant);">
                     <div class="flex gap-3 mb-3">
                         <img [src]="item.pictureUrl"
@@ -187,6 +194,12 @@
                             class="w-12 h-12 object-cover rounded flex-shrink-0">
                         <div class="flex-1">
                             <h4 class="font-medium text-sm" style="color: var(--color-text-primary);">{{ (item.productName) | catalogText }}</h4>
+                            @if (item.color) {
+                                <p class="text-xs" style="color: var(--color-text-secondary);">{{ 'PRODUCT.COLOR_LABEL' | translate }}: {{ ('COLORS.' + item.color) | translate }}</p>
+                            }
+                            @if (item.personalization) {
+                                <p class="text-xs" style="color: var(--color-text-secondary);">{{ 'PRODUCT.PERSONALIZATION_SHORT' | translate }}: {{ item.personalization }}</p>
+                            }
                             <p class="text-xs" style="color: var(--color-text-secondary);">{{ 'CART.QUANTITY' | translate }}: x{{ item.quantity }}</p>
                         </div>
                     </div>
@@ -327,7 +340,7 @@
                                         </tr>
                                     </thead>
                                     <tbody>
-                                        @for (item of order.orderItems; track item.productId) {
+                                        @for (item of order.orderItems; track $index) {
                                             <tr style="border-top: 1px solid var(--color-border-primary);">
                                                 <td class="px-3 py-2">
                                                     <mat-checkbox [checked]="!!selectedItems[item.productId]"

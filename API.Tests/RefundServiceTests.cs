@@ -49,7 +49,7 @@ public class RefundServiceTests
         var order = await SeedPaidDeliveredOrder(context);
         var service = CreateService(context);
 
-        var ex = await Assert.ThrowsAsync<Exception>(() => service.CreateRefundRequestAsync(order.Id, order.BuyerEmail, new CreateRefundRequestDto
+        var ex = await Assert.ThrowsAsync<InvalidOperationException>(() => service.CreateRefundRequestAsync(order.Id, order.BuyerEmail, new CreateRefundRequestDto
         {
             Amount = 30,
             IsPartialRefund = true,

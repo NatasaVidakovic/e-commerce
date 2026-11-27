@@ -311,6 +311,13 @@
   word-break: break-word;
 }
 
+.product-personalization {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
 /* ===== Pricing Summary ===== */
 .pricing-section {
   background: var(--color-bg-secondary, #f9fafb);

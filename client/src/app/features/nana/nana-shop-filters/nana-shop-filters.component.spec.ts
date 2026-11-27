@@ -21,8 +21,23 @@ describe('NanaShopFiltersComponent', () => {
     component = TestBed.runInInjectionContext(() => new NanaShopFiltersComponent());
   });
 
-  it('shows each active type, the search and the price as removable chips', () => {
-    expect(component.chips().map(chip => chip.label)).toEqual(['Vaze', 'Lampe', '“val”', 'do 120 KM']);
+  it('shows each active type and the price as removable chips (the query stays in the search field)', () => {
+    expect(component.chips().map(chip => chip.label)).toEqual(['Vaze', 'Lampe', 'do 120 KM']);
+  });
+
+  it('searches while typing after a short pause and replaces the URL', () => {
+    jasmine.clock().install();
+    try {
+      component.onSearchInput('v');
+      component.onSearchInput('vaza ');
+      jasmine.clock().tick(260);
+      expect(router.navigate).toHaveBeenCalledTimes(1);
+      expect(router.navigate.calls.mostRecent().args[1]).toEqual(jasmine.objectContaining({
+        queryParams: { search: 'vaza', page: null }, replaceUrl: true,
+      }));
+    } finally {
+      jasmine.clock().uninstall();
+    }
   });
 
   it('removes one type and keeps the others, resetting the page', () => {

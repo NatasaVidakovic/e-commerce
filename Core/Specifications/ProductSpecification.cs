@@ -7,6 +7,7 @@ public class ProductSpecification : BaseSpecification<Product>
 {
     public ProductSpecification(ProductSpecParams productParams)
         : base(x =>
+            x.Brand != Product.ArchivedBrand &&
             (string.IsNullOrEmpty(productParams.Search)
                 || x.Name.ToLower().Contains(productParams.Search)) &&
             (!productParams.Brands.Any() || productParams.Brands.Contains(x.Brand)) &&

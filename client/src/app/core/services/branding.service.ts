@@ -3,12 +3,16 @@ import { computed, inject, Injectable, signal } from '@angular/core';
 
 export type StorefrontBrand = 'default' | 'noli' | 'lumen' | 'nana';
 
+/** Nana (the 3D printed home decor store) is shown until an administrator picks another appearance. */
+export const DEFAULT_STOREFRONT_BRAND: StorefrontBrand = 'nana';
+const BRANDS: readonly StorefrontBrand[] = ['default', 'noli', 'lumen', 'nana'];
+
 @Injectable({
   providedIn: 'root',
 })
 export class BrandingService {
   private readonly document = inject(DOCUMENT);
-  private readonly brand = signal<StorefrontBrand>('default');
+  private readonly brand = signal<StorefrontBrand>(DEFAULT_STOREFRONT_BRAND);
   readonly activeBrand = this.brand.asReadonly();
   readonly isNoli = computed(() => this.brand() === 'noli');
   readonly isLumen = computed(() => this.brand() === 'lumen');
@@ -20,24 +24,33 @@ export class BrandingService {
   }
 
   constructor() {
-    this.document.documentElement.dataset['brand'] = 'default';
+    this.document.documentElement.dataset['brand'] = DEFAULT_STOREFRONT_BRAND;
   }
 
   // Loaded from the server before constructing theme-dependent services.
   initialize(brand: unknown): void {
-    this.brand.set(brand === 'noli' || brand === 'lumen' || brand === 'nana' ? brand : 'default');
+    this.brand.set(BRANDS.includes(brand as StorefrontBrand) ? brand as StorefrontBrand : DEFAULT_STOREFRONT_BRAND);
     this.document.documentElement.dataset['brand'] = this.activeBrand();
     if (this.usesStudioLayout()) this.document.documentElement.dataset['studio'] = '';
     else delete this.document.documentElement.dataset['studio'];
+    if (this.activeBrand() === 'default') {
+      // index.html carries the Nana metadata for the first paint; the original Web Shop restores its own.
+      this.document.title = 'Web Shop | Online Store';
+      const icon = this.document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+      if (icon) { icon.href = 'favicon.ico'; icon.type = 'image/x-icon'; }
+      this.setMeta('name="description"', 'Browse products, discounts, vouchers, secure checkout, order tracking, and customer reviews in the Web Shop online store.');
+      this.setMeta('property="og:title"', this.document.title);
+      this.setMeta('property="og:description"', 'Shop products, manage your cart, checkout securely, and track orders online.');
+      return;
+    }
     if (this.isNana()) {
-      this.document.title = 'Nana | Sculptural Home Objects';
+      this.document.title = 'Nana | 3D printani predmeti za dom';
       const icon = this.document.querySelector<HTMLLinkElement>('link[rel="icon"]');
       if (icon) { icon.href = '/brand/nana/favicon.svg'; icon.type = 'image/svg+xml'; }
-      this.setMeta('name="description"', 'Nana. Skulpturalni predmeti za dom: lampe, vaze, dekoracije i svijećnjaci u bijelom.');
+      this.setMeta('name="description"', 'Nana. 3D printani predmeti za dom: lampe, vaze, svijećnjaci, ukrasi i stvari s imenom, u bijeloj, roze, bež i maslinastoj boji.');
       this.setMeta('property="og:title"', this.document.title);
-      this.setMeta('property="og:description"', 'Sculptural home objects in quiet white.');
-      this.addStylesheet('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap');
-      this.addStylesheet('https://fonts.googleapis.com/icon?family=Material+Icons+Outlined');
+      this.setMeta('property="og:description"', 'Simple, elegant 3D printed home objects.');
+      this.addStylesheet('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=Playfair+Display:wght@400&display=swap');
       return;
     }
     if (this.isLumen()) {
@@ -58,8 +71,7 @@ export class BrandingService {
     this.setMeta('property="og:title"', this.document.title);
     this.setMeta('property="og:description"', 'Nakit, mirisne svijeće i mali pokloni od srca.');
     for (const href of [
-      'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@400;500;600;700&family=Quicksand:wght@400;500&display=swap',
-      'https://fonts.googleapis.com/icon?family=Material+Icons+Round'
+      'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@400;500;600;700&family=Quicksand:wght@400;500&display=swap'
     ]) {
       this.addStylesheet(href);
     }

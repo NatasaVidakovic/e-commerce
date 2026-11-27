@@ -1,21 +1,36 @@
 <article class="nana-about">
-  <img class="about-image" src="/brand/nana/pack-open.jpg" [alt]="'NANA.PACK_OPEN_ALT' | translate" />
-  <div class="about-copy">
-    <h1>{{ 'NANA.ABOUT_TITLE' | translate }}</h1>
-    <p>{{ 'NANA.ABOUT_TEXT_1' | translate }}</p>
-    <p>{{ 'NANA.ABOUT_TEXT_2' | translate }}</p>
-    <div class="about-actions">
-      <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
-      @if (config().contactEmail) {
-        <a class="about-contact" [href]="'mailto:' + config().contactEmail">{{ config().contactEmail }}</a>
-      }
-    </div>
-    @if (config().socialMediaLinks.length) {
-      <div class="about-social">
-        @for (link of config().socialMediaLinks; track link.platform) {
-          <a [href]="link.url" target="_blank" rel="noopener noreferrer">{{ link.platform }}</a>
+  <section class="about-intro">
+    <img class="about-image" src="/brand/nana/story/story-home.jpg" [alt]="'NANA.STORY_HOME_ALT' | translate" />
+    <div class="about-copy">
+      <h1>{{ 'NANA.ABOUT_TITLE' | translate }}</h1>
+      <p>{{ 'NANA.ABOUT_TEXT_1' | translate }}</p>
+      <p>{{ 'NANA.ABOUT_TEXT_2' | translate }}</p>
+      <div class="about-actions">
+        <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
+        @if (config().contactEmail) {
+          <a class="about-contact" [href]="'mailto:' + config().contactEmail">{{ config().contactEmail }}</a>
         }
       </div>
+      @if (config().socialMediaLinks.length) {
+        <div class="about-social">
+          @for (link of config().socialMediaLinks; track link.platform) {
+            <a [href]="link.url" target="_blank" rel="noopener noreferrer">{{ link.platform }}</a>
+          }
+        </div>
+      }
+    </div>
+  </section>
+
+  <!-- Real photographs of printed pieces: how they are made and where they end up. -->
+  <section class="about-steps" [attr.aria-label]="'NANA.STORY_STEPS' | translate">
+    @for (step of steps; track step.image) {
+      <figure class="about-step">
+        <img [src]="step.image" [alt]="step.alt | translate" loading="lazy" />
+        <figcaption>
+          <h2>{{ step.title | translate }}</h2>
+          <p>{{ step.text | translate }}</p>
+        </figcaption>
+      </figure>
     }
-  </div>
+  </section>
 </article>

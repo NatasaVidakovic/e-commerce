@@ -57,6 +57,8 @@ export interface Order {
     pictureUrl: string
     price: number
     quantity: number
+    personalization?: string
+    color?: string
   }
 
   export interface OrderTracking {

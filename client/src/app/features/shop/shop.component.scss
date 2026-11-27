@@ -868,3 +868,40 @@
     .noli-shop-intro { padding-bottom: 6px; }
   }
 }
+
+// Loading skeleton: soft translucent blocks shaped like product cards that breathe gently.
+.shop-skeleton {
+  width: 100%;
+}
+.skeleton-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: skeleton-breathe 1.6s ease-in-out infinite;
+  animation-delay: calc(var(--i, 0) * 90ms);
+}
+.skeleton-block {
+  background: var(--nana-soft-strong, var(--color-bg-tertiary));
+  border-radius: 999px;
+}
+.skeleton-image {
+  aspect-ratio: 1;
+  border-radius: var(--nana-radius-lg, 16px);
+}
+.skeleton-line {
+  height: 14px;
+  width: 70%;
+}
+.skeleton-line.short {
+  width: 36%;
+  margin-top: -4px;
+}
+.skeleton-button {
+  height: var(--nana-target, 40px);
+}
+@keyframes skeleton-breathe {
+  50% { opacity: 0.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-card { animation: none; }
+}

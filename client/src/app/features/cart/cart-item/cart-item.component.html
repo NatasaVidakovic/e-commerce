@@ -5,6 +5,12 @@
 
     <div class="cart-info">
         <a routerLink="/shop/{{item().productId}}" class="cart-name">{{item().productName | catalogText}}</a>
+        @if (item().color) {
+            <span class="cart-personalization">{{ 'PRODUCT.COLOR_LABEL' | translate }}: {{ ('COLORS.' + item().color) | translate }}</span>
+        }
+        @if (item().personalization) {
+            <span class="cart-personalization">{{ 'PRODUCT.PERSONALIZATION_SHORT' | translate }}: {{ item().personalization }}</span>
+        }
         <span class="cart-price">{{item().price | appCurrency}}</span>
     </div>
 
