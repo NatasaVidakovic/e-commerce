@@ -15,6 +15,7 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Google;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Antiforgery;
+using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Data.SqlClient;
@@ -346,6 +347,16 @@ builder.Services.ConfigureApplicationCookie(options =>
 });
 builder.Services.AddSignalR();
 
+// In a container the data protection keys (sign-in and antiforgery cookies, password reset tokens)
+// must survive restarts, otherwise every restart signs all customers out.
+var dataProtectionKeysPath = builder.Configuration["DataProtection:KeysPath"];
+if (!string.IsNullOrWhiteSpace(dataProtectionKeysPath))
+{
+    builder.Services.AddDataProtection()
+        .PersistKeysToFileSystem(new DirectoryInfo(dataProtectionKeysPath))
+        .SetApplicationName("WebShop");
+}
+
 builder.Services.Configure<ForwardedHeadersOptions>(options =>
 {
     // Hosting proxies (Render, Vercel rewrites, Azure) terminate TLS; without X-Forwarded-Proto the API
@@ -522,7 +533,10 @@ try
             await ApplyMigrationsWithRetryAsync(context, logger);
             await context.SeedDataAsync(services);
             // The 3D printed Nana catalog goes first: the Noli demo seed only fills an empty store.
-            if (builder.Configuration.GetValue<bool>("NanaDemo:SeedCatalog"))
+            // The seed resets prices and texts of its products, so a live shop sets
+            // NanaDemo:OnlyIntoEmptyStore and keeps the administrator's later changes.
+            if (builder.Configuration.GetValue<bool>("NanaDemo:SeedCatalog") &&
+                (!builder.Configuration.GetValue<bool>("NanaDemo:OnlyIntoEmptyStore") || !await context.Products.AnyAsync()))
             {
                 await NanaDecorCatalogSeed.SeedAsync(context);
             }
@@ -614,7 +628,9 @@ static SameSiteMode GetProductionCookieSameSite(IConfiguration configuration)
 // StackExchange.Redis parses "host:port,option=value". Accept both.
 static ConfigurationOptions ParseRedisConnection(string connectionString)
 {
-    if (!Uri.TryCreate(connectionString, UriKind.Absolute, out var uri) ||
+    // "redis:6379,password=..." also parses as a URI (scheme "redis", no host), so require "://".
+    if (!connectionString.Contains("://", StringComparison.Ordinal) ||
+        !Uri.TryCreate(connectionString, UriKind.Absolute, out var uri) ||
         (uri.Scheme != "redis" && uri.Scheme != "rediss"))
     {
         return ConfigurationOptions.Parse(connectionString, true);

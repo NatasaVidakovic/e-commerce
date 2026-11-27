@@ -28,16 +28,12 @@ public class SeedDataService : ISeedDataService
         // Seed users
         if (!userManager.Users.Any(x => x.UserName == "admin"))
         {
+            // A live shop names its own administrator e-mail; admin@test.com stays the local default.
+            var adminEmail = Environment.GetEnvironmentVariable("ADMIN_USER_EMAIL");
             var user = new AppUser
             {
                 UserName = "admin",
-                Email = "admin@test.com"
-            };
-
-            var buyer = new AppUser
-            {
-                UserName = "buyer",
-                Email = "buyer@test.com"
+                Email = string.IsNullOrWhiteSpace(adminEmail) ? "admin@test.com" : adminEmail.Trim()
             };
 
             var defaultPassword = Environment.GetEnvironmentVariable("ADMIN_USER_PASSWORD");
@@ -46,16 +42,25 @@ public class SeedDataService : ISeedDataService
                 throw new InvalidOperationException("ADMIN_USER_PASSWORD must be set before seeding the default admin user.");
             }
 
-            await userManager.CreateAsync(user, defaultPassword);
+            var created = await userManager.CreateAsync(user, defaultPassword);
+            if (!created.Succeeded)
+            {
+                throw new InvalidOperationException("The administrator could not be created: " +
+                    string.Join(" ", created.Errors.Select(e => e.Description)));
+            }
 
-        if (!await roleManager.RoleExistsAsync("Admin"))
-                    {
-                        await roleManager.CreateAsync(new IdentityRole("Admin"));
-                    }
+            if (!await roleManager.RoleExistsAsync("Admin"))
+            {
+                await roleManager.CreateAsync(new IdentityRole("Admin"));
+            }
 
             await userManager.AddToRoleAsync(user, "Admin");
 
-            await userManager.CreateAsync(buyer, defaultPassword);
+            // The test buyer shares the administrator password, so it exists only on developer machines.
+            if (string.Equals(Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT"), "Development", StringComparison.OrdinalIgnoreCase))
+            {
+                await userManager.CreateAsync(new AppUser { UserName = "buyer", Email = "buyer@test.com" }, defaultPassword);
+            }
         }
 
 

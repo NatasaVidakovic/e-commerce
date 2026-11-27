@@ -13,11 +13,13 @@ RUN dotnet publish "API.csproj" -c Release -o /app/publish /p:UseAppHost=false
 FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS final
 WORKDIR /app
 COPY --from=build /app/publish .
-
-# # 🔥 FIX 1: Kopiraj Angular dist u wwwroot
-# COPY client/dist/ ./wwwroot/
-
-# 🔥 FIX 2: Kopiraj SeedData  
+# Delivery methods and site settings are read from Data/SeedData next to API.dll.
 COPY Infrastructure/Data/SeedData/ ./Data/SeedData/
+
+# Uploaded product images and data protection keys live in volumes owned by the non-root app user.
+RUN mkdir -p /app/wwwroot/images /app/keys && chown -R $APP_UID /app/wwwroot/images /app/keys
+USER $APP_UID
+
+ENV ASPNETCORE_HTTP_PORTS=8080
+EXPOSE 8080
 ENTRYPOINT ["dotnet", "API.dll"]
-EXPOSE 443

@@ -1,0 +1,188 @@
+# Nana shop on your own server: everything in one Docker Compose stack.
+#
+#   Internet -> Cloudflare Tunnel -> cloudflared -> nginx:80 -> frontend:80 (Angular)
+#                                                          \-> api:8080 (.NET 9) -> sql, redis, jsreport
+#
+# Only nginx is reachable from outside the Docker network, and only through the tunnel
+# (plus 127.0.0.1:${NGINX_HTTP_PORT} on the server itself for checks).
+#
+# Start:   docker compose -f docker-compose.production.yml --env-file .env up -d --build
+# Guide:   docs/self-hosting-docker.md     Settings: .env (copy from .env.production.example)
+#
+# The GitHub Actions workflow (.github/workflows/e-commerce-docker-cloudflared.yml) sets the
+# WEB_SHOP_*_IMAGE variables to images it built; without them the images are built locally.
+
+name: nana-shop
+
+services:
+  sql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Express
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Set MSSQL_SA_PASSWORD in .env}
+    volumes:
+      - sql-data:/var/opt/mssql
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P \"$$MSSQL_SA_PASSWORD\" -C -Q 'SELECT 1' -b -o /dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 40s
+    networks:
+      - data
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+      - --requirepass
+      - ${REDIS_PASSWORD:?Set REDIS_PASSWORD in .env}
+      - --maxmemory
+      - 256mb
+      - --maxmemory-policy
+      - volatile-lru
+    environment:
+      REDISCLI_AUTH: ${REDIS_PASSWORD}
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli ping | grep -q PONG"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    networks:
+      - data
+    restart: unless-stopped
+
+  # PDF invoices and reports.
+  jsreport:
+    image: ${WEB_SHOP_JSREPORT_IMAGE:-nana-shop-jsreport:local}
+    build:
+      context: .
+      dockerfile: dockerfile.jsreport
+    environment:
+      extensions_authentication_enabled: "false"
+      extensions_assets_allowedFiles: "**/*.+(js|css|html|jpg|jpeg|png|svg|ttf)"
+      allowLocalFilesAccess: "true"
+    volumes:
+      - jsreport-data:/app/data
+    networks:
+      - data
+    restart: unless-stopped
+
+  api:
+    image: ${WEB_SHOP_API_IMAGE:-nana-shop-api:local}
+    build:
+      context: .
+      dockerfile: dockerfile.api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ConnectionStrings__DefaultConnection: "Server=sql,1433;Database=${DB_NAME:-NanaShop};User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;Encrypt=True"
+      ConnectionStrings__Redis: "redis:6379,password=${REDIS_PASSWORD},abortConnect=false"
+      # Creates and updates the tables on start; the first start also adds the administrator,
+      # delivery methods and (into an empty store only) the Nana catalogue.
+      Database__MigrateOnStartup: "true"
+      NanaDemo__SeedCatalog: ${NANA_SEED_CATALOG:-true}
+      NanaDemo__OnlyIntoEmptyStore: "true"
+      ADMIN_USER_EMAIL: ${ADMIN_USER_EMAIL:?Set ADMIN_USER_EMAIL in .env}
+      ADMIN_USER_PASSWORD: ${ADMIN_USER_PASSWORD:?Set ADMIN_USER_PASSWORD in .env}
+      # Browser and API share one address, so cookies are first-party.
+      AppSettings__FrontendUrl: https://${PUBLIC_HOST:?Set PUBLIC_HOST in .env}
+      AppSettings__ApiUrl: https://${PUBLIC_HOST}
+      Cors__AllowedOrigins__0: https://${PUBLIC_HOST}
+      ForwardedHeaders__ForwardLimit: "1"
+      DataProtection__KeysPath: /app/keys
+      ImageStorage__Provider: local
+      JsReport__Url: http://jsreport:5488
+      # Card payments (Stripe). Cash on delivery and bank transfer need no keys.
+      UseMockPaymentService: ${USE_MOCK_PAYMENTS:-false}
+      StripeSettings__PublishableKey: ${STRIPE_PUBLISHABLE_KEY:-}
+      StripeSettings__SecretKey: ${STRIPE_SECRET_KEY:-}
+      StripeSettings__WhSecret: ${STRIPE_WEBHOOK_SECRET:-}
+      # E-mail (order confirmations, password reset, contact form).
+      MailjetSettings__ApiKey: ${MAILJET_API_KEY:-}
+      MailjetSettings__ApiSecret: ${MAILJET_API_SECRET:-}
+      MailjetSettings__SenderEmail: ${MAIL_SENDER_EMAIL:-}
+      MailjetSettings__SenderName: ${MAIL_SENDER_NAME:-Nana}
+      EmailSettings__AdminEmail: ${ADMIN_USER_EMAIL}
+      # Optional Google sign-in; it stays off while these are empty.
+      Google__ClientId: ${GOOGLE_CLIENT_ID:-}
+      Google__ClientSecret: ${GOOGLE_CLIENT_SECRET:-}
+    volumes:
+      - product-images:/app/wwwroot/images
+      - dataprotection-keys:/app/keys
+    depends_on:
+      sql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      jsreport:
+        condition: service_started
+    healthcheck:
+      # Kestrel listens only after migrations and seeding have finished.
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/127.0.0.1/8080' || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 60s
+    networks:
+      - data
+      - edge
+    restart: unless-stopped
+
+  # Angular, built with Node in the image and served by nginx.
+  frontend:
+    image: ${WEB_SHOP_FRONTEND_IMAGE:-nana-shop-frontend:local}
+    build:
+      context: .
+      dockerfile: dockerfile.frontend
+    networks:
+      - edge
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.27-alpine
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      # Local checks on the server only; visitors come through the tunnel.
+      - "127.0.0.1:${NGINX_HTTP_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+      frontend:
+        condition: service_started
+    networks:
+      - edge
+    restart: unless-stopped
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN:-}
+    depends_on:
+      - nginx
+    networks:
+      - edge
+    restart: unless-stopped
+    # Enabled by COMPOSE_PROFILES=tunnel in .env (off for local tests without a token).
+    profiles:
+      - tunnel
+
+networks:
+  edge:
+  data:
+
+volumes:
+  sql-data:
+  redis-data:
+  jsreport-data:
+  product-images:
+  dataprotection-keys:
