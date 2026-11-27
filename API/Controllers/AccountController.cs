@@ -201,6 +201,13 @@ public class AccountController(
     [HttpGet("google-login")]
     public async Task<IActionResult> Login(string? returnUrl = null)
     {
+        // Google is registered only when Google:ClientId and Google:ClientSecret are set.
+        var externalSchemes = await signInManager.GetExternalAuthenticationSchemesAsync();
+        if (!externalSchemes.Any(s => s.Name == GoogleDefaults.AuthenticationScheme))
+        {
+            return NotFound(new { code = "GoogleLoginUnavailable", message = "Google sign-in is not configured." });
+        }
+
         var redirectUrl = Url.Action(nameof(LoginResult), new { returnUrl = NormalizeFrontendReturnUrl(returnUrl) });
 
         var properties = new AuthenticationProperties

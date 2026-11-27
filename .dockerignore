@@ -10,3 +10,8 @@
 **/README v2.MD
 **/Primjer/
 **/ssl/
+**/node_modules/
+**/dist/
+**/.angular/
+.local/
+production/

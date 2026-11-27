@@ -1,0 +1,59 @@
+# Render Blueprint for the Nana test shop API (free plan). Frontend: Vercel (client/vercel.json).
+# Database: Supabase PostgreSQL. Secrets marked sync: false are entered in the Render dashboard.
+# Guide: docs/deploy-vercel-supabase.md
+services:
+  - type: web
+    name: nana-shop-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./dockerfile.api
+    dockerContext: .
+    healthCheckPath: /api/appearance
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ASPNETCORE_HTTP_PORTS
+        value: "10000"
+      - key: Database__Provider
+        value: Postgres
+      - key: Database__MigrateOnStartup
+        value: "true"
+      - key: NanaDemo__SeedCatalog
+        value: "true"
+      - key: ConnectionStrings__DefaultConnection
+        sync: false
+      - key: ConnectionStrings__Redis
+        fromService:
+          type: keyvalue
+          name: nana-shop-redis
+          property: connectionString
+      - key: ADMIN_USER_PASSWORD
+        sync: false
+      - key: AppSettings__FrontendUrl
+        sync: false
+      - key: AppSettings__ApiUrl
+        sync: false
+      - key: Cors__AllowedOrigins__0
+        sync: false
+      # Vercel rewrite + Render proxy: the client address is two hops back.
+      - key: ForwardedHeaders__ForwardLimit
+        value: "2"
+      # Test shop: payments are simulated, no Stripe keys needed.
+      - key: UseMockPaymentService
+        value: "true"
+      - key: ImageStorage__Provider
+        value: supabase
+      - key: Supabase__ProjectUrl
+        sync: false
+      - key: Supabase__ServiceRoleKey
+        sync: false
+      - key: Supabase__Bucket
+        value: product-images
+
+  - type: keyvalue
+    name: nana-shop-redis
+    plan: free
+    region: frankfurt
+    maxmemoryPolicy: allkeys-lru
+    ipAllowList: []
