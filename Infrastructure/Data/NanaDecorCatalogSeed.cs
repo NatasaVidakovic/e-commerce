@@ -22,8 +22,9 @@ public static class NanaDecorCatalogSeed
     private static readonly string[] RejectedNames = ["Lebdeća svijeća", "Minimalističke jaslice", "Mačka koja zijeva", "Leptir s imenom"];
     private static readonly string[] Categories =
     [
-        "Lampe", "Vaze", "Saksije", "Zidne saksije", "Svijećnjaci", "Odlaganje", "Organizacija", "Kuhinja i kupatilo",
-        "Podmetači", "Okviri za slike", "Novogodišnji ukrasi", "Straničnici"
+        "Lampe", "Svijećnjaci", "Vaze", "Saksije", "Zidne saksije", "Posudice i pladnjevi", "Kutije",
+        "Nakit i kozmetika", "Kuhinja i kupatilo", "Radni sto", "Zidni nosači", "Podmetači", "Okviri za slike",
+        "Straničnici", "Novogodišnji ukrasi"
     ];
 
     private static Piece[] ReadCollection()

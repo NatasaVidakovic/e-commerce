@@ -41,15 +41,15 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Mačka saksija | Aktivan | Saksije | 25 | 145 / 8 | [Sevro](https://makerworld.com/en/models/1904396-planter-cat) | Nije preuzet |
 | Zidna saksija | Aktivan | Zidne saksije | 31 | 221 / 10 | [nordicreativa](https://makerworld.com/en/models/1266126-arc-textured-wall-planter-art-deco) | Nije preuzet |
 | Jastučasta saksija | Aktivan | Saksije | 19 | 85 / 5 | [Karlj00](https://makerworld.com/en/models/1972600-planter) | Nije preuzet |
-| Rebrasta zdjela | Aktivan | Odlaganje | 40 | 284 / 13 | [3dagon](https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things) | Nije preuzet |
-| Mrežasta zdjela | Aktivan | Odlaganje | 29 | 107 / 16 | [janberrydesign](https://makerworld.com/en/models/1761983-mesh-bowl-2-0) | Nije preuzet |
-| Okrugla posudica | Aktivan | Odlaganje | 15 | 45 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
-| Posudica srce | Aktivan | Odlaganje | 15 | 50 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
+| Rebrasta zdjela | Aktivan | Posudice i pladnjevi | 40 | 284 / 13 | [3dagon](https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things) | Nije preuzet |
+| Mrežasta zdjela | Aktivan | Posudice i pladnjevi | 29 | 107 / 16 | [janberrydesign](https://makerworld.com/en/models/1761983-mesh-bowl-2-0) | Nije preuzet |
+| Okrugla posudica | Aktivan | Posudice i pladnjevi | 15 | 45 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
+| Posudica srce | Aktivan | Posudice i pladnjevi | 15 | 50 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
 | Japandi svijećnjaci | Aktivan | Svijećnjaci | 25 | 110 / 6 | [3D2K](https://makerworld.com/en/models/1889152-modern-candleholder-japandi-duo) | Nije preuzet |
 | Svijećnjaci štapići | Aktivan | Svijećnjaci | 22 | 110 / 7 | [MKB_6040](https://makerworld.com/en/models/1930558-simple-and-modern-candle-stick) | Nije preuzet |
-| Rebrasta jelka lampa | Aktivan | Novogodišnji ukrasi | 49 | 70 / 5 | [LucasAbooo](https://makerworld.com/en/models/796415-modern-christmas-tree-lamp) | Nije preuzet |
+| Rebrasta jelka lampa | Aktivan | Lampe | 49 | 70 / 5 | [LucasAbooo](https://makerworld.com/en/models/796415-modern-christmas-tree-lamp) | Nije preuzet |
 | Japandi jelka | Aktivan | Novogodišnji ukrasi | 19 | 25 / 2 | [CaneForgeStudio](https://makerworld.com/en/models/3454676-japandi-christmas-tree) | Nije preuzet |
-| Spiralna jelka | Aktivan | Novogodišnji ukrasi | 25 | 60 / 5 | [TheHexArtist](https://makerworld.com/en/models/1973719-minimal-spiral-christmas-tree-led-candle-holder) | Nije preuzet |
+| Spiralna jelka | Aktivan | Svijećnjaci | 25 | 60 / 5 | [TheHexArtist](https://makerworld.com/en/models/1973719-minimal-spiral-christmas-tree-led-candle-holder) | Nije preuzet |
 | Origami zvijezda | Aktivan | Novogodišnji ukrasi | 9 | 12 / 1 | [HeyitsSara](https://makerworld.com/en/models/3471972-foldstar-origami-look-christmas-star-ornaments) | Nije preuzet |
 | Čipkasta pahulja | Aktivan | Novogodišnji ukrasi | 9 | 18 / 1.8 | [vaclav.klich](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) | Nije preuzet |
 | Zvjezdasta pahulja | Aktivan | Novogodišnji ukrasi | 9 | 18 / 1.8 | [vaclav.klich](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) | Nije preuzet |
@@ -57,21 +57,21 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Jelen | Povučen | Novogodišnji ukrasi | 29 | 106 / 7 | [Ebertech](https://makerworld.com/en/models/1938546-deer-christmas-decor) | Nije preuzet |
 | Meda s kapom | Povučen | Novogodišnji ukrasi | 19 | 33 / 3 | [raven.log](https://makerworld.com/en/models/3453401-christmas-teddy-bear) | Nije preuzet |
 | Anđeo svijećnjak | Povučen | Novogodišnji ukrasi | 25 | 65 / 5 | [Eredin](https://makerworld.com/en/models/3351147-angel-tealight-holder-christmas-decoration) | Nije preuzet |
-| Listić posudice | Aktivan | Odlaganje | 19 | 80 / 5 | [Radik48](https://makerworld.com/en/models/1975425-leaf-dishes) | Nije preuzet |
-| Rebrasta kutija | Aktivan | Odlaganje | 43 | 327 / 13 | [user_3029776006](https://makerworld.com/en/models/1895931-jewelry-box) | Nije preuzet |
-| Kutija s ladicama | Aktivan | Odlaganje | 71 | 590 / 22 | [drewbot88](https://makerworld.com/en/models/1168960-earring-jewelry-box-with-drawer-organizing-options) | Nije preuzet |
-| Stalak za ogrlice | Aktivan | Organizacija | 39 | 123 / 7 | [Inari101](https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand) | Nije preuzet |
-| Konus za prstenje | Aktivan | Odlaganje | 9 | 4 / 0.6 | [gary.oldefendt](https://makerworld.com/en/models/2455639-it-s-a-cone) | Nije preuzet |
-| Rebrasta kutijica | Aktivan | Odlaganje | 38 | 249 / 16 | [janberrydesign](https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design) | Nije preuzet |
-| Kutija s uzorkom | Aktivan | Odlaganje | 29 | 83 / 4 | [Marcove](https://makerworld.com/en/models/1094730-storage-box) | Nije preuzet |
-| Kutija sa šarkom | Aktivan | Odlaganje | 30 | 235 / 8 | [jlbsck](https://makerworld.com/en/models/191430-print-in-place-box-container-with-lid) | Nije preuzet |
-| Rebrasta čaša za četkice | Aktivan | Organizacija | 19 | 73 / 5 | [idlemade](https://makerworld.com/en/models/1959937-fluted-makeup-brush-holder-pen-pencil-cup) | Nije preuzet |
-| Torbica za četkice | Aktivan | Organizacija | 29 | 140 / 8 | [TheHexArtist](https://makerworld.com/en/models/1997613-sculptural-drawstring-makeup-brush-organizer) | Nije preuzet |
-| Nordijski organizer | Aktivan | Organizacija | 39 | 188 / 14 | [vale426](https://makerworld.com/en/models/3109968-nordic-ribbed-multi-organizer) | Nije preuzet |
-| Kutija za vatu i štapiće | Aktivan | Organizacija | 33 | 220 / 13 | [markiel3d](https://makerworld.com/en/models/3431613-cotton-swab-pad-organizer) | Nije preuzet |
-| Rebrasti organizer za četkice | Aktivan | Organizacija | 25 | 135 / 8 | [idlemade](https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle) | Nije preuzet |
-| Balerina za gumice | Aktivan | Organizacija | 25 | 85 / 7 | [Chemzy](https://makerworld.com/en/models/1384274-ballerina-2-tier-scrunchie-holder-stand) | Nije preuzet |
-| Stalak za gumice | Aktivan | Organizacija | 15 | 35 / 2 | [imps](https://makerworld.com/en/models/2103952-hair-scrunchie-holder-stand-compact-organizer) | Nije preuzet |
+| Listić posudice | Aktivan | Posudice i pladnjevi | 19 | 80 / 5 | [Radik48](https://makerworld.com/en/models/1975425-leaf-dishes) | Nije preuzet |
+| Rebrasta kutija | Aktivan | Kutije | 43 | 327 / 13 | [user_3029776006](https://makerworld.com/en/models/1895931-jewelry-box) | Nije preuzet |
+| Kutija s ladicama | Aktivan | Kutije | 71 | 590 / 22 | [drewbot88](https://makerworld.com/en/models/1168960-earring-jewelry-box-with-drawer-organizing-options) | Nije preuzet |
+| Stalak za ogrlice | Aktivan | Nakit i kozmetika | 39 | 123 / 7 | [Inari101](https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand) | Nije preuzet |
+| Konus za prstenje | Aktivan | Nakit i kozmetika | 9 | 4 / 0.6 | [gary.oldefendt](https://makerworld.com/en/models/2455639-it-s-a-cone) | Nije preuzet |
+| Rebrasta kutijica | Aktivan | Kutije | 38 | 249 / 16 | [janberrydesign](https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design) | Nije preuzet |
+| Kutija s uzorkom | Aktivan | Kutije | 29 | 83 / 4 | [Marcove](https://makerworld.com/en/models/1094730-storage-box) | Nije preuzet |
+| Kutija sa šarkom | Aktivan | Kutije | 30 | 235 / 8 | [jlbsck](https://makerworld.com/en/models/191430-print-in-place-box-container-with-lid) | Nije preuzet |
+| Rebrasta čaša za četkice | Aktivan | Nakit i kozmetika | 19 | 73 / 5 | [idlemade](https://makerworld.com/en/models/1959937-fluted-makeup-brush-holder-pen-pencil-cup) | Nije preuzet |
+| Torbica za četkice | Aktivan | Nakit i kozmetika | 29 | 140 / 8 | [TheHexArtist](https://makerworld.com/en/models/1997613-sculptural-drawstring-makeup-brush-organizer) | Nije preuzet |
+| Nordijski organizer | Aktivan | Nakit i kozmetika | 39 | 188 / 14 | [vale426](https://makerworld.com/en/models/3109968-nordic-ribbed-multi-organizer) | Nije preuzet |
+| Kutija za vatu i štapiće | Aktivan | Kuhinja i kupatilo | 33 | 220 / 13 | [markiel3d](https://makerworld.com/en/models/3431613-cotton-swab-pad-organizer) | Nije preuzet |
+| Rebrasti organizer za četkice | Aktivan | Nakit i kozmetika | 25 | 135 / 8 | [idlemade](https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle) | Nije preuzet |
+| Balerina za gumice | Aktivan | Nakit i kozmetika | 25 | 85 / 7 | [Chemzy](https://makerworld.com/en/models/1384274-ballerina-2-tier-scrunchie-holder-stand) | Nije preuzet |
+| Stalak za gumice | Aktivan | Nakit i kozmetika | 15 | 35 / 2 | [imps](https://makerworld.com/en/models/2103952-hair-scrunchie-holder-stand-compact-organizer) | Nije preuzet |
 | Biserni okvir | Aktivan | Okviri za slike | 25 | 97 / 6 | [Hotsyk](https://makerworld.com/en/models/3081822-pearl-bubble-picture-frame) | Nije preuzet |
 | Instax okvir | Aktivan | Okviri za slike | 15 | 51 / 5 | [dpappo](https://makerworld.com/en/models/3201572-instax-mini-bubble-frame-all-magnets-stand) | Nije preuzet |
 | Srce za polaroid | Aktivan | Okviri za slike | 9 | 7 / 0.8 | [israpalomar](https://makerworld.com/en/models/1035625-heart-photo-stand-for-polaroids) | Nije preuzet |
@@ -79,11 +79,11 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Polarni medvjed | Povučen | Skulpture | 25 | 70 / 4 | [pozsar](https://makerworld.com/en/models/807999-polar-bear) | Nije preuzet |
 | Mali meda | Povučen | Skulpture | 15 | 19 / 1.5 | [sar.ila](https://makerworld.com/en/models/2286746-mini-teddy-bear) | Nije preuzet |
 | Flusso skulptura | Povučen | Skulpture | 35 | 159 / 10 | [Torres1903](https://makerworld.com/en/models/2759632-infinite-flow) | Nije preuzet |
-| Stalak za slušalice | Aktivan | Organizacija | 49 | 230 / 14 | [3dprintbunny](https://thangs.com/m/1101828) | Nije preuzet |
-| Maca stalak za telefon | Aktivan | Organizacija | 19 | 87 / 4.5 | [Q_Craft](https://makerworld.com/en/models/1689162-cute-kitty-phone-holder-q_craft) | Nije preuzet |
-| Mašna stalak za telefon | Aktivan | Organizacija | 19 | 35 / 2.5 | [ChiFlow](https://makerworld.com/en/models/3414540-sweet-bow-phone-stand) | Nije preuzet |
-| Stalak za tablet | Aktivan | Organizacija | 35 | 66 / 3 | [DiegoPrints85](https://makerworld.com/en/models/3516972-modern-tablet-holder) | Nije preuzet |
-| Futrola za AirPods Pro 2 | Aktivan | Organizacija | 15 | 21 / 2.5 | [random3design](https://makerworld.com/en/models/1931388-airpods-pro-2-honeycomb-case) | Nije preuzet |
+| Stalak za slušalice | Aktivan | Radni sto | 49 | 230 / 14 | [3dprintbunny](https://thangs.com/m/1101828) | Nije preuzet |
+| Maca stalak za telefon | Aktivan | Radni sto | 19 | 87 / 4.5 | [Q_Craft](https://makerworld.com/en/models/1689162-cute-kitty-phone-holder-q_craft) | Nije preuzet |
+| Mašna stalak za telefon | Aktivan | Radni sto | 19 | 35 / 2.5 | [ChiFlow](https://makerworld.com/en/models/3414540-sweet-bow-phone-stand) | Nije preuzet |
+| Stalak za tablet | Aktivan | Radni sto | 35 | 66 / 3 | [DiegoPrints85](https://makerworld.com/en/models/3516972-modern-tablet-holder) | Nije preuzet |
+| Futrola za AirPods Pro 2 | Aktivan | Radni sto | 15 | 21 / 2.5 | [random3design](https://makerworld.com/en/models/1931388-airpods-pro-2-honeycomb-case) | Nije preuzet |
 | Spirala podmetači | Aktivan | Podmetači | 29 | 150 / 8 | [squinn](https://makerworld.com/en/models/663768-intertwining-drink-coaster) | Nije preuzet |
 | Monstera podmetači | Aktivan | Podmetači | 35 | 130 / 8 | [Nikyss](https://makerworld.com/en/models/3337911-monstera-leaf-coasters-with-holder) | Nije preuzet |
 | Jelka podmetači | Aktivan | Podmetači | 35 | 180 / 10 | [L1tjen](https://makerworld.com/en/models/3462443-christmas-tree-coaster-set-stackable-storage) | Nije preuzet |
@@ -98,16 +98,16 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Ukras s imenom | Aktivan | Novogodišnji ukrasi | 12 | 16 / 1.8 | [Pakev](https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name) | Nije preuzet |
 | Držač za olovke s imenom | Povučen | S imenom | 25 | 100 / 6 | [GreedyDog](https://makerworld.com/en/models/3381601-custom-name-pen-holder-desk-organizer-with-heart) | Nije preuzet |
 | Topper za tortu s imenom | Povučen | S imenom | 12 | 18 / 2 | [OS3D_Official](https://makerworld.com/en/models/2641013-3-line-cake-topper-generator-number-name-text) | Nije preuzet |
-| Ovalna tacna | Aktivan | Odlaganje | 17 | 85 / 6 | [wilson05](https://www.thingiverse.com/thing:2333962) | Da |
-| Mjesečeva posudica | Aktivan | Odlaganje | 15 | 44 / 3.5 | [JohnHopkins](https://www.thingiverse.com/thing:4898859) | Da |
+| Ovalna tacna | Aktivan | Posudice i pladnjevi | 17 | 85 / 6 | [wilson05](https://www.thingiverse.com/thing:2333962) | Da |
+| Mjesečeva posudica | Aktivan | Posudice i pladnjevi | 15 | 44 / 3.5 | [JohnHopkins](https://www.thingiverse.com/thing:4898859) | Da |
 | Rebrasta klizna kutija | Povučen | Odlaganje | 15 | 53 / 4 | [Wilson_stl](https://www.thingiverse.com/thing:7293642) | Da |
-| Rebrasta kvadratna posudica | Aktivan | Odlaganje | 15 | 45 / 3.5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334153) | Da |
-| Rebrasta okrugla posudica | Aktivan | Odlaganje | 15 | 39 / 3 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7333543) | Da |
-| Rebrasta cvjetna posudica | Aktivan | Odlaganje | 15 | 64 / 5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334154) | Da |
+| Rebrasta kvadratna posudica | Aktivan | Posudice i pladnjevi | 15 | 45 / 3.5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334153) | Da |
+| Rebrasta okrugla posudica | Aktivan | Posudice i pladnjevi | 15 | 39 / 3 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7333543) | Da |
+| Rebrasta cvjetna posudica | Aktivan | Posudice i pladnjevi | 15 | 64 / 5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334154) | Da |
 | Zidna saksija s pliticom | Aktivan | Zidne saksije | 29 | 197 / 6.3 | [nordicreativa](https://makerworld.com/en/models/1690677-wall-mounted-plant-pot-with-removable-drip-tray) | Nije preuzet |
 | Saksije na drvenoj šipki | Aktivan | Zidne saksije | 25 | 409 / 15.2 | [The_Print](https://makerworld.com/en/models/2782588-vertical-pot-planter) | Nije preuzet |
 | Japandi zidna vaza | Aktivan | Zidne saksije | 22 | 118 / 6.5 | [zidri](https://makerworld.com/en/models/2068891-japandi-vase-for-an-acoustic-wall) | Nije preuzet |
-| Zidni nosač za drvene šipke | Aktivan | Organizacija | 19 | 544 / 13.4 | [Phillip_VSA](https://makerworld.com/en/models/3191009-dowel-hanger-and-storage) | Nije preuzet |
+| Zidni nosač za drvene šipke | Aktivan | Zidni nosači | 19 | 544 / 13.4 | [Phillip_VSA](https://makerworld.com/en/models/3191009-dowel-hanger-and-storage) | Nije preuzet |
 | Zidna stanica za reznice | Aktivan | Zidne saksije | 15 | 61 / 2.4 | [anielores](https://makerworld.com/en/models/3543909-propagation-station-the-block) | Nije preuzet |
 | Saksija od užeta | Aktivan | Saksije | 22 | 99 / 5.7 | [PrintMa](https://makerworld.com/en/models/1719881-rope-planter) | Nije preuzet |
 | Postolje za biljke | Aktivan | Saksije | 35 | 499 / 16.7 | [Fodelec](https://makerworld.com/en/models/2066232-plant-stand) | Nije preuzet |
@@ -116,20 +116,20 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Rebrasta kutija za maramice | Aktivan | Kuhinja i kupatilo | 35 | 273 / 9.4 | [objektwrk](https://makerworld.com/en/models/2133509-tissue-box-modern-design) | Nije preuzet |
 | Samoocjedna posudica za sapun | Aktivan | Kuhinja i kupatilo | 15 | 36 / 2.6 | [jormy](https://makerworld.com/en/models/1199126-soap-dish-self-draining) | Nije preuzet |
 | Mačka posudica za sapun | Aktivan | Kuhinja i kupatilo | 15 | 155 / 3.2 | [szeregowybob](https://makerworld.com/en/models/1937323-purrfect-rest-cat-soap-dish) | Nije preuzet |
-| Pladanj Aura | Aktivan | Odlaganje | 22 | 63 / 1.3 | [clube](https://makerworld.com/en/models/3407212-tray-aura) | Nije preuzet |
-| Mjehurasti pladanj | Aktivan | Odlaganje | 19 | 54 / 4.4 | [TheHexArtist](https://makerworld.com/en/models/1924209-minimal-bubble-couch-catch-all-tray) | Nije preuzet |
-| Japandi rebrasti pladanj | Aktivan | Odlaganje | 25 | 67 / 3.9 | [Dot.Design](https://makerworld.com/en/models/2455048-japandi-ribbed-harmony-tray) | Nije preuzet |
-| Ovalni valoviti pladanj | Aktivan | Odlaganje | 22 | 57 / 1.6 | [clube](https://makerworld.com/en/models/3234415-oval-tray-customizable-size) | Nije preuzet |
-| Rebrasta korpica | Aktivan | Odlaganje | 29 | 310 / 11.4 | [Sipowka](https://makerworld.com/en/models/2525763-modern-ribbed-organizer-tray) | Nije preuzet |
-| Bloom zdjelica | Aktivan | Odlaganje | 15 | 18 / 0.7 | [ByAmia](https://makerworld.com/en/models/3058613-bloom-bowl) | Nije preuzet |
+| Pladanj Aura | Aktivan | Posudice i pladnjevi | 22 | 63 / 1.3 | [clube](https://makerworld.com/en/models/3407212-tray-aura) | Nije preuzet |
+| Mjehurasti pladanj | Aktivan | Posudice i pladnjevi | 19 | 54 / 4.4 | [TheHexArtist](https://makerworld.com/en/models/1924209-minimal-bubble-couch-catch-all-tray) | Nije preuzet |
+| Japandi rebrasti pladanj | Aktivan | Posudice i pladnjevi | 25 | 67 / 3.9 | [Dot.Design](https://makerworld.com/en/models/2455048-japandi-ribbed-harmony-tray) | Nije preuzet |
+| Ovalni valoviti pladanj | Aktivan | Posudice i pladnjevi | 22 | 57 / 1.6 | [clube](https://makerworld.com/en/models/3234415-oval-tray-customizable-size) | Nije preuzet |
+| Rebrasta korpica | Aktivan | Nakit i kozmetika | 29 | 310 / 11.4 | [Sipowka](https://makerworld.com/en/models/2525763-modern-ribbed-organizer-tray) | Nije preuzet |
+| Bloom zdjelica | Aktivan | Posudice i pladnjevi | 15 | 18 / 0.7 | [ByAmia](https://makerworld.com/en/models/3058613-bloom-bowl) | Nije preuzet |
 | Svjetleća kugla | Aktivan | Svijećnjaci | 19 | 188 / 5.4 | [Rayxa](https://makerworld.com/en/models/2027232-glowing-tealight-balls-cozy-lamp) | Nije preuzet |
 | Rebrasti svijećnjak za čajnu svijeću | Aktivan | Svijećnjaci | 9 | 18 / 1 | [Furby_3D](https://makerworld.com/en/models/3532886-minimalist-candle-holder-for-led-candles) | Nije preuzet |
 | VØID DROP vaza | Aktivan | Vaze | 39 | 302 / 6.6 | [duemakers](https://makerworld.com/en/models/2351819-void-drop-multi-functional-mindfulness-vase) | Nije preuzet |
-| Polica s kukicama za ključeve | Aktivan | Organizacija | 29 | 187 / 3.7 | [Q_Craft](https://makerworld.com/en/models/2694438-modern-shelf-with-hooks-q_craft) | Nije preuzet |
-| Odlagalište za ključeve | Aktivan | Organizacija | 25 | 58 / 2.3 | [lab_creator](https://makerworld.com/en/models/3452100-key-holder-pocket-organizer-storage) | Nije preuzet |
-| Zidna kuka | Aktivan | Organizacija | 9 | 10 / 0.4 | [yekta](https://makerworld.com/en/models/2124904-wall-hook-coat-hanger-towel-rack) | Nije preuzet |
-| Rebrasti organizer za kozmetiku | Aktivan | Organizacija | 25 | 186 / 7.4 | [biy.shop](https://makerworld.com/en/models/2799359-modern-ribbed-multi-purpose-organizer) | Nije preuzet |
-| Mrežasta čaša | Aktivan | Organizacija | 15 | 153 / 11.2 | [janberrydesign](https://makerworld.com/en/models/1802748-mesh-cup-universal-storage-container) | Nije preuzet |
+| Polica s kukicama za ključeve | Aktivan | Zidni nosači | 29 | 187 / 3.7 | [Q_Craft](https://makerworld.com/en/models/2694438-modern-shelf-with-hooks-q_craft) | Nije preuzet |
+| Odlagalište za ključeve | Aktivan | Zidni nosači | 25 | 58 / 2.3 | [lab_creator](https://makerworld.com/en/models/3452100-key-holder-pocket-organizer-storage) | Nije preuzet |
+| Zidna kuka | Aktivan | Zidni nosači | 9 | 10 / 0.4 | [yekta](https://makerworld.com/en/models/2124904-wall-hook-coat-hanger-towel-rack) | Nije preuzet |
+| Rebrasti organizer za kozmetiku | Aktivan | Nakit i kozmetika | 25 | 186 / 7.4 | [biy.shop](https://makerworld.com/en/models/2799359-modern-ribbed-multi-purpose-organizer) | Nije preuzet |
+| Mrežasta čaša | Aktivan | Radni sto | 15 | 153 / 11.2 | [janberrydesign](https://makerworld.com/en/models/1802748-mesh-cup-universal-storage-container) | Nije preuzet |
 
 ## Naslovna i slike
 

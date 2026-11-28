@@ -1118,3 +1118,9 @@
 @media (prefers-reduced-motion: reduce) {
   .sk { animation: none; }
 }
+
+// Nana line icons inside the gallery arrows and the quantity control.
+:is(.gallery-nav, .lb-nav, .pd-qty-btn) app-noli-icon {
+  width: 20px;
+  height: 20px;
+}

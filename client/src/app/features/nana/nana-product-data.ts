@@ -267,7 +267,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "HeyitsSara",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 72,
     "homeSize": "small"
   },
@@ -347,7 +347,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "janberrydesign",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 47,
     "homeSize": "medium"
   },
@@ -377,7 +377,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "idlemade",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 42,
     "homeSize": "medium"
   },
@@ -397,7 +397,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "vale426",
     "license": "Standard Digital File (lično); autor nudi komercijalnu",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 23,
     "homeSize": "large"
   },
@@ -567,7 +567,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "user_3006526167",
     "license": "CC BY-SA (prodaja dozvoljena uz navođenje autora)",
     "material": "PETG",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 70,
     "homeSize": "small"
   },
@@ -747,7 +747,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "BedriddenDesign",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 87,
     "homeSize": "medium"
   },
@@ -777,7 +777,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "jormy",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 90,
     "homeSize": "medium"
   },
@@ -807,7 +807,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "TheHexArtist",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 93,
     "homeSize": "medium"
   },
@@ -817,7 +817,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Dot.Design",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 94,
     "homeSize": "medium"
   },

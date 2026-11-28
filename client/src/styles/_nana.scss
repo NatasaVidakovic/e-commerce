@@ -44,7 +44,8 @@ html[data-brand="nana"] {
   --nana-text-large: clamp(38px, 4.8vw, 64px);
   --nana-display-weight: 500;
   // Icon font drawn at the same light weight as the 1.4px line icons.
-  --ui-icon-weight: 300;
+  // Material symbols as thin as the Nana line icons (1.4px stroke), so both read as one family.
+  --ui-icon-weight: 250;
   --nana-space-section: clamp(64px, 9vw, 128px);
   --noli-header-height: var(--nana-header-height);
   // A single, highly legible sans for text and headings; the serif stays only in the logo.
@@ -390,6 +391,10 @@ html[data-brand="nana"] {
     flex-shrink: 0;
     line-height: 1;
   }
+  // No bolder icon on hover: the wash behind the control shows the state, the line weight stays the same.
+  :is(button, a, [role='button'], .mat-mdc-menu-item):is(:hover, :focus-visible) .mat-icon.material-symbols-rounded {
+    --ui-icon-weight: 250;
+  }
   .mdc-button__label {
     display: inline-flex;
     align-items: center;
@@ -423,6 +428,12 @@ html[data-brand="nana"] {
   }
   .mat-mdc-menu-item:hover:not([disabled]) {
     background: var(--nana-soft) !important;
+  }
+  .mat-mdc-menu-item app-noli-icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: var(--color-text-tertiary);
   }
   .mat-mdc-menu-item .mat-icon {
     font-size: 20px;
