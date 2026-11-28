@@ -10,6 +10,7 @@ import { NoliIconComponent } from '../../../shared/components/noli-icon/noli-ico
 import { NanaLogoComponent } from '../../../shared/components/nana-logo/nana-logo.component';
 import { Product } from '../../../shared/models/product';
 import { ShopService } from '../../../core/services/shop.service';
+import { FavouritesService } from '../../../core/services/favourites.service';
 import { loadNanaCatalog, nanaCategoryRank } from '../nana-catalog';
 import { NANA_PRODUCT_DATA } from '../nana-product-data';
 
@@ -28,6 +29,9 @@ export class NanaHomeComponent extends HomeComponent {
   readonly account = inject(AccountService);
   private readonly nanaShop = inject(ShopService);
   private readonly adding = signal<ReadonlySet<number>>(new Set());
+  private readonly favourites = inject(FavouritesService);
+  private readonly favouriteIds = signal<ReadonlySet<number>>(new Set());
+  private readonly savingFavourites = signal<ReadonlySet<number>>(new Set());
 
   readonly showHeroImage = computed(() => this.nanaTheme.themeConfig().showWelcomeImage !== false);
   // Three studio photographs of printed pieces fill the entrance; an administrator's welcome image takes the first place.
@@ -62,6 +66,7 @@ export class NanaHomeComponent extends HomeComponent {
   override ngOnInit(): void {
     super.ngOnInit();
     this.loadCollection();
+    this.loadFavourites();
   }
 
   // Only pieces that suit the Nana look; the base loader would include Noli demo records.
@@ -71,7 +76,8 @@ export class NanaHomeComponent extends HomeComponent {
     loadNanaCatalog(this.nanaShop).subscribe({
       next: ({ products }) => {
         // One natural flow: category by category, then the curated order, then by name.
-        this.collectionProducts = [...products].sort((a, b) =>
+        // The home gallery shows pieces whose first photo is light; the rest stay in the shop.
+        this.collectionProducts = [...products].filter(p => NANA_PRODUCT_DATA[p.name]?.homeGallery !== false).sort((a, b) =>
           nanaCategoryRank(a.productType?.name || a.type) - nanaCategoryRank(b.productType?.name || b.type)
           || (NANA_PRODUCT_DATA[a.name]?.homeOrder ?? Number.MAX_SAFE_INTEGER)
           - (NANA_PRODUCT_DATA[b.name]?.homeOrder ?? Number.MAX_SAFE_INTEGER)
@@ -79,6 +85,45 @@ export class NanaHomeComponent extends HomeComponent {
         this.collectionLoading = false;
       },
       error: () => { this.collectionError = true; this.collectionLoading = false; },
+    });
+  }
+
+  isFavourite(id: number): boolean {
+    return this.favouriteIds().has(id);
+  }
+
+  savingFavourite(id: number): boolean {
+    return this.savingFavourites().has(id);
+  }
+
+  private loadFavourites(): void {
+    if (!this.account.currentUser() || this.account.isAdmin()) return;
+    this.favourites.getFavouriteProducts().subscribe({
+      next: list => this.favouriteIds.set(new Set(list.map(f => f.productId))),
+      error: () => this.favouriteIds.set(new Set()),
+    });
+  }
+
+  /** Guests are sent to sign in and come back here; signed-in customers toggle the heart in place. */
+  toggleFavourite(product: Product): void {
+    if (!this.account.currentUser()) {
+      this.nanaRouter.navigate(['/account/login'], { queryParams: { returnUrl: '/' } });
+      return;
+    }
+    const id = product.id;
+    if (this.savingFavourite(id)) return;
+    const wasFavourite = this.isFavourite(id);
+    const update = (set: ReadonlySet<number>, add: boolean) => { const next = new Set(set); if (add) next.add(id); else next.delete(id); return next; };
+    this.savingFavourites.update(s => update(s, true));
+    this.favouriteIds.update(s => update(s, !wasFavourite));
+    const request = wasFavourite ? this.favourites.removeFromFavourites(id) : this.favourites.addToFavourites(id);
+    request.subscribe({
+      next: () => this.savingFavourites.update(s => update(s, false)),
+      error: () => {
+        this.favouriteIds.update(s => update(s, wasFavourite));
+        this.savingFavourites.update(s => update(s, false));
+        this.snack.error(wasFavourite ? 'ERROR_MESSAGES.FAILED_REMOVE_FAVORITES' : 'ERROR_MESSAGES.FAILED_ADD_FAVORITES');
+      },
     });
   }
 

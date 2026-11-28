@@ -83,7 +83,8 @@
       <!-- Favourite button -->
       <button
         mat-icon-button
-        *ngIf="loggedIn && !accountService.isAdmin()"
+        class="product-fav"
+        *ngIf="!accountService.isAdmin()"
         [class.text-favorite]="isFavourite"
         [class.text-gray-400]="!isFavourite"
         [attr.aria-label]="(isFavourite ? 'NOLI.REMOVE_FAVOURITE' : 'NOLI.ADD_FAVOURITE') | translate: {name: (product.name | catalogText)}"

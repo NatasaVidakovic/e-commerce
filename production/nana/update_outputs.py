@@ -22,10 +22,10 @@ for row in rows:
 seed_keys = ['name', 'description', 'price', 'category', 'slug', 'imageCount', 'primaryImage', 'personalizable', 'suggested', 'bestSelling', 'isActive', 'restoreQuantityInStock']
 (ROOT / 'Infrastructure/Data/SeedData/nana-catalog.json').write_text(json.dumps([{k:r[k] for k in seed_keys} for r in rows], ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 assert sorted(r['homeOrder'] for r in rows) == list(range(len(rows)))
-public_keys = ['sourceUrl', 'originalDesign', 'designer', 'license', 'material', 'imageKind', 'homeOrder', 'homeSize']
+public_keys = ['sourceUrl', 'originalDesign', 'designer', 'license', 'material', 'imageKind', 'homeOrder', 'homeSize', 'homeGallery']
 public = {r['name']:{k:r[k] for k in public_keys} for r in active}
 (ROOT / 'client/src/app/features/nana/nana-product-data.ts').write_text(
-    "export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; }\n\n"
+    "export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; homeGallery: boolean; }\n\n"
     + 'export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = '
     + json.dumps(public, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
 

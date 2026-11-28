@@ -1,4 +1,4 @@
-export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; }
+export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; homeGallery: boolean; }
 
 export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
   "Cumulis lampa": {
@@ -9,7 +9,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 2,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Lampa na tronošcu": {
     "sourceUrl": "https://makerworld.com/en/models/1532481-table-lamp-with-tripod",
@@ -19,7 +20,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 1,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Rebrasta LED lampa": {
     "sourceUrl": "https://makerworld.com/en/models/1299361-led-lamp-kit-001",
@@ -29,7 +31,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 4,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Lampa od listića": {
     "sourceUrl": "https://makerworld.com/en/models/1141880-leaf-lamp",
@@ -39,7 +42,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 0,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Valovita lampa": {
     "sourceUrl": "https://makerworld.com/en/models/2837108-lampe-wavy-design-moderne-ambiance-cosy",
@@ -49,7 +53,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 3,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Origami lampica": {
     "sourceUrl": "https://makerworld.com/en/models/1871775-table-tealight-lamp-set-2",
@@ -59,7 +64,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 14,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Saćasta vaza": {
     "sourceUrl": "https://www.thingiverse.com/thing:2376777",
@@ -69,7 +75,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 37,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Zephyr vaza": {
     "sourceUrl": "https://www.myminifactory.com/object/3d-print-zephyr-vase-81577",
@@ -79,7 +86,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 10,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "ZARA vaza": {
     "sourceUrl": "https://makerworld.com/en/models/1906003-japandi-vase-zara-minimalist-wavy-design",
@@ -89,7 +97,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 7,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Aurelia vaze": {
     "sourceUrl": "https://makerworld.com/en/models/2075596-aurelia-minimalist-scandinavian-vases",
@@ -99,7 +108,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 5,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Rebrasta vaza": {
     "sourceUrl": "https://makerworld.com/en/models/1655543-vase",
@@ -109,7 +119,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 6,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Japandi set": {
     "sourceUrl": "https://makerworld.com/en/models/3496927-japandi-decor-set-small-flower",
@@ -119,7 +130,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 22,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Geometrijske saksije": {
     "sourceUrl": "https://www.thingiverse.com/thing:4591435",
@@ -129,7 +141,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "original-photo",
     "homeOrder": 19,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Duga rebrasta saksija": {
     "sourceUrl": "https://makerworld.com/en/models/2128161-stackable-long-modern-planter-organizer-with-lid",
@@ -139,7 +152,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 11,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Mačka saksija": {
     "sourceUrl": "https://makerworld.com/en/models/1904396-planter-cat",
@@ -149,7 +163,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 35,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Zidna saksija": {
     "sourceUrl": "https://makerworld.com/en/models/1266126-arc-textured-wall-planter-art-deco",
@@ -159,7 +174,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "original-photo",
     "homeOrder": 20,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Jastučasta saksija": {
     "sourceUrl": "https://makerworld.com/en/models/1972600-planter",
@@ -169,7 +185,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 21,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Rebrasta zdjela": {
     "sourceUrl": "https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things",
@@ -179,7 +196,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": false
   },
   "Mrežasta zdjela": {
     "sourceUrl": "https://makerworld.com/en/models/1761983-mesh-bowl-2-0",
@@ -189,7 +207,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 13,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Okrugla posudica": {
     "sourceUrl": "https://makerworld.com/en/models/2894738-bobbly-tray-parametric",
@@ -199,7 +218,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 52,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Posudica srce": {
     "sourceUrl": "https://makerworld.com/en/models/2894738-bobbly-tray-parametric",
@@ -209,7 +229,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 53,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Japandi svijećnjaci": {
     "sourceUrl": "https://makerworld.com/en/models/1889152-modern-candleholder-japandi-duo",
@@ -219,7 +240,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 39,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Svijećnjaci štapići": {
     "sourceUrl": "https://makerworld.com/en/models/1930558-simple-and-modern-candle-stick",
@@ -229,7 +251,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 38,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Rebrasta jelka lampa": {
     "sourceUrl": "https://makerworld.com/en/models/796415-modern-christmas-tree-lamp",
@@ -239,7 +262,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 28,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Japandi jelka": {
     "sourceUrl": "https://makerworld.com/en/models/3454676-japandi-christmas-tree",
@@ -249,7 +273,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 30,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Spiralna jelka": {
     "sourceUrl": "https://makerworld.com/en/models/1973719-minimal-spiral-christmas-tree-led-candle-holder",
@@ -259,7 +284,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 29,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Origami zvijezda": {
     "sourceUrl": "https://makerworld.com/en/models/3471972-foldstar-origami-look-christmas-star-ornaments",
@@ -269,7 +295,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 72,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Čipkasta pahulja": {
     "sourceUrl": "https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree",
@@ -279,7 +306,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 73,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Zvjezdasta pahulja": {
     "sourceUrl": "https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree",
@@ -289,7 +317,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 74,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Listić posudice": {
     "sourceUrl": "https://makerworld.com/en/models/1975425-leaf-dishes",
@@ -299,7 +328,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 51,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Rebrasta kutija": {
     "sourceUrl": "https://makerworld.com/en/models/1895931-jewelry-box",
@@ -309,7 +339,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 41,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Kutija s ladicama": {
     "sourceUrl": "https://makerworld.com/en/models/1168960-earring-jewelry-box-with-drawer-organizing-options",
@@ -319,7 +350,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 15,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": false
   },
   "Stalak za ogrlice": {
     "sourceUrl": "https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand",
@@ -329,7 +361,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 18,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Konus za prstenje": {
     "sourceUrl": "https://makerworld.com/en/models/2455639-it-s-a-cone",
@@ -339,7 +372,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 69,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Rebrasta kutijica": {
     "sourceUrl": "https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design",
@@ -349,7 +383,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 47,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Kutija s uzorkom": {
     "sourceUrl": "https://makerworld.com/en/models/1094730-storage-box",
@@ -359,7 +394,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 48,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Kutija sa šarkom": {
     "sourceUrl": "https://makerworld.com/en/models/191430-print-in-place-box-container-with-lid",
@@ -369,7 +405,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 49,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Rebrasta čaša za četkice": {
     "sourceUrl": "https://makerworld.com/en/models/1959937-fluted-makeup-brush-holder-pen-pencil-cup",
@@ -379,7 +416,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 42,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Torbica za četkice": {
     "sourceUrl": "https://makerworld.com/en/models/1997613-sculptural-drawstring-makeup-brush-organizer",
@@ -389,7 +427,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 45,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Nordijski organizer": {
     "sourceUrl": "https://makerworld.com/en/models/3109968-nordic-ribbed-multi-organizer",
@@ -399,7 +438,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 23,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Kutija za vatu i štapiće": {
     "sourceUrl": "https://makerworld.com/en/models/3431613-cotton-swab-pad-organizer",
@@ -409,7 +449,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 44,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Rebrasti organizer za četkice": {
     "sourceUrl": "https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle",
@@ -419,7 +460,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 43,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Balerina za gumice": {
     "sourceUrl": "https://makerworld.com/en/models/1384274-ballerina-2-tier-scrunchie-holder-stand",
@@ -429,7 +471,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 26,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Stalak za gumice": {
     "sourceUrl": "https://makerworld.com/en/models/2103952-hair-scrunchie-holder-stand-compact-organizer",
@@ -439,7 +482,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 27,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Biserni okvir": {
     "sourceUrl": "https://makerworld.com/en/models/3081822-pearl-bubble-picture-frame",
@@ -449,7 +493,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 17,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Instax okvir": {
     "sourceUrl": "https://makerworld.com/en/models/3201572-instax-mini-bubble-frame-all-magnets-stand",
@@ -459,7 +504,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 63,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Srce za polaroid": {
     "sourceUrl": "https://makerworld.com/en/models/1035625-heart-photo-stand-for-polaroids",
@@ -469,7 +515,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 64,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Kumo okvir": {
     "sourceUrl": "https://makerworld.com/en/models/2979760-kumo-frame-japandi-snap-fit-photo-frame-10x15-cm",
@@ -479,7 +526,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 16,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Stalak za slušalice": {
     "sourceUrl": "https://thangs.com/m/1101828",
@@ -489,7 +537,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 9,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   "Maca stalak za telefon": {
     "sourceUrl": "https://makerworld.com/en/models/1689162-cute-kitty-phone-holder-q_craft",
@@ -499,7 +548,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 46,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Mašna stalak za telefon": {
     "sourceUrl": "https://makerworld.com/en/models/3414540-sweet-bow-phone-stand",
@@ -509,7 +559,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 65,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Stalak za tablet": {
     "sourceUrl": "https://makerworld.com/en/models/3516972-modern-tablet-holder",
@@ -519,7 +570,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 36,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Futrola za AirPods Pro 2": {
     "sourceUrl": "https://makerworld.com/en/models/1931388-airpods-pro-2-honeycomb-case",
@@ -529,7 +581,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 77,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Spirala podmetači": {
     "sourceUrl": "https://makerworld.com/en/models/663768-intertwining-drink-coaster",
@@ -539,7 +592,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 54,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Monstera podmetači": {
     "sourceUrl": "https://makerworld.com/en/models/3337911-monstera-leaf-coasters-with-holder",
@@ -549,7 +603,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 55,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Jelka podmetači": {
     "sourceUrl": "https://makerworld.com/en/models/3462443-christmas-tree-coaster-set-stackable-storage",
@@ -559,7 +614,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 32,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Zen podmetači": {
     "sourceUrl": "https://makerworld.com/en/models/2766283-zen-ring-coaster-japandi-style-stackable",
@@ -569,7 +625,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 70,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Podmetači s držačem": {
     "sourceUrl": "https://makerworld.com/en/models/3646164-minimalist-coaster-set-with-matching-holder",
@@ -579,7 +636,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 56,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Cvjetni podmetač": {
     "sourceUrl": "https://makerworld.com/en/models/137264-flower-coaster",
@@ -589,7 +647,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 71,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Cvjetni straničnici": {
     "sourceUrl": "https://makerworld.com/en/models/2823261-floral-paperclip-bookmarks-cute-flower-set",
@@ -599,7 +658,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 79,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": false
   },
   "Čipkasti straničnik": {
     "sourceUrl": "https://makerworld.com/en/models/2773601-flower-cutout-bookmark-fast-single-color-print",
@@ -609,7 +669,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 78,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Ukras s imenom": {
     "sourceUrl": "https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name",
@@ -619,7 +680,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 75,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Ovalna tacna": {
     "sourceUrl": "https://www.thingiverse.com/thing:2333962",
@@ -629,7 +691,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "stl-render",
     "homeOrder": 50,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Mjesečeva posudica": {
     "sourceUrl": "https://www.thingiverse.com/thing:4898859",
@@ -639,7 +702,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "stl-render",
     "homeOrder": 67,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Rebrasta kvadratna posudica": {
     "sourceUrl": "https://www.thingiverse.com/thing:7334153",
@@ -649,7 +713,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "stl-render",
     "homeOrder": 58,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Rebrasta okrugla posudica": {
     "sourceUrl": "https://www.thingiverse.com/thing:7333543",
@@ -659,7 +724,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "stl-render",
     "homeOrder": 60,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Rebrasta cvjetna posudica": {
     "sourceUrl": "https://www.thingiverse.com/thing:7334154",
@@ -669,7 +735,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "stl-render",
     "homeOrder": 59,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   "Zidna saksija s pliticom": {
     "sourceUrl": "https://makerworld.com/en/models/1690677-wall-mounted-plant-pot-with-removable-drip-tray",
@@ -679,7 +746,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 80,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Saksije na drvenoj šipki": {
     "sourceUrl": "https://makerworld.com/en/models/2782588-vertical-pot-planter",
@@ -689,7 +757,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 81,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Japandi zidna vaza": {
     "sourceUrl": "https://makerworld.com/en/models/2068891-japandi-vase-for-an-acoustic-wall",
@@ -699,7 +768,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 82,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Zidni nosač za drvene šipke": {
     "sourceUrl": "https://makerworld.com/en/models/3191009-dowel-hanger-and-storage",
@@ -709,7 +779,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 83,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Zidna stanica za reznice": {
     "sourceUrl": "https://makerworld.com/en/models/3543909-propagation-station-the-block",
@@ -719,7 +790,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 84,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Saksija od užeta": {
     "sourceUrl": "https://makerworld.com/en/models/1719881-rope-planter",
@@ -729,7 +801,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 85,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Postolje za biljke": {
     "sourceUrl": "https://makerworld.com/en/models/2066232-plant-stand",
@@ -739,7 +812,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 86,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Lučni držač za salvete": {
     "sourceUrl": "https://makerworld.com/en/models/1941708-arch-napkin-holder",
@@ -749,7 +823,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 87,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Monstera držač za salvete": {
     "sourceUrl": "https://makerworld.com/en/models/1995317-monstera-napkin-holder",
@@ -759,7 +834,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 88,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Rebrasta kutija za maramice": {
     "sourceUrl": "https://makerworld.com/en/models/2133509-tissue-box-modern-design",
@@ -769,7 +845,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 89,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Samoocjedna posudica za sapun": {
     "sourceUrl": "https://makerworld.com/en/models/1199126-soap-dish-self-draining",
@@ -779,7 +856,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 90,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Mačka posudica za sapun": {
     "sourceUrl": "https://makerworld.com/en/models/1937323-purrfect-rest-cat-soap-dish",
@@ -789,7 +867,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 91,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Pladanj Aura": {
     "sourceUrl": "https://makerworld.com/en/models/3407212-tray-aura",
@@ -799,7 +878,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 92,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Mjehurasti pladanj": {
     "sourceUrl": "https://makerworld.com/en/models/1924209-minimal-bubble-couch-catch-all-tray",
@@ -809,7 +889,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 93,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Japandi rebrasti pladanj": {
     "sourceUrl": "https://makerworld.com/en/models/2455048-japandi-ribbed-harmony-tray",
@@ -819,7 +900,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 94,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Ovalni valoviti pladanj": {
     "sourceUrl": "https://makerworld.com/en/models/3234415-oval-tray-customizable-size",
@@ -829,7 +911,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 95,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Rebrasta korpica": {
     "sourceUrl": "https://makerworld.com/en/models/2525763-modern-ribbed-organizer-tray",
@@ -839,7 +922,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 96,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Bloom zdjelica": {
     "sourceUrl": "https://makerworld.com/en/models/3058613-bloom-bowl",
@@ -849,7 +933,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 97,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Svjetleća kugla": {
     "sourceUrl": "https://makerworld.com/en/models/2027232-glowing-tealight-balls-cozy-lamp",
@@ -859,7 +944,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 98,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Rebrasti svijećnjak za čajnu svijeću": {
     "sourceUrl": "https://makerworld.com/en/models/3532886-minimalist-candle-holder-for-led-candles",
@@ -869,7 +955,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 99,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "VØID DROP vaza": {
     "sourceUrl": "https://makerworld.com/en/models/2351819-void-drop-multi-functional-mindfulness-vase",
@@ -879,7 +966,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 100,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Polica s kukicama za ključeve": {
     "sourceUrl": "https://makerworld.com/en/models/2694438-modern-shelf-with-hooks-q_craft",
@@ -889,7 +977,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 101,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Odlagalište za ključeve": {
     "sourceUrl": "https://makerworld.com/en/models/3452100-key-holder-pocket-organizer-storage",
@@ -899,7 +988,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 102,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Zidna kuka": {
     "sourceUrl": "https://makerworld.com/en/models/2124904-wall-hook-coat-hanger-towel-rack",
@@ -909,7 +999,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 103,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   "Rebrasti organizer za kozmetiku": {
     "sourceUrl": "https://makerworld.com/en/models/2799359-modern-ribbed-multi-purpose-organizer",
@@ -919,7 +1010,8 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 104,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   "Mrežasta čaša": {
     "sourceUrl": "https://makerworld.com/en/models/1802748-mesh-cup-universal-storage-container",
@@ -929,6 +1021,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "original-photo",
     "homeOrder": 105,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   }
 };

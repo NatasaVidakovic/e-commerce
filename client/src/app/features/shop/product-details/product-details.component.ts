@@ -293,6 +293,11 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
   }
 
   toggleFavorite(event: MouseEvent): void {
+    // Guests see the heart too; it takes them to sign in and back to this product.
+    if (!this.accountService.currentUser()) {
+      this.router.navigate(['/account/login'], { queryParams: { returnUrl: this.router.url } });
+      return;
+    }
     if (!this.product || this.savingFavourite()) return;
     const button = event.currentTarget as HTMLElement;
     this.savingFavourite.set(true);
