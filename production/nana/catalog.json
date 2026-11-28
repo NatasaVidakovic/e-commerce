@@ -67,7 +67,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Lampa na tronošcu",
@@ -128,7 +129,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta LED lampa",
@@ -192,7 +194,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Lampa od listića",
@@ -253,7 +256,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Valovita lampa",
@@ -314,7 +318,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Origami lampica",
@@ -382,7 +387,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Saćasta vaza",
@@ -443,7 +449,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Zephyr vaza",
@@ -498,7 +505,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "ZARA vaza",
@@ -561,7 +569,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Aurelia vaze",
@@ -627,7 +636,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta vaza",
@@ -690,7 +700,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Japandi set",
@@ -756,7 +767,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Geometrijske saksije",
@@ -811,7 +823,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Duga rebrasta saksija",
@@ -874,7 +887,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Mačka saksija",
@@ -935,7 +949,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Zidna saksija",
@@ -996,7 +1011,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Jastučasta saksija",
@@ -1059,7 +1075,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta zdjela",
@@ -1122,7 +1139,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": false
   },
   {
     "name": "Mrežasta zdjela",
@@ -1183,7 +1201,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Okrugla posudica",
@@ -1246,7 +1265,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Posudica srce",
@@ -1309,7 +1329,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Japandi svijećnjaci",
@@ -1373,7 +1394,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Svijećnjaci štapići",
@@ -1434,7 +1456,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta jelka lampa",
@@ -1498,7 +1521,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Japandi jelka",
@@ -1559,7 +1583,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Spiralna jelka",
@@ -1620,7 +1645,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Origami zvijezda",
@@ -1681,7 +1707,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Čipkasta pahulja",
@@ -1747,7 +1774,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Zvjezdasta pahulja",
@@ -1813,7 +1841,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Orašar",
@@ -1874,7 +1903,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 27.11.2026. uklonio figurice bez funkcije i ukrase koji mu se ne dopadaju.",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Jelen",
@@ -1937,7 +1967,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 27.11.2026. uklonio figurice bez funkcije i ukrase koji mu se ne dopadaju.",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Meda s kapom",
@@ -2001,7 +2032,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 27.11.2026. uklonio figurice bez funkcije i ukrase koji mu se ne dopadaju.",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Anđeo svijećnjak",
@@ -2064,7 +2096,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 27.11.2026. uklonio figurice bez funkcije i ukrase koji mu se ne dopadaju.",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Listić posudice",
@@ -2125,7 +2158,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta kutija",
@@ -2188,7 +2222,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Kutija s ladicama",
@@ -2251,7 +2286,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": false
   },
   {
     "name": "Stalak za ogrlice",
@@ -2312,7 +2348,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Konus za prstenje",
@@ -2378,7 +2415,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta kutijica",
@@ -2439,7 +2477,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Kutija s uzorkom",
@@ -2504,7 +2543,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Kutija sa šarkom",
@@ -2567,7 +2607,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta čaša za četkice",
@@ -2630,7 +2671,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Torbica za četkice",
@@ -2691,7 +2733,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Nordijski organizer",
@@ -2752,7 +2795,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Kutija za vatu i štapiće",
@@ -2813,7 +2857,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Rebrasti organizer za četkice",
@@ -2876,7 +2921,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Balerina za gumice",
@@ -2937,7 +2983,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Stalak za gumice",
@@ -2998,7 +3045,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Biserni okvir",
@@ -3064,7 +3112,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Instax okvir",
@@ -3129,7 +3178,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Srce za polaroid",
@@ -3190,7 +3240,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Kumo okvir",
@@ -3251,7 +3302,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Polarni medvjed",
@@ -3314,7 +3366,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 27.11.2026. uklonio figurice bez funkcije i ukrase koji mu se ne dopadaju.",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Mali meda",
@@ -3377,7 +3430,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 27.11.2026. uklonio figurice bez funkcije i ukrase koji mu se ne dopadaju.",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Flusso skulptura",
@@ -3440,7 +3494,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 27.11.2026. uklonio figurice bez funkcije i ukrase koji mu se ne dopadaju.",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Stalak za slušalice",
@@ -3495,7 +3550,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "large"
+    "homeSize": "large",
+    "homeGallery": true
   },
   {
     "name": "Maca stalak za telefon",
@@ -3558,7 +3614,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Mašna stalak za telefon",
@@ -3621,7 +3678,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Stalak za tablet",
@@ -3682,7 +3740,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Futrola za AirPods Pro 2",
@@ -3743,7 +3802,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Spirala podmetači",
@@ -3807,7 +3867,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Monstera podmetači",
@@ -3862,7 +3923,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Jelka podmetači",
@@ -3932,7 +3994,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Zen podmetači",
@@ -3996,7 +4059,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Podmetači s držačem",
@@ -4057,7 +4121,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Cvjetni podmetač",
@@ -4118,7 +4183,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Cvjetni straničnici",
@@ -4179,7 +4245,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": false
   },
   {
     "name": "Čipkasti straničnik",
@@ -4240,7 +4307,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Slovo s imenom",
@@ -4297,7 +4365,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Ime u pisanim slovima",
@@ -4360,7 +4429,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Ime za policu",
@@ -4423,7 +4493,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Ukras s imenom",
@@ -4484,7 +4555,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Držač za olovke s imenom",
@@ -4547,7 +4619,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Topper za tortu s imenom",
@@ -4604,7 +4677,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Ovalna tacna",
@@ -4667,7 +4741,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Mjesečeva posudica",
@@ -4730,7 +4805,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta klizna kutija",
@@ -4793,7 +4869,8 @@
     "storefrontStatus": "archived-owner-rejected",
     "archivalReason": "Vlasnik je zatražio uklanjanje samo ovog proizvoda (ID 158).",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta kvadratna posudica",
@@ -4856,7 +4933,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta okrugla posudica",
@@ -4919,7 +4997,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta cvjetna posudica",
@@ -4982,7 +5061,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": 12,
-    "homeSize": "small"
+    "homeSize": "small",
+    "homeGallery": true
   },
   {
     "name": "Zidna saksija s pliticom",
@@ -5043,7 +5123,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Saksije na drvenoj šipki",
@@ -5104,7 +5185,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Japandi zidna vaza",
@@ -5165,7 +5247,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Zidni nosač za drvene šipke",
@@ -5226,7 +5309,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Zidna stanica za reznice",
@@ -5287,7 +5371,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Saksija od užeta",
@@ -5348,7 +5433,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Postolje za biljke",
@@ -5409,7 +5495,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Lučni držač za salvete",
@@ -5470,7 +5557,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Monstera držač za salvete",
@@ -5531,7 +5619,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Rebrasta kutija za maramice",
@@ -5592,7 +5681,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Samoocjedna posudica za sapun",
@@ -5653,7 +5743,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Mačka posudica za sapun",
@@ -5714,7 +5805,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Pladanj Aura",
@@ -5775,7 +5867,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Mjehurasti pladanj",
@@ -5836,7 +5929,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Japandi rebrasti pladanj",
@@ -5897,7 +5991,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Ovalni valoviti pladanj",
@@ -5958,7 +6053,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Rebrasta korpica",
@@ -6019,7 +6115,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Bloom zdjelica",
@@ -6080,7 +6177,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Svjetleća kugla",
@@ -6141,7 +6239,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Rebrasti svijećnjak za čajnu svijeću",
@@ -6202,7 +6301,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "VØID DROP vaza",
@@ -6263,7 +6363,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Polica s kukicama za ključeve",
@@ -6324,7 +6425,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Odlagalište za ključeve",
@@ -6385,7 +6487,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Zidna kuka",
@@ -6446,7 +6549,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": false
   },
   {
     "name": "Rebrasti organizer za kozmetiku",
@@ -6507,7 +6611,8 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   },
   {
     "name": "Mrežasta čaša",
@@ -6568,6 +6673,7 @@
     "storefrontStatus": "active",
     "archivalReason": "",
     "restoreQuantityInStock": null,
-    "homeSize": "medium"
+    "homeSize": "medium",
+    "homeGallery": true
   }
 ]

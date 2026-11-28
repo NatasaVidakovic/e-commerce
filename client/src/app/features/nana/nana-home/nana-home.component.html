@@ -20,7 +20,6 @@
       <p>{{ heroSubtitle() || ('NANA.HERO_TEXT' | translate) }}</p>
       <div class="hero-actions">
         <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
-        <a routerLink="/about" class="hero-link">{{ 'NANA.STORY' | translate }}</a>
       </div>
     </div>
     <app-nana-logo class="hero-logo" />
@@ -43,6 +42,11 @@
         <img [src]="product.pictureUrl" [alt]="product.name" loading="lazy" />
       </a>
       @if (!account.isAdmin()) {
+        <button type="button" class="piece-fav" [class.is-fav]="isFavourite(product.id)" (click)="toggleFavourite(product)"
+          [disabled]="savingFavourite(product.id)" [attr.aria-pressed]="isFavourite(product.id)"
+          [attr.aria-label]="(isFavourite(product.id) ? 'NOLI.REMOVE_FAVOURITE' : 'NOLI.ADD_FAVOURITE') | translate: { name: product.name }">
+          <app-noli-icon name="heart" [filled]="isFavourite(product.id)" />
+        </button>
         <button type="button" class="piece-add" (click)="addToBag(product)"
           [disabled]="isAdding(product.id) || product.quantityInStock === 0" [attr.aria-busy]="isAdding(product.id)"
           [attr.aria-label]="'NOLI.ADD_PRODUCT' | translate: { name: product.name }">
