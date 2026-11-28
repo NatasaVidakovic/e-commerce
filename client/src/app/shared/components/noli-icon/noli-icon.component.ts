@@ -23,6 +23,16 @@ import { BrandingService } from '../../../core/services/branding.service';
           @case ('shield') { <path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6Z"/><path d="m9 12 2 2 4-4"/> }
           @case ('filter') { <path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/> }
           @case ('grid') { <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/> }
+          @case ('chevron-left') { <path d="m14.5 5.5-6.5 6.5 6.5 6.5"/> }
+          @case ('chevron-right') { <path d="m9.5 5.5 6.5 6.5-6.5 6.5"/> }
+          @case ('trash') { <path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13"/><path d="M10.5 11v5.5M13.5 11v5.5"/> }
+          @case ('orders') { <path d="M6 3.5h12v17l-2-1.3-2 1.3-2-1.3-2 1.3-2-1.3-2 1.3z"/><path d="M9 8.5h6M9 12h6M9 15.5h3"/> }
+          @case ('logout') { <path d="M10 4.5H5.5v15H10"/><path d="M14 8l4 4-4 4M18 12H9"/> }
+          @case ('login') { <path d="M14 4.5h4.5v15H14"/><path d="M9 8l4 4-4 4M13 12H4"/> }
+          @case ('user-plus') { <circle cx="10" cy="8.5" r="3.5"/><path d="M3.5 20a6.5 6.5 0 0 1 13 0M18.5 8v6M15.5 11h6"/> }
+          @case ('globe') { <circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5s1.1-5.9 3.6-8.5z"/> }
+          @case ('chart') { <path d="M4 20h16M7 16.5V11M12 16.5V6.5M17 16.5v-4"/> }
+          @case ('doc') { <path d="M6.5 3.5h7l4 4v13h-11z"/><path d="M13.5 3.5v4h4M9.5 12.5h5M9.5 16h5"/> }
           @case ('step-order') { <path d="M5.5 8h13l-1.2 12H6.7z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/> }
           @case ('step-print') { <rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 7.5h17"/><path d="M10.5 7.5h3L12 10z"/><path d="M9 16.8h6M9.5 14.8h5M10.2 12.8h3.6"/><path d="M6 18.8h12"/> }
           @case ('step-pack') { <path d="M3.5 8.2 12 4l8.5 4.2v8.6L12 21l-8.5-4.2z"/><path d="M3.5 8.2 12 12.4l8.5-4.2M12 12.4V21"/><path d="m7.8 6.1 8.4 4.2"/> }

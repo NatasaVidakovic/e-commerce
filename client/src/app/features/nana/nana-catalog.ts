@@ -17,8 +17,7 @@ export const isNanaPiece = (product: Pick<Product, 'brand'>): boolean =>
 
 /** The order in which Nana categories are shown; categories not listed follow alphabetically. */
 export const NANA_CATEGORY_ORDER: readonly string[] = [
-  'Lampe', 'Vaze', 'Saksije', 'Zidne saksije', 'Svijećnjaci', 'Odlaganje', 'Organizacija', 'Kuhinja i kupatilo',
-  'Podmetači', 'Okviri za slike', 'Novogodišnji ukrasi', 'Straničnici',
+  'Lampe', 'Svijećnjaci', 'Vaze', 'Saksije', 'Zidne saksije', 'Posudice i pladnjevi', 'Kutije', 'Nakit i kozmetika', 'Kuhinja i kupatilo', 'Radni sto', 'Zidni nosači', 'Podmetači', 'Okviri za slike', 'Straničnici', 'Novogodišnji ukrasi',
 ];
 
 export const nanaCategoryRank = (category: string | undefined): number => {

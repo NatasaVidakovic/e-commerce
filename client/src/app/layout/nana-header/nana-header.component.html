@@ -32,20 +32,20 @@
     @if (accountService.currentUser()) {
       <span class="account-email">{{ accountService.currentUser()?.email }}</span>
       @if (accountService.isAdmin()) {
-        <button mat-menu-item routerLink="/admin"><mat-icon>dashboard</mat-icon>{{ 'NAVIGATION.ADMIN' | translate }}</button>
-        <button mat-menu-item routerLink="/admin/statistics"><mat-icon>bar_chart</mat-icon>{{ 'NAVIGATION.STATISTICS' | translate }}</button>
-        <button mat-menu-item routerLink="/admin/reports"><mat-icon>description</mat-icon>{{ 'NAVIGATION.REPORTS' | translate }}</button>
+        <button mat-menu-item routerLink="/admin"><app-noli-icon name="grid" />{{ 'NAVIGATION.ADMIN' | translate }}</button>
+        <button mat-menu-item routerLink="/admin/statistics"><app-noli-icon name="chart" />{{ 'NAVIGATION.STATISTICS' | translate }}</button>
+        <button mat-menu-item routerLink="/admin/reports"><app-noli-icon name="doc" />{{ 'NAVIGATION.REPORTS' | translate }}</button>
       } @else {
-        <button mat-menu-item routerLink="/orders"><mat-icon>receipt_long</mat-icon>{{ 'NAVIGATION.ORDERS' | translate }}</button>
-        <button mat-menu-item routerLink="/favourites"><mat-icon>favorite_border</mat-icon>{{ 'NAVIGATION.FAVOURITES' | translate }}</button>
+        <button mat-menu-item routerLink="/orders"><app-noli-icon name="orders" />{{ 'NAVIGATION.ORDERS' | translate }}</button>
+        <button mat-menu-item routerLink="/favourites"><app-noli-icon name="heart" />{{ 'NAVIGATION.FAVOURITES' | translate }}</button>
       }
-      <button mat-menu-item (click)="logout()"><mat-icon>logout</mat-icon>{{ 'NAVIGATION.LOG_OUT' | translate }}</button>
+      <button mat-menu-item (click)="logout()"><app-noli-icon name="logout" />{{ 'NAVIGATION.LOG_OUT' | translate }}</button>
     } @else {
-      <button mat-menu-item routerLink="/account/login"><mat-icon>login</mat-icon>{{ 'NAVIGATION.LOG_IN' | translate }}</button>
-      <button mat-menu-item routerLink="/account/register"><mat-icon>person_add</mat-icon>{{ 'NAVIGATION.REGISTER' | translate }}</button>
+      <button mat-menu-item routerLink="/account/login"><app-noli-icon name="login" />{{ 'NAVIGATION.LOG_IN' | translate }}</button>
+      <button mat-menu-item routerLink="/account/register"><app-noli-icon name="user-plus" />{{ 'NAVIGATION.REGISTER' | translate }}</button>
     }
     <button mat-menu-item (click)="switchLanguage(currentLang === 'sr' ? 'en' : 'sr')">
-      <mat-icon>language</mat-icon>{{ currentLang === 'sr' ? 'English' : 'Srpski' }}
+      <app-noli-icon name="globe" />{{ currentLang === 'sr' ? 'English' : 'Srpski' }}
     </button>
   </mat-menu>
 </header>

@@ -16,17 +16,17 @@
 
     <div class="cart-qty">
         <button mat-icon-button (click)="decrementQuantity()" class="qty-btn" [attr.aria-label]="'ARIA_LABELS.DECREASE_QUANTITY' | translate">
-            <mat-icon>remove</mat-icon>
+            @if (branding.isNana()) { <app-noli-icon name="minus" /> } @else { <mat-icon>remove</mat-icon> }
         </button>
         <span class="qty-value">{{item().quantity}}</span>
         <button mat-icon-button (click)="incrementQuantity()" class="qty-btn" [attr.aria-label]="'ARIA_LABELS.INCREASE_QUANTITY' | translate">
-            <mat-icon>add</mat-icon>
+            @if (branding.isNana()) { <app-noli-icon name="plus" /> } @else { <mat-icon>add</mat-icon> }
         </button>
     </div>
 
     <span class="cart-subtotal">{{(item().price * item().quantity) | appCurrency}}</span>
 
     <button mat-icon-button (click)="removeItemFromCart()" class="cart-delete" [attr.aria-label]="'PRODUCT.REMOVE_FROM_CART' | translate">
-        <mat-icon>delete_outline</mat-icon>
+        @if (branding.isNana()) { <app-noli-icon name="trash" /> } @else { <mat-icon>delete_outline</mat-icon> }
     </button>
 </div>

@@ -7,6 +7,8 @@ import { CurrencyPipe } from '../../../shared/pipes/currency.pipe';
 import { CartService } from '../../../core/services/cart.service';
 import { MatIconButton } from '@angular/material/button';
 import { TranslatePipe } from '@ngx-translate/core';
+import { BrandingService } from '../../../core/services/branding.service';
+import { NoliIconComponent } from '../../../shared/components/noli-icon/noli-icon.component';
 
 @Component({
   selector: 'app-cart-item',
@@ -16,13 +18,15 @@ import { TranslatePipe } from '@ngx-translate/core';
     MatIcon,
     CurrencyPipe,
     MatIconButton,
-    TranslatePipe
+    TranslatePipe,
+    NoliIconComponent
   ],
   templateUrl: './cart-item.component.html',
   styleUrl: './cart-item.component.scss'
 })
 export class CartItemComponent {
   cartService = inject(CartService);
+  readonly branding = inject(BrandingService);
   item = input.required<CartItem>();
 
   incrementQuantity() {
