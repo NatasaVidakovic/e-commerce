@@ -1,0 +1,55 @@
+map $http_upgrade $webshop_upgrade {
+    default upgrade;
+    '' close;
+}
+
+map $http_cf_connecting_ip $webshop_client_ip {
+    default $http_cf_connecting_ip;
+    '' $remote_addr;
+}
+
+upstream webshop_api {
+    zone webshop_api 64k;
+    resolver 127.0.0.11 valid=10s ipv6=off;
+    server api:8080 resolve;
+}
+
+upstream webshop_frontend {
+    zone webshop_frontend 64k;
+    resolver 127.0.0.11 valid=10s ipv6=off;
+    server frontend:80 resolve;
+}
+
+server {
+    listen 80 default_server;
+    return 444;
+}
+
+server {
+    listen 80;
+    server_name ${WEBSHOP_HOSTNAME};
+    client_max_body_size 24m;
+
+    proxy_http_version 1.1;
+    proxy_set_header Host ${WEBSHOP_HOSTNAME};
+    proxy_set_header X-Forwarded-For $webshop_client_ip;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection $webshop_upgrade;
+
+    location = /health/ready {
+        allow 127.0.0.1;
+        deny all;
+        proxy_pass http://webshop_api;
+    }
+    location = /signin-google { proxy_pass http://webshop_api; }
+    location /api/ { proxy_pass http://webshop_api; }
+    location /images/ { proxy_pass http://webshop_api; }
+
+    location /hub/ {
+        proxy_pass http://webshop_api;
+        proxy_read_timeout 120s;
+    }
+
+    location / { proxy_pass http://webshop_frontend; }
+}

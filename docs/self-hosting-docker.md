@@ -2,6 +2,8 @@
 
 Cijela aplikacija radi na tvom serveru, bez Vercela i Supabasea: korpa, nalozi, narudžbe, plaćanje, e-mail, admin panel i PDF fakture.
 
+> **Hostinger (`srv2138321`, projekat `webshop-prod`)** koristi zaseban stack iz [`deploy/hostinger`](../deploy/hostinger/hostinger-deploy.md). Dio koda za taj image još nije u repou, vidi [hostinger-deploy-missing-code.md](hostinger-deploy-missing-code.md). Prenos baze: [hostinger-db-migration.md](hostinger-db-migration.md).
+
 ## Šta se pokreće
 
 ```text

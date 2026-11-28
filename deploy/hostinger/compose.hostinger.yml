@@ -1,0 +1,165 @@
+name: webshop-prod
+
+x-service: &service
+  restart: unless-stopped
+  logging:
+    driver: local
+    options:
+      max-size: "10m"
+      max-file: "3"
+
+x-sql-app: &sql-app 'Server=sql,1433;Database=WebShop;User Id=webshop_app;Password=${WEBSHOP_APP_DB_PASSWORD:?set WEBSHOP_APP_DB_PASSWORD};Encrypt=True;TrustServerCertificate=True;MultipleActiveResultSets=True;Connect Timeout=5'
+
+services:
+  sql:
+    <<: *service
+    image: ${WEBSHOP_SQL_IMAGE:-mcr.microsoft.com/mssql/server@sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f}
+    platform: linux/amd64
+    mem_limit: 2400m
+    cpus: 0.70
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Express
+      MSSQL_MEMORY_LIMIT_MB: "2048"
+      MSSQL_SA_PASSWORD: ${WEBSHOP_SQL_SA_PASSWORD:?set WEBSHOP_SQL_SA_PASSWORD}
+    volumes:
+      - sql-data:/var/opt/mssql
+    networks: [data]
+    healthcheck:
+      test: ["CMD-SHELL", "SQLCMDPASSWORD=\"$$MSSQL_SA_PASSWORD\" /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -b -Q 'SET NOCOUNT ON; SELECT 1' >/dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 30s
+
+  redis:
+    <<: *service
+    image: ${WEBSHOP_REDIS_IMAGE:-redis@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe}
+    mem_limit: 192m
+    cpus: 0.10
+    environment:
+      REDIS_PASSWORD: ${WEBSHOP_REDIS_PASSWORD:?set WEBSHOP_REDIS_PASSWORD}
+    command: ["sh", "-ec", "exec redis-server --appendonly yes --save '' --maxmemory 96mb --maxmemory-policy noeviction --requirepass \"$$REDIS_PASSWORD\""]
+    volumes:
+      - redis-data:/data
+    networks: [data]
+    healthcheck:
+      test: ["CMD-SHELL", "REDISCLI_AUTH=\"$$REDIS_PASSWORD\" redis-cli ping | grep -qx PONG"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  migrate:
+    <<: *service
+    image: ${WEBSHOP_API_IMAGE:?set WEBSHOP_API_IMAGE}
+    profiles: [migration]
+    restart: "no"
+    mem_limit: 384m
+    cpus: 0.20
+    command: ["--migrate-webshop"]
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__DefaultConnection: *sql-app
+      ConnectionStrings__Migration: 'Server=sql,1433;Database=WebShop;User Id=sa;Password=${WEBSHOP_SQL_SA_PASSWORD:?set WEBSHOP_SQL_SA_PASSWORD};Encrypt=True;TrustServerCertificate=True;Connect Timeout=5'
+    depends_on:
+      sql:
+        condition: service_healthy
+    networks: [data]
+
+  api:
+    <<: *service
+    image: ${WEBSHOP_API_IMAGE:?set WEBSHOP_API_IMAGE}
+    mem_limit: 512m
+    cpus: 0.30
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_HTTP_PORTS: "8080"
+      AllowedHosts: ${WEBSHOP_HOSTNAME:?set WEBSHOP_HOSTNAME}
+      ReverseProxy__KnownProxy: ${WEBSHOP_PROXY_IP:-10.203.212.2}
+      DataProtection__KeysPath: /app/data-protection
+      ConnectionStrings__DefaultConnection: *sql-app
+      ConnectionStrings__Redis: 'redis:6379,password=${WEBSHOP_REDIS_PASSWORD:?set WEBSHOP_REDIS_PASSWORD}'
+      AppSettings__FrontendUrl: https://${WEBSHOP_HOSTNAME:?set WEBSHOP_HOSTNAME}
+      AppSettings__ApiUrl: https://${WEBSHOP_HOSTNAME:?set WEBSHOP_HOSTNAME}
+      Cors__AllowedOrigins__0: https://${WEBSHOP_HOSTNAME:?set WEBSHOP_HOSTNAME}
+      ImageStorage__Provider: local
+      JsReport__Url: http://jsreport:5488
+    env_file:
+      - ./api.env
+    volumes:
+      - images:/app/wwwroot/images
+      - identity-keys:/app/data-protection
+    depends_on:
+      sql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks: [app, data]
+
+  frontend:
+    <<: *service
+    image: ${WEBSHOP_FRONTEND_IMAGE:?set WEBSHOP_FRONTEND_IMAGE}
+    mem_limit: 64m
+    cpus: 0.05
+    networks: [app]
+
+  jsreport:
+    <<: *service
+    image: ${WEBSHOP_JSREPORT_IMAGE:-jsreport/jsreport@sha256:b4a4a5cfd9e3e8aebbcdfd035851b4aaeb9b04bc88a64a59c0596654ec9ccbf9}
+    mem_limit: 768m
+    cpus: 0.25
+    environment:
+      workers_numberOfWorkers: "1"
+      allowLocalFilesAccess: "false"
+    volumes:
+      - jsreport-data:/jsreport
+    networks: [data]
+
+  nginx:
+    <<: *service
+    image: ${WEBSHOP_NGINX_IMAGE:-nginx@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3}
+    mem_limit: 64m
+    cpus: 0.05
+    environment:
+      WEBSHOP_HOSTNAME: ${WEBSHOP_HOSTNAME:?set WEBSHOP_HOSTNAME}
+      NGINX_ENVSUBST_FILTER: '^WEBSHOP_HOSTNAME$$'
+    volumes:
+      - ./nginx/hostinger.conf.template:/etc/nginx/templates/default.conf.template:ro
+    depends_on: [api, frontend]
+    networks:
+      ingress: {}
+      app:
+        ipv4_address: ${WEBSHOP_PROXY_IP:-10.203.212.2}
+
+  cloudflared:
+    <<: *service
+    image: ${WEBSHOP_TUNNEL_IMAGE:-cloudflare/cloudflared@sha256:55c7e3e8d89d5e8d20b75a82f3602cbf98e06db406e73e282073cfdc5a9a3af6}
+    profiles: [publish]
+    user: "65532:65532"
+    mem_limit: 96m
+    cpus: 0.05
+    command: ["tunnel", "--no-autoupdate", "run", "--token-file", "/run/secrets/tunnel_token"]
+    secrets: [tunnel_token]
+    depends_on: [nginx]
+    networks: [ingress]
+
+secrets:
+  tunnel_token:
+    file: ./tunnel.token
+
+networks:
+  ingress: {}
+  app:
+    ipam:
+      config:
+        - ip_range: ${WEBSHOP_PROXY_DYNAMIC_RANGE:-10.203.212.8/29}
+          subnet: ${WEBSHOP_PROXY_SUBNET:-10.203.212.0/28}
+  data:
+    internal: true
+
+volumes:
+  sql-data: {}
+  redis-data: {}
+  images: {}
+  identity-keys: {}
+  jsreport-data: {}
