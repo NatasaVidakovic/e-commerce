@@ -1,0 +1,241 @@
+# JP BH Pošta, official list of post offices: https://www.posta.ba/postanska-mreza/ (read 28.11.2026). CODE|Place
+70202|Vinac
+70220|Donji Vakuf
+70223|Prusac
+70230|Bugojno
+70233|Gračanica kod Bugojna
+70240|Gornji Vakuf
+71101|Sarajevo
+71103|Sarajevo
+71104|Sarajevo
+71106|Sarajevo
+71107|Sarajevo
+71108|Sarajevo
+71109|Sarajevo
+71120|Sarajevo
+71121|Sarajevo
+71122|Sarajevo
+71123|Sarajevo
+71124|Sarajevo
+71125|Sarajevo
+71127|Sarajevo
+71140|Sarajevo
+71141|Sarajevo
+71142|Sarajevo
+71143|Sarajevo
+71160|Sarajevo
+71161|Sarajevo
+71162|Sarajevo
+71163|Sarajevo
+71164|Sarajevo
+71165|Sarajevo
+71166|Sarajevo
+71167|Sarajevo
+71168|Sarajevo
+71210|Ilidža
+71211|Sarajevo
+71212|Hrasnica
+71213|Otes
+71214|Butmir
+71215|Blažuj
+71216|Osjek
+71217|Rakovica
+71218|Sokolović Kolonija
+71219|Sarajevo
+71223|Trnovo
+71240|Hadžići
+71243|Pazarić
+71244|Tarčin
+71253|Bilalovac
+71270|Fojnica
+71300|Visoko
+71305|Donje Moštre
+71320|Vogošća
+71321|Semizovac
+71322|Hotonj
+71323|Kobilja Glava
+71330|Vareš
+71333|Vareš Majdan
+71340|Olovo
+71347|Careva Ćuprija
+71370|Breza
+71373|Župča
+71380|Ilijaš
+71381|Stari Ilijaš
+71383|Nišići
+71385|Srednje
+71387|Podlugovi
+72101|Zenica
+72102|Zenica
+72103|Zenica
+72104|Zenica
+72105|Zenica
+72106|Zenica
+72108|Zenica
+72109|Zenica
+72112|Zenica
+72207|Puhovac
+72209|Stranjani
+72212|Nemila
+72215|Janjići
+72220|Zavidovići
+72224|Čardak
+72225|Hajdarevići
+72226|Kovači
+72227|Vozuća
+72233|Begov Han
+72236|Željezno Polje
+72240|Kakanj
+72243|Brnjic
+72244|Kraljeva Sutjeska
+72245|Haljinići
+72246|Čatići
+72248|Bilješevo
+72251|Stari Vitez
+72252|Počulica
+72264|Kaćuni
+72265|Kaonik
+72270|Travnik
+72274|Travnik
+72277|Guča Gora
+72278|Dolac na Lašvi
+72281|Han Bila
+72282|Mehurići
+72283|Turbe
+72284|Karaula
+72290|Novi Travnik
+72293|Opara
+73101|Goražde
+73102|Goražde
+73205|Vitkovići
+73206|Mravinjac
+73208|Ilovača
+73250|Ustikolina
+73290|Prača
+74203|Matuzići
+74206|Brijesnica
+74207|Klokotnica
+74250|Maglaj
+74253|Kosova
+74260|Tešanj
+74264|Jelah
+74266|Tešanjka
+75101|Tuzla
+75103|Tuzla
+75104|Tuzla
+75105|Tuzla
+75106|Tuzla
+75107|Tuzla
+75108|Tuzla
+75109|Tuzla
+75113|Tuzla
+75203|Bukinje
+75207|Simin Han
+75208|Gornja Tuzla
+75211|Kiseljak kod Tuzle
+75212|Mramor
+75213|Lipnica
+75214|Ljubače
+75216|Husino
+75245|Šibošnica
+75246|Čelić
+75260|Kalesija
+75265|Tojšići
+75268|Rainci Gornji
+75270|Živinice
+75272|Đurđevik
+75273|Dubrave Gornje
+75274|Dubrave Donje
+75275|Šerići
+75276|Gračanica (Živinice)
+75280|Kladanj
+75283|Stupari
+75290|Banovići
+75300|Lukavac
+75303|Poljice
+75305|Puračić
+75306|Turija
+75308|Duboštica
+75320|Gračanica
+75323|Orahovica Donja
+75324|Stjepan Polje
+75326|Malešići
+75327|Lukavica
+75328|Doborovci
+75329|Miričina
+75350|Srebrenik
+75353|Sladna
+75355|Podorašje
+75356|Špionica
+75357|Tinja
+75358|Duboki Potok
+75411|Sapna
+75414|Teočak
+76120|Brčko
+76206|Brka
+76207|Gornji Rahić
+76208|Maoča
+76250|Gradačac
+76254|Vučkovci
+76257|Donja Međiđa
+76259|Zelinja
+77101|Bihać
+77103|Bihać
+77104|Bihać
+77105|Bihać
+77106|Bihać
+77203|Vrsta
+77204|Kamenica
+77205|Brekovica
+77206|Kulen Vakuf
+77207|Velika Gata
+77208|Izačić
+77209|Pokoj
+77215|Ripač
+77220|Cazin
+77222|Gornja Koprivna
+77223|Šturlić
+77224|Stijena
+77225|Tržačka Raštela
+77226|Ćoralići
+77227|Pećigrad
+77228|Ostrožac
+77230|Velika Kladuša
+77231|Vrnograč
+77233|Todorovo
+77234|Šumatac
+77235|Mala Kladuša
+77236|Zborište
+77240|Bosanska Krupa
+77241|Jezerski
+77243|Varoška Rijeka
+77244|Otoka
+77245|Bužim
+77250|Bosanski Petrovac
+77253|Krnjeuša
+79260|Sanski Most
+79262|Vrhpolje
+79264|Fajtovci
+79266|Donji Kamengrad
+79268|Stari Majdan
+79280|Ključ
+79284|Krasulje
+79285|Sanica Gornja
+88103|Mostar
+88104|Mostar
+88108|Mostar
+88110|Mostar
+88113|Vrapčići
+88201|Blagaj
+88206|Podvelež
+88208|Potoci
+88215|Drežnica
+88400|Konjic
+88403|Podorašac
+88404|Čelebići
+88406|Glavatičevo
+88407|Bjelimići
+88409|Buturović Polje
+88420|Jablanica
+88422|Glogošnica
+88423|Ostrožac

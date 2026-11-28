@@ -1,0 +1,2338 @@
+[
+ {
+  "code": "78255",
+  "city": "Aleksandrovac"
+ },
+ {
+  "code": "89245",
+  "city": "Avtovac"
+ },
+ {
+  "code": "72286",
+  "city": "Babanovac"
+ },
+ {
+  "code": "78000",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78101",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78102",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78103",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78104",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78105",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78106",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78107",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78109",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78110",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78111",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78112",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78113",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78114",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78117",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78118",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "78119",
+  "city": "Banja Luka"
+ },
+ {
+  "code": "74273",
+  "city": "Banja Vrućica"
+ },
+ {
+  "code": "75290",
+  "city": "Banovići"
+ },
+ {
+  "code": "70267",
+  "city": "Baraći"
+ },
+ {
+  "code": "76312",
+  "city": "Batković"
+ },
+ {
+  "code": "72233",
+  "city": "Begov Han"
+ },
+ {
+  "code": "88363",
+  "city": "Berkovići"
+ },
+ {
+  "code": "77101",
+  "city": "Bihać"
+ },
+ {
+  "code": "77103",
+  "city": "Bihać"
+ },
+ {
+  "code": "77104",
+  "city": "Bihać"
+ },
+ {
+  "code": "77105",
+  "city": "Bihać"
+ },
+ {
+  "code": "77106",
+  "city": "Bihać"
+ },
+ {
+  "code": "76204",
+  "city": "Bijela"
+ },
+ {
+  "code": "76300",
+  "city": "Bijeljina"
+ },
+ {
+  "code": "76303",
+  "city": "Bijeljina"
+ },
+ {
+  "code": "76305",
+  "city": "Bijeljina"
+ },
+ {
+  "code": "76306",
+  "city": "Bijeljina"
+ },
+ {
+  "code": "73263",
+  "city": "Bijelo Brdo"
+ },
+ {
+  "code": "72256",
+  "city": "Bila"
+ },
+ {
+  "code": "71253",
+  "city": "Bilalovac"
+ },
+ {
+  "code": "89230",
+  "city": "Bileća"
+ },
+ {
+  "code": "88268",
+  "city": "Biletić Polje"
+ },
+ {
+  "code": "72248",
+  "city": "Bilješevo"
+ },
+ {
+  "code": "88407",
+  "city": "Bjelimići"
+ },
+ {
+  "code": "88201",
+  "city": "Blagaj"
+ },
+ {
+  "code": "74275",
+  "city": "Blatnica"
+ },
+ {
+  "code": "88263",
+  "city": "Blatnica"
+ },
+ {
+  "code": "71215",
+  "city": "Blažuj"
+ },
+ {
+  "code": "76210",
+  "city": "Boće"
+ },
+ {
+  "code": "76277",
+  "city": "Bok"
+ },
+ {
+  "code": "74322",
+  "city": "Boljanić"
+ },
+ {
+  "code": "73225",
+  "city": "Borike"
+ },
+ {
+  "code": "77240",
+  "city": "Bosanska Krupa"
+ },
+ {
+  "code": "77250",
+  "city": "Bosanski Petrovac"
+ },
+ {
+  "code": "80270",
+  "city": "Bosansko Grahovo"
+ },
+ {
+  "code": "75420",
+  "city": "Bratunac"
+ },
+ {
+  "code": "76101",
+  "city": "Brčko"
+ },
+ {
+  "code": "76105",
+  "city": "Brčko"
+ },
+ {
+  "code": "76106",
+  "city": "Brčko"
+ },
+ {
+  "code": "76107",
+  "city": "Brčko"
+ },
+ {
+  "code": "76120",
+  "city": "Brčko"
+ },
+ {
+  "code": "77205",
+  "city": "Brekovica"
+ },
+ {
+  "code": "71255",
+  "city": "Brestovsko"
+ },
+ {
+  "code": "71370",
+  "city": "Breza"
+ },
+ {
+  "code": "79208",
+  "city": "Brezičani"
+ },
+ {
+  "code": "76216",
+  "city": "Brezovo Polje"
+ },
+ {
+  "code": "74206",
+  "city": "Brijesnica"
+ },
+ {
+  "code": "76206",
+  "city": "Brka"
+ },
+ {
+  "code": "72243",
+  "city": "Brnjic"
+ },
+ {
+  "code": "88243",
+  "city": "Broćanac"
+ },
+ {
+  "code": "74450",
+  "city": "Brod"
+ },
+ {
+  "code": "73309",
+  "city": "Brod na Drini"
+ },
+ {
+  "code": "76313",
+  "city": "Brodac"
+ },
+ {
+  "code": "78204",
+  "city": "Bronzani Majdan"
+ },
+ {
+  "code": "70230",
+  "city": "Bugojno"
+ },
+ {
+  "code": "75203",
+  "city": "Bukinje"
+ },
+ {
+  "code": "88202",
+  "city": "Buna"
+ },
+ {
+  "code": "72260",
+  "city": "Busovača"
+ },
+ {
+  "code": "71214",
+  "city": "Butmir"
+ },
+ {
+  "code": "88409",
+  "city": "Buturović Polje"
+ },
+ {
+  "code": "77245",
+  "city": "Bužim"
+ },
+ {
+  "code": "73280",
+  "city": "Čajniče"
+ },
+ {
+  "code": "75405",
+  "city": "Caparde"
+ },
+ {
+  "code": "88300",
+  "city": "Čapljina"
+ },
+ {
+  "code": "72224",
+  "city": "Čardak"
+ },
+ {
+  "code": "71347",
+  "city": "Careva Ćuprija"
+ },
+ {
+  "code": "72246",
+  "city": "Čatići"
+ },
+ {
+  "code": "77220",
+  "city": "Cazin"
+ },
+ {
+  "code": "74274",
+  "city": "Čečava"
+ },
+ {
+  "code": "73307",
+  "city": "Čelebići"
+ },
+ {
+  "code": "88404",
+  "city": "Čelebići"
+ },
+ {
+  "code": "75246",
+  "city": "Čelić"
+ },
+ {
+  "code": "78240",
+  "city": "Čelinac"
+ },
+ {
+  "code": "88265",
+  "city": "Čerin"
+ },
+ {
+  "code": "88260",
+  "city": "Čitluk"
+ },
+ {
+  "code": "77226",
+  "city": "Ćoralići"
+ },
+ {
+  "code": "76239",
+  "city": "Crkvina"
+ },
+ {
+  "code": "88367",
+  "city": "Crnići"
+ },
+ {
+  "code": "76328",
+  "city": "Crnjelovo"
+ },
+ {
+  "code": "79243",
+  "city": "Demirovac"
+ },
+ {
+  "code": "74400",
+  "city": "Derventa"
+ },
+ {
+  "code": "70204",
+  "city": "Divičani"
+ },
+ {
+  "code": "74101",
+  "city": "Doboj"
+ },
+ {
+  "code": "74103",
+  "city": "Doboj"
+ },
+ {
+  "code": "74105",
+  "city": "Doboj"
+ },
+ {
+  "code": "75328",
+  "city": "Doborovci"
+ },
+ {
+  "code": "70210",
+  "city": "Dobretići"
+ },
+ {
+  "code": "71124",
+  "city": "Dobrinja"
+ },
+ {
+  "code": "79223",
+  "city": "Dobrljin"
+ },
+ {
+  "code": "72278",
+  "city": "Dolac na Lašvi"
+ },
+ {
+  "code": "88446",
+  "city": "Doljani"
+ },
+ {
+  "code": "76233",
+  "city": "Domaljevac"
+ },
+ {
+  "code": "88305",
+  "city": "Domanovići"
+ },
+ {
+  "code": "76274",
+  "city": "Donja Mahala"
+ },
+ {
+  "code": "76257",
+  "city": "Donja Međiđa"
+ },
+ {
+  "code": "76237",
+  "city": "Donja Slatina"
+ },
+ {
+  "code": "71305",
+  "city": "Donje Moštre"
+ },
+ {
+  "code": "79228",
+  "city": "Donji Agići"
+ },
+ {
+  "code": "79266",
+  "city": "Donji Kamengrad"
+ },
+ {
+  "code": "88343",
+  "city": "Donji Mamići"
+ },
+ {
+  "code": "76297",
+  "city": "Donji Svilaj"
+ },
+ {
+  "code": "70220",
+  "city": "Donji Vakuf"
+ },
+ {
+  "code": "78432",
+  "city": "Donji Vijačani"
+ },
+ {
+  "code": "79289",
+  "city": "Donji Vrbljani"
+ },
+ {
+  "code": "76273",
+  "city": "Donji Žabar"
+ },
+ {
+  "code": "76323",
+  "city": "Dragaljevac"
+ },
+ {
+  "code": "74209",
+  "city": "Dragalovci"
+ },
+ {
+  "code": "78215",
+  "city": "Dragočaj"
+ },
+ {
+  "code": "88215",
+  "city": "Drežnica"
+ },
+ {
+  "code": "79290",
+  "city": "Drinić"
+ },
+ {
+  "code": "75410",
+  "city": "Drinjača"
+ },
+ {
+  "code": "88344",
+  "city": "Drinovci"
+ },
+ {
+  "code": "80260",
+  "city": "Drvar"
+ },
+ {
+  "code": "70237",
+  "city": "Drvetine"
+ },
+ {
+  "code": "75358",
+  "city": "Duboki Potok"
+ },
+ {
+  "code": "75308",
+  "city": "Duboštica"
+ },
+ {
+  "code": "79227",
+  "city": "Dubovik"
+ },
+ {
+  "code": "78411",
+  "city": "Dubrave"
+ },
+ {
+  "code": "75274",
+  "city": "Dubrave Donje"
+ },
+ {
+  "code": "75273",
+  "city": "Dubrave Gornje"
+ },
+ {
+  "code": "75272",
+  "city": "Đurđevik"
+ },
+ {
+  "code": "88342",
+  "city": "Dužice"
+ },
+ {
+  "code": "76311",
+  "city": "Dvorovi"
+ },
+ {
+  "code": "79264",
+  "city": "Fajtovci"
+ },
+ {
+  "code": "73301",
+  "city": "Foča"
+ },
+ {
+  "code": "73302",
+  "city": "Foča"
+ },
+ {
+  "code": "71270",
+  "city": "Fojnica"
+ },
+ {
+  "code": "88306",
+  "city": "Gabela"
+ },
+ {
+  "code": "89240",
+  "city": "Gacko"
+ },
+ {
+  "code": "80230",
+  "city": "Glamoč"
+ },
+ {
+  "code": "88406",
+  "city": "Glavatičevo"
+ },
+ {
+  "code": "76318",
+  "city": "Glavičice"
+ },
+ {
+  "code": "74258",
+  "city": "Globarica"
+ },
+ {
+  "code": "88422",
+  "city": "Glogošnica"
+ },
+ {
+  "code": "71275",
+  "city": "Gojevići"
+ },
+ {
+  "code": "73101",
+  "city": "Goražde"
+ },
+ {
+  "code": "73102",
+  "city": "Goražde"
+ },
+ {
+  "code": "76296",
+  "city": "Gornja Dubica"
+ },
+ {
+  "code": "77222",
+  "city": "Gornja Koprivna"
+ },
+ {
+  "code": "79204",
+  "city": "Gornja Lamovita"
+ },
+ {
+  "code": "76238",
+  "city": "Gornja Slatina"
+ },
+ {
+  "code": "75208",
+  "city": "Gornja Tuzla"
+ },
+ {
+  "code": "78405",
+  "city": "Gornji Podgradci"
+ },
+ {
+  "code": "76207",
+  "city": "Gornji Rahić"
+ },
+ {
+  "code": "79288",
+  "city": "Gornji Ribnik"
+ },
+ {
+  "code": "74272",
+  "city": "Gornji Teslić"
+ },
+ {
+  "code": "70240",
+  "city": "Gornji Vakuf"
+ },
+ {
+  "code": "76214",
+  "city": "Gornji Zovik"
+ },
+ {
+  "code": "88443",
+  "city": "Gračac"
+ },
+ {
+  "code": "75320",
+  "city": "Gračanica"
+ },
+ {
+  "code": "75276",
+  "city": "Gračanica (Živinice)"
+ },
+ {
+  "code": "70233",
+  "city": "Gračanica kod Bugojna"
+ },
+ {
+  "code": "76250",
+  "city": "Gradačac"
+ },
+ {
+  "code": "78400",
+  "city": "Gradiška"
+ },
+ {
+  "code": "88340",
+  "city": "Grude"
+ },
+ {
+  "code": "72277",
+  "city": "Guča Gora"
+ },
+ {
+  "code": "75404",
+  "city": "Gušteri"
+ },
+ {
+  "code": "71240",
+  "city": "Hadžići"
+ },
+ {
+  "code": "72225",
+  "city": "Hajdarevići"
+ },
+ {
+  "code": "72245",
+  "city": "Haljinići"
+ },
+ {
+  "code": "72281",
+  "city": "Han Bila"
+ },
+ {
+  "code": "71360",
+  "city": "Han Pijesak"
+ },
+ {
+  "code": "71322",
+  "city": "Hotonj"
+ },
+ {
+  "code": "71212",
+  "city": "Hrasnica"
+ },
+ {
+  "code": "71144",
+  "city": "Hreša"
+ },
+ {
+  "code": "78436",
+  "city": "Hrvaćani"
+ },
+ {
+  "code": "75216",
+  "city": "Husino"
+ },
+ {
+  "code": "88394",
+  "city": "Hutovo"
+ },
+ {
+  "code": "71210",
+  "city": "Ilidža"
+ },
+ {
+  "code": "71380",
+  "city": "Ilijaš"
+ },
+ {
+  "code": "73208",
+  "city": "Ilovača"
+ },
+ {
+  "code": "78230",
+  "city": "Imljani"
+ },
+ {
+  "code": "79291",
+  "city": "Istočni Drvar"
+ },
+ {
+  "code": "71123",
+  "city": "Istočno Sarajevo"
+ },
+ {
+  "code": "71128",
+  "city": "Istočno Sarajevo"
+ },
+ {
+  "code": "71129",
+  "city": "Istočno Sarajevo"
+ },
+ {
+  "code": "77208",
+  "city": "Izačić"
+ },
+ {
+  "code": "88420",
+  "city": "Jablanica"
+ },
+ {
+  "code": "70101",
+  "city": "Jajce"
+ },
+ {
+  "code": "76316",
+  "city": "Janja"
+ },
+ {
+  "code": "72215",
+  "city": "Janjići"
+ },
+ {
+  "code": "88224",
+  "city": "Jare"
+ },
+ {
+  "code": "78233",
+  "city": "Javorani"
+ },
+ {
+  "code": "74264",
+  "city": "Jelah"
+ },
+ {
+  "code": "70206",
+  "city": "Jezero"
+ },
+ {
+  "code": "77241",
+  "city": "Jezerski"
+ },
+ {
+  "code": "78244",
+  "city": "Jošavka"
+ },
+ {
+  "code": "72264",
+  "city": "Kaćuni"
+ },
+ {
+  "code": "72240",
+  "city": "Kakanj"
+ },
+ {
+  "code": "74413",
+  "city": "Kalenderovci"
+ },
+ {
+  "code": "75260",
+  "city": "Kalesija"
+ },
+ {
+  "code": "71230",
+  "city": "Kalinovik"
+ },
+ {
+  "code": "77204",
+  "city": "Kamenica"
+ },
+ {
+  "code": "72265",
+  "city": "Kaonik"
+ },
+ {
+  "code": "70235",
+  "city": "Karadže"
+ },
+ {
+  "code": "72284",
+  "city": "Karaula"
+ },
+ {
+  "code": "71213",
+  "city": "Kasindo"
+ },
+ {
+  "code": "71250",
+  "city": "Kiseljak"
+ },
+ {
+  "code": "75211",
+  "city": "Kiseljak kod Tuzle"
+ },
+ {
+  "code": "75280",
+  "city": "Kladanj"
+ },
+ {
+  "code": "79280",
+  "city": "Ključ"
+ },
+ {
+  "code": "88324",
+  "city": "Klobuk"
+ },
+ {
+  "code": "74207",
+  "city": "Klokotnica"
+ },
+ {
+  "code": "78230",
+  "city": "Kneževo"
+ },
+ {
+  "code": "79246",
+  "city": "Knežica"
+ },
+ {
+  "code": "71356",
+  "city": "Knežina"
+ },
+ {
+  "code": "78423",
+  "city": "Kobaš"
+ },
+ {
+  "code": "71323",
+  "city": "Kobilja Glava"
+ },
+ {
+  "code": "88226",
+  "city": "Kočerin"
+ },
+ {
+  "code": "78207",
+  "city": "Kola"
+ },
+ {
+  "code": "88400",
+  "city": "Konjic"
+ },
+ {
+  "code": "77249",
+  "city": "Konjodor"
+ },
+ {
+  "code": "74489",
+  "city": "Koprivna"
+ },
+ {
+  "code": "75247",
+  "city": "Koraj"
+ },
+ {
+  "code": "74253",
+  "city": "Kosova"
+ },
+ {
+  "code": "74222",
+  "city": "Kostajnica"
+ },
+ {
+  "code": "79224",
+  "city": "Kostajnica"
+ },
+ {
+  "code": "76276",
+  "city": "Kostrč"
+ },
+ {
+  "code": "78220",
+  "city": "Kotor Varoš"
+ },
+ {
+  "code": "74215",
+  "city": "Kotorsko"
+ },
+ {
+  "code": "72226",
+  "city": "Kovači"
+ },
+ {
+  "code": "79202",
+  "city": "Kozarac"
+ },
+ {
+  "code": "79240",
+  "city": "Kozarska Dubica"
+ },
+ {
+  "code": "75413",
+  "city": "Kozluk"
+ },
+ {
+  "code": "72244",
+  "city": "Kraljeva Sutjeska"
+ },
+ {
+  "code": "79284",
+  "city": "Krasulje"
+ },
+ {
+  "code": "75422",
+  "city": "Kravica"
+ },
+ {
+  "code": "76212",
+  "city": "Krepšić"
+ },
+ {
+  "code": "71260",
+  "city": "Kreševo"
+ },
+ {
+  "code": "78256",
+  "city": "Kriškovci"
+ },
+ {
+  "code": "77253",
+  "city": "Krnjeuša"
+ },
+ {
+  "code": "78206",
+  "city": "Krupa na Vrbasu"
+ },
+ {
+  "code": "88203",
+  "city": "Kruševo"
+ },
+ {
+  "code": "78424",
+  "city": "Kukulje"
+ },
+ {
+  "code": "71216",
+  "city": "Kula"
+ },
+ {
+  "code": "78430",
+  "city": "Kulaši"
+ },
+ {
+  "code": "77206",
+  "city": "Kulen Vakuf"
+ },
+ {
+  "code": "78212",
+  "city": "Kuljani"
+ },
+ {
+  "code": "70274",
+  "city": "Kupres"
+ },
+ {
+  "code": "80320",
+  "city": "Kupres"
+ },
+ {
+  "code": "78250",
+  "city": "Laktaši"
+ },
+ {
+  "code": "78407",
+  "city": "Laminci"
+ },
+ {
+  "code": "89208",
+  "city": "Lastva"
+ },
+ {
+  "code": "71254",
+  "city": "Lepenica"
+ },
+ {
+  "code": "75213",
+  "city": "Lipnica"
+ },
+ {
+  "code": "80204",
+  "city": "Lištani"
+ },
+ {
+  "code": "80101",
+  "city": "Livno"
+ },
+ {
+  "code": "75214",
+  "city": "Ljubače"
+ },
+ {
+  "code": "79206",
+  "city": "Ljubija"
+ },
+ {
+  "code": "88380",
+  "city": "Ljubinje"
+ },
+ {
+  "code": "88320",
+  "city": "Ljubuški"
+ },
+ {
+  "code": "88223",
+  "city": "Ljuti Dolac"
+ },
+ {
+  "code": "76278",
+  "city": "Lončari"
+ },
+ {
+  "code": "75240",
+  "city": "Lopare"
+ },
+ {
+  "code": "75300",
+  "city": "Lukavac"
+ },
+ {
+  "code": "71126",
+  "city": "Lukavica"
+ },
+ {
+  "code": "75327",
+  "city": "Lukavica"
+ },
+ {
+  "code": "79267",
+  "city": "Lušci Palanka"
+ },
+ {
+  "code": "74250",
+  "city": "Maglaj"
+ },
+ {
+  "code": "74216",
+  "city": "Majevac"
+ },
+ {
+  "code": "77235",
+  "city": "Mala Kladuša"
+ },
+ {
+  "code": "75326",
+  "city": "Malešići"
+ },
+ {
+  "code": "76208",
+  "city": "Maoča"
+ },
+ {
+  "code": "78223",
+  "city": "Maslovare"
+ },
+ {
+  "code": "76271",
+  "city": "Matići"
+ },
+ {
+  "code": "74203",
+  "city": "Matuzići"
+ },
+ {
+  "code": "88266",
+  "city": "Međugorje"
+ },
+ {
+  "code": "79247",
+  "city": "Međuvođe"
+ },
+ {
+  "code": "72282",
+  "city": "Mehurići"
+ },
+ {
+  "code": "80243",
+  "city": "Mesihovina"
+ },
+ {
+  "code": "75446",
+  "city": "Milići"
+ },
+ {
+  "code": "73283",
+  "city": "Miljeno"
+ },
+ {
+  "code": "73313",
+  "city": "Miljevina"
+ },
+ {
+  "code": "74485",
+  "city": "Miloševac"
+ },
+ {
+  "code": "75329",
+  "city": "Miričina"
+ },
+ {
+  "code": "74480",
+  "city": "Modriča"
+ },
+ {
+  "code": "71428",
+  "city": "Mokro"
+ },
+ {
+  "code": "89204",
+  "city": "Mosko"
+ },
+ {
+  "code": "88000",
+  "city": "Mostar"
+ },
+ {
+  "code": "88101",
+  "city": "Mostar"
+ },
+ {
+  "code": "88103",
+  "city": "Mostar"
+ },
+ {
+  "code": "88104",
+  "city": "Mostar"
+ },
+ {
+  "code": "88108",
+  "city": "Mostar"
+ },
+ {
+  "code": "88110",
+  "city": "Mostar"
+ },
+ {
+  "code": "88105",
+  "city": "Mostar",
+  "area": "Avenija"
+ },
+ {
+  "code": "88107",
+  "city": "Mostar",
+  "area": "Balinovac"
+ },
+ {
+  "code": "88109",
+  "city": "Mostar",
+  "area": "Cim"
+ },
+ {
+  "code": "88106",
+  "city": "Mostar",
+  "area": "Rodoč"
+ },
+ {
+  "code": "75212",
+  "city": "Mramor"
+ },
+ {
+  "code": "73206",
+  "city": "Mravinjac"
+ },
+ {
+  "code": "70260",
+  "city": "Mrkonjić Grad"
+ },
+ {
+  "code": "78434",
+  "city": "Naseobina Lišnja"
+ },
+ {
+  "code": "72212",
+  "city": "Nemila"
+ },
+ {
+  "code": "88390",
+  "city": "Neum"
+ },
+ {
+  "code": "88280",
+  "city": "Nevesinje"
+ },
+ {
+  "code": "71383",
+  "city": "Nišići"
+ },
+ {
+  "code": "72276",
+  "city": "Nova Bila"
+ },
+ {
+  "code": "75445",
+  "city": "Nova Kasaba"
+ },
+ {
+  "code": "78418",
+  "city": "Nova Topola"
+ },
+ {
+  "code": "79220",
+  "city": "Novi Grad"
+ },
+ {
+  "code": "74254",
+  "city": "Novi Šeher"
+ },
+ {
+  "code": "72290",
+  "city": "Novi Travnik"
+ },
+ {
+  "code": "73110",
+  "city": "Novo Goražde"
+ },
+ {
+  "code": "78428",
+  "city": "Nožičko"
+ },
+ {
+  "code": "70225",
+  "city": "Oborci"
+ },
+ {
+  "code": "76235",
+  "city": "Obudovac"
+ },
+ {
+  "code": "76290",
+  "city": "Odžak"
+ },
+ {
+  "code": "88285",
+  "city": "Odžak"
+ },
+ {
+  "code": "71340",
+  "city": "Olovo"
+ },
+ {
+  "code": "79203",
+  "city": "Omarska"
+ },
+ {
+  "code": "72293",
+  "city": "Opara"
+ },
+ {
+  "code": "78400",
+  "city": "Orahova"
+ },
+ {
+  "code": "75323",
+  "city": "Orahovica Donja"
+ },
+ {
+  "code": "76270",
+  "city": "Orašje"
+ },
+ {
+  "code": "80206",
+  "city": "Orguz"
+ },
+ {
+  "code": "74412",
+  "city": "Osinja"
+ },
+ {
+  "code": "74225",
+  "city": "Osječani"
+ },
+ {
+  "code": "71216",
+  "city": "Osjek"
+ },
+ {
+  "code": "75406",
+  "city": "Osmaci"
+ },
+ {
+  "code": "76279",
+  "city": "Oštra Luka"
+ },
+ {
+  "code": "79263",
+  "city": "Oštra Luka"
+ },
+ {
+  "code": "88423",
+  "city": "Ostrožac"
+ },
+ {
+  "code": "77228",
+  "city": "Ostrožac (Cazin)"
+ },
+ {
+  "code": "71213",
+  "city": "Otes"
+ },
+ {
+  "code": "77244",
+  "city": "Otoka"
+ },
+ {
+  "code": "70243",
+  "city": "Pajić Polje"
+ },
+ {
+  "code": "74255",
+  "city": "Paklenica"
+ },
+ {
+  "code": "71420",
+  "city": "Pale"
+ },
+ {
+  "code": "75453",
+  "city": "Papraća"
+ },
+ {
+  "code": "76315",
+  "city": "Patkovača"
+ },
+ {
+  "code": "71243",
+  "city": "Pazarić"
+ },
+ {
+  "code": "77227",
+  "city": "Pećigrad"
+ },
+ {
+  "code": "76256",
+  "city": "Pelagićevo"
+ },
+ {
+  "code": "74317",
+  "city": "Petrovo"
+ },
+ {
+  "code": "75412",
+  "city": "Pilica"
+ },
+ {
+  "code": "75248",
+  "city": "Piperi"
+ },
+ {
+  "code": "78217",
+  "city": "Piskavica"
+ },
+ {
+  "code": "72252",
+  "city": "Počulica"
+ },
+ {
+  "code": "71425",
+  "city": "Podgrab"
+ },
+ {
+  "code": "80209",
+  "city": "Podhum"
+ },
+ {
+  "code": "71387",
+  "city": "Podlugovi"
+ },
+ {
+  "code": "74217",
+  "city": "Podnovlje"
+ },
+ {
+  "code": "88403",
+  "city": "Podorašac"
+ },
+ {
+  "code": "75355",
+  "city": "Podorašje"
+ },
+ {
+  "code": "70266",
+  "city": "Podrašnica"
+ },
+ {
+  "code": "88206",
+  "city": "Podvelež"
+ },
+ {
+  "code": "77232",
+  "city": "Podzvizd"
+ },
+ {
+  "code": "77209",
+  "city": "Pokoj"
+ },
+ {
+  "code": "75303",
+  "city": "Poljice"
+ },
+ {
+  "code": "88240",
+  "city": "Posušje"
+ },
+ {
+  "code": "78216",
+  "city": "Potkozarje"
+ },
+ {
+  "code": "78435",
+  "city": "Potočani"
+ },
+ {
+  "code": "88208",
+  "city": "Potoci"
+ },
+ {
+  "code": "73290",
+  "city": "Prača"
+ },
+ {
+  "code": "79287",
+  "city": "Previja"
+ },
+ {
+  "code": "74276",
+  "city": "Pribinić"
+ },
+ {
+  "code": "75249",
+  "city": "Priboj"
+ },
+ {
+  "code": "79101",
+  "city": "Prijedor"
+ },
+ {
+  "code": "79102",
+  "city": "Prijedor"
+ },
+ {
+  "code": "79103",
+  "city": "Prijedor"
+ },
+ {
+  "code": "79104",
+  "city": "Prijedor"
+ },
+ {
+  "code": "79105",
+  "city": "Prijedor"
+ },
+ {
+  "code": "80245",
+  "city": "Prisoje"
+ },
+ {
+  "code": "78430",
+  "city": "Prnjavor"
+ },
+ {
+  "code": "88440",
+  "city": "Prozor"
+ },
+ {
+  "code": "76292",
+  "city": "Prud"
+ },
+ {
+  "code": "70223",
+  "city": "Prusac"
+ },
+ {
+  "code": "71335",
+  "city": "Pržići"
+ },
+ {
+  "code": "72207",
+  "city": "Puhovac"
+ },
+ {
+  "code": "75305",
+  "city": "Puračić"
+ },
+ {
+  "code": "88325",
+  "city": "Radišići"
+ },
+ {
+  "code": "75268",
+  "city": "Rainci Gornji"
+ },
+ {
+  "code": "88245",
+  "city": "Rakitno"
+ },
+ {
+  "code": "71217",
+  "city": "Rakovica"
+ },
+ {
+  "code": "88370",
+  "city": "Ravno"
+ },
+ {
+  "code": "78429",
+  "city": "Razboj Lijevče"
+ },
+ {
+  "code": "76218",
+  "city": "Ražljevo"
+ },
+ {
+  "code": "77215",
+  "city": "Ripač"
+ },
+ {
+  "code": "73220",
+  "city": "Rogatica"
+ },
+ {
+  "code": "80247",
+  "city": "Roško Polje"
+ },
+ {
+  "code": "79226",
+  "city": "Rudice"
+ },
+ {
+  "code": "73260",
+  "city": "Rudo"
+ },
+ {
+  "code": "88347",
+  "city": "Ružići"
+ },
+ {
+  "code": "76230",
+  "city": "Šamac"
+ },
+ {
+  "code": "79285",
+  "city": "Sanica Gornja"
+ },
+ {
+  "code": "79260",
+  "city": "Sanski Most"
+ },
+ {
+  "code": "75411",
+  "city": "Sapna"
+ },
+ {
+  "code": "78202",
+  "city": "Saračica"
+ },
+ {
+  "code": "71101",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71103",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71104",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71106",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71107",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71108",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71109",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71120",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71121",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71122",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71123",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71124",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71125",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71127",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71140",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71141",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71142",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71143",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71145",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71160",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71161",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71162",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71163",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71164",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71165",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71166",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71167",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71168",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71211",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "71219",
+  "city": "Sarajevo"
+ },
+ {
+  "code": "76209",
+  "city": "Šatorovići"
+ },
+ {
+  "code": "75450",
+  "city": "Šekovići"
+ },
+ {
+  "code": "71321",
+  "city": "Semizovac"
+ },
+ {
+  "code": "78400",
+  "city": "Senjak"
+ },
+ {
+  "code": "76205",
+  "city": "Seonjaci"
+ },
+ {
+  "code": "75275",
+  "city": "Šerići"
+ },
+ {
+  "code": "75245",
+  "city": "Šibošnica"
+ },
+ {
+  "code": "78433",
+  "city": "Šibovska"
+ },
+ {
+  "code": "75207",
+  "city": "Simin Han"
+ },
+ {
+  "code": "70270",
+  "city": "Šipovo"
+ },
+ {
+  "code": "78224",
+  "city": "Šiprage"
+ },
+ {
+  "code": "88220",
+  "city": "Široki Brijeg"
+ },
+ {
+  "code": "78422",
+  "city": "Sitneši"
+ },
+ {
+  "code": "79283",
+  "city": "Sitnica"
+ },
+ {
+  "code": "74212",
+  "city": "Sjenina"
+ },
+ {
+  "code": "75436",
+  "city": "Skelani"
+ },
+ {
+  "code": "75353",
+  "city": "Sladna"
+ },
+ {
+  "code": "78253",
+  "city": "Slatina Ilidža"
+ },
+ {
+  "code": "78430",
+  "city": "Smrtići"
+ },
+ {
+  "code": "74323",
+  "city": "Sočkovac"
+ },
+ {
+  "code": "71350",
+  "city": "Sokolac"
+ },
+ {
+  "code": "71218",
+  "city": "Sokolović Kolonija"
+ },
+ {
+  "code": "71357",
+  "city": "Sokolovići"
+ },
+ {
+  "code": "88345",
+  "city": "Sovići"
+ },
+ {
+  "code": "75356",
+  "city": "Špionica"
+ },
+ {
+  "code": "78420",
+  "city": "Srbac"
+ },
+ {
+  "code": "75430",
+  "city": "Srebrenica"
+ },
+ {
+  "code": "75350",
+  "city": "Srebrenik"
+ },
+ {
+  "code": "71385",
+  "city": "Srednje"
+ },
+ {
+  "code": "74208",
+  "city": "Stanari"
+ },
+ {
+  "code": "78243",
+  "city": "Stara Dubrava"
+ },
+ {
+  "code": "71381",
+  "city": "Stari Ilijaš"
+ },
+ {
+  "code": "79268",
+  "city": "Stari Majdan"
+ },
+ {
+  "code": "72251",
+  "city": "Stari Vitez"
+ },
+ {
+  "code": "77224",
+  "city": "Stijena"
+ },
+ {
+  "code": "75324",
+  "city": "Stjepan Polje"
+ },
+ {
+  "code": "88360",
+  "city": "Stolac"
+ },
+ {
+  "code": "72209",
+  "city": "Stranjani"
+ },
+ {
+  "code": "70273",
+  "city": "Strojice"
+ },
+ {
+  "code": "88323",
+  "city": "Studenci"
+ },
+ {
+  "code": "75283",
+  "city": "Stupari"
+ },
+ {
+  "code": "77223",
+  "city": "Šturlić"
+ },
+ {
+  "code": "76321",
+  "city": "Suho Polje"
+ },
+ {
+  "code": "80249",
+  "city": "Šujica"
+ },
+ {
+  "code": "77234",
+  "city": "Šumatac"
+ },
+ {
+  "code": "79229",
+  "city": "Svodna"
+ },
+ {
+  "code": "71244",
+  "city": "Tarčin"
+ },
+ {
+  "code": "75414",
+  "city": "Teočak"
+ },
+ {
+  "code": "74260",
+  "city": "Tešanj"
+ },
+ {
+  "code": "74266",
+  "city": "Tešanjka"
+ },
+ {
+  "code": "74270",
+  "city": "Teslić"
+ },
+ {
+  "code": "88348",
+  "city": "Tihaljina"
+ },
+ {
+  "code": "75357",
+  "city": "Tinja"
+ },
+ {
+  "code": "75455",
+  "city": "Tišća"
+ },
+ {
+  "code": "73311",
+  "city": "Tjentište"
+ },
+ {
+  "code": "77233",
+  "city": "Todorovo"
+ },
+ {
+  "code": "75265",
+  "city": "Tojšići"
+ },
+ {
+  "code": "76272",
+  "city": "Tolisa"
+ },
+ {
+  "code": "80240",
+  "city": "Tomislavgrad"
+ },
+ {
+  "code": "72213",
+  "city": "Topčić Polje"
+ },
+ {
+  "code": "70224",
+  "city": "Torlakovac"
+ },
+ {
+  "code": "72270",
+  "city": "Travnik"
+ },
+ {
+  "code": "72273",
+  "city": "Travnik"
+ },
+ {
+  "code": "72274",
+  "city": "Travnik"
+ },
+ {
+  "code": "89101",
+  "city": "Trebinje"
+ },
+ {
+  "code": "89103",
+  "city": "Trebinje"
+ },
+ {
+  "code": "78252",
+  "city": "Trn"
+ },
+ {
+  "code": "76310",
+  "city": "Trnjaci"
+ },
+ {
+  "code": "76335",
+  "city": "Trnova Donja"
+ },
+ {
+  "code": "71220",
+  "city": "Trnovo"
+ },
+ {
+  "code": "71223",
+  "city": "Trnovo"
+ },
+ {
+  "code": "77225",
+  "city": "Tržačka Raštela"
+ },
+ {
+  "code": "72283",
+  "city": "Turbe"
+ },
+ {
+  "code": "75306",
+  "city": "Turija"
+ },
+ {
+  "code": "78404",
+  "city": "Turjak"
+ },
+ {
+  "code": "75101",
+  "city": "Tuzla"
+ },
+ {
+  "code": "75103",
+  "city": "Tuzla"
+ },
+ {
+  "code": "75104",
+  "city": "Tuzla"
+ },
+ {
+  "code": "75105",
+  "city": "Tuzla"
+ },
+ {
+  "code": "75106",
+  "city": "Tuzla"
+ },
+ {
+  "code": "75107",
+  "city": "Tuzla"
+ },
+ {
+  "code": "75108",
+  "city": "Tuzla"
+ },
+ {
+  "code": "75109",
+  "city": "Tuzla"
+ },
+ {
+  "code": "75113",
+  "city": "Tuzla"
+ },
+ {
+  "code": "76330",
+  "city": "Ugljevik"
+ },
+ {
+  "code": "70280",
+  "city": "Uskoplje"
+ },
+ {
+  "code": "74230",
+  "city": "Usora"
+ },
+ {
+  "code": "74231",
+  "city": "Usora-Sivša"
+ },
+ {
+  "code": "73250",
+  "city": "Ustikolina"
+ },
+ {
+  "code": "73265",
+  "city": "Uvac"
+ },
+ {
+  "code": "88444",
+  "city": "Uzdol"
+ },
+ {
+  "code": "73249",
+  "city": "Vardište"
+ },
+ {
+  "code": "71330",
+  "city": "Vareš"
+ },
+ {
+  "code": "71333",
+  "city": "Vareš Majdan"
+ },
+ {
+  "code": "77243",
+  "city": "Varoška Rijeka"
+ },
+ {
+  "code": "74213",
+  "city": "Velika Bukovica"
+ },
+ {
+  "code": "77207",
+  "city": "Velika Gata"
+ },
+ {
+  "code": "77230",
+  "city": "Velika Kladuša"
+ },
+ {
+  "code": "76329",
+  "city": "Velika Obarska"
+ },
+ {
+  "code": "70234",
+  "city": "Vesela"
+ },
+ {
+  "code": "80208",
+  "city": "Vidoši"
+ },
+ {
+  "code": "76275",
+  "city": "Vidovice"
+ },
+ {
+  "code": "70202",
+  "city": "Vinac"
+ },
+ {
+  "code": "88247",
+  "city": "Vir"
+ },
+ {
+  "code": "73240",
+  "city": "Višegrad"
+ },
+ {
+  "code": "88307",
+  "city": "Višići"
+ },
+ {
+  "code": "71300",
+  "city": "Visoko"
+ },
+ {
+  "code": "72250",
+  "city": "Vitez"
+ },
+ {
+  "code": "88326",
+  "city": "Vitina"
+ },
+ {
+  "code": "74265",
+  "city": "Vitkovci Donji"
+ },
+ {
+  "code": "73205",
+  "city": "Vitkovići"
+ },
+ {
+  "code": "75440",
+  "city": "Vlasenica"
+ },
+ {
+  "code": "71320",
+  "city": "Vogošća"
+ },
+ {
+  "code": "71214",
+  "city": "Vojkovići"
+ },
+ {
+  "code": "72227",
+  "city": "Vozuća"
+ },
+ {
+  "code": "74487",
+  "city": "Vranjak"
+ },
+ {
+  "code": "88113",
+  "city": "Vrapčići"
+ },
+ {
+  "code": "78211",
+  "city": "Vrbanja"
+ },
+ {
+  "code": "78225",
+  "city": "Vrbanjci"
+ },
+ {
+  "code": "79262",
+  "city": "Vrhpolje"
+ },
+ {
+  "code": "77231",
+  "city": "Vrnograč"
+ },
+ {
+  "code": "76325",
+  "city": "Vršani"
+ },
+ {
+  "code": "77203",
+  "city": "Vrsta"
+ },
+ {
+  "code": "76254",
+  "city": "Vučkovci"
+ },
+ {
+  "code": "74470",
+  "city": "Vukosavlje"
+ },
+ {
+  "code": "78214",
+  "city": "Zalužani"
+ },
+ {
+  "code": "72220",
+  "city": "Zavidovići"
+ },
+ {
+  "code": "77236",
+  "city": "Zborište"
+ },
+ {
+  "code": "76259",
+  "city": "Zelinja"
+ },
+ {
+  "code": "72236",
+  "city": "Željezno Polje"
+ },
+ {
+  "code": "72101",
+  "city": "Zenica"
+ },
+ {
+  "code": "72102",
+  "city": "Zenica"
+ },
+ {
+  "code": "72103",
+  "city": "Zenica"
+ },
+ {
+  "code": "72104",
+  "city": "Zenica"
+ },
+ {
+  "code": "72105",
+  "city": "Zenica"
+ },
+ {
+  "code": "72106",
+  "city": "Zenica"
+ },
+ {
+  "code": "72108",
+  "city": "Zenica"
+ },
+ {
+  "code": "72109",
+  "city": "Zenica"
+ },
+ {
+  "code": "72112",
+  "city": "Zenica"
+ },
+ {
+  "code": "72230",
+  "city": "Žepče"
+ },
+ {
+  "code": "75270",
+  "city": "Živinice"
+ },
+ {
+  "code": "88286",
+  "city": "Zovi Do"
+ },
+ {
+  "code": "71373",
+  "city": "Župča"
+ },
+ {
+  "code": "75400",
+  "city": "Zvornik"
+ },
+ {
+  "code": "75401",
+  "city": "Zvornik"
+ },
+ {
+  "code": "75403",
+  "city": "Zvornik"
+ }
+]
