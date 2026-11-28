@@ -29,7 +29,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Rebrasta LED lampa | Aktivan | Lampe | 60 | 269 / 9 | [Andy94](https://makerworld.com/en/models/1299361-led-lamp-kit-001) | Nije preuzet |
 | Lampa od listića | Aktivan | Lampe | 79 | 290 / 18 | [Ymmit](https://makerworld.com/en/models/1141880-leaf-lamp) | Nije preuzet |
 | Valovita lampa | Aktivan | Lampe | 72 | 325 / 14 | [NEILIME](https://makerworld.com/en/models/2837108-lampe-wavy-design-moderne-ambiance-cosy) | Nije preuzet |
-| Origami lampica | Aktivan | Lampe | 25 | 32 / 3 | [3D_Fun_Factory](https://makerworld.com/en/models/1871775-table-tealight-lamp-set-2) | Nije preuzet |
+| Origami lampica | Aktivan | Svijećnjaci | 25 | 32 / 3 | [3D_Fun_Factory](https://makerworld.com/en/models/1871775-table-tealight-lamp-set-2) | Nije preuzet |
 | Saćasta vaza | Aktivan | Vaze | 35 | 120 / 6 | [eggnot](https://www.thingiverse.com/thing:2376777) | Da |
 | Zephyr vaza | Aktivan | Vaze | 22 | 85 / 5 | [Clockspring](https://www.myminifactory.com/object/3d-print-zephyr-vase-81577) | Nije preuzet |
 | ZARA vaza | Aktivan | Vaze | 32 | 139 / 9 | [slimprint](https://makerworld.com/en/models/1906003-japandi-vase-zara-minimalist-wavy-design) | Nije preuzet |
@@ -60,7 +60,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Listić posudice | Aktivan | Odlaganje | 19 | 80 / 5 | [Radik48](https://makerworld.com/en/models/1975425-leaf-dishes) | Nije preuzet |
 | Rebrasta kutija | Aktivan | Odlaganje | 43 | 327 / 13 | [user_3029776006](https://makerworld.com/en/models/1895931-jewelry-box) | Nije preuzet |
 | Kutija s ladicama | Aktivan | Odlaganje | 71 | 590 / 22 | [drewbot88](https://makerworld.com/en/models/1168960-earring-jewelry-box-with-drawer-organizing-options) | Nije preuzet |
-| Stalak za ogrlice | Aktivan | Odlaganje | 39 | 123 / 7 | [Inari101](https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand) | Nije preuzet |
+| Stalak za ogrlice | Aktivan | Organizacija | 39 | 123 / 7 | [Inari101](https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand) | Nije preuzet |
 | Konus za prstenje | Aktivan | Odlaganje | 9 | 4 / 0.6 | [gary.oldefendt](https://makerworld.com/en/models/2455639-it-s-a-cone) | Nije preuzet |
 | Rebrasta kutijica | Aktivan | Odlaganje | 38 | 249 / 16 | [janberrydesign](https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design) | Nije preuzet |
 | Kutija s uzorkom | Aktivan | Odlaganje | 29 | 83 / 4 | [Marcove](https://makerworld.com/en/models/1094730-storage-box) | Nije preuzet |
@@ -107,7 +107,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Zidna saksija s pliticom | Aktivan | Zidne saksije | 29 | 197 / 6.3 | [nordicreativa](https://makerworld.com/en/models/1690677-wall-mounted-plant-pot-with-removable-drip-tray) | Nije preuzet |
 | Saksije na drvenoj šipki | Aktivan | Zidne saksije | 25 | 409 / 15.2 | [The_Print](https://makerworld.com/en/models/2782588-vertical-pot-planter) | Nije preuzet |
 | Japandi zidna vaza | Aktivan | Zidne saksije | 22 | 118 / 6.5 | [zidri](https://makerworld.com/en/models/2068891-japandi-vase-for-an-acoustic-wall) | Nije preuzet |
-| Zidni nosač za drvene šipke | Aktivan | Zidne saksije | 19 | 544 / 13.4 | [Phillip_VSA](https://makerworld.com/en/models/3191009-dowel-hanger-and-storage) | Nije preuzet |
+| Zidni nosač za drvene šipke | Aktivan | Organizacija | 19 | 544 / 13.4 | [Phillip_VSA](https://makerworld.com/en/models/3191009-dowel-hanger-and-storage) | Nije preuzet |
 | Zidna stanica za reznice | Aktivan | Zidne saksije | 15 | 61 / 2.4 | [anielores](https://makerworld.com/en/models/3543909-propagation-station-the-block) | Nije preuzet |
 | Saksija od užeta | Aktivan | Saksije | 22 | 99 / 5.7 | [PrintMa](https://makerworld.com/en/models/1719881-rope-planter) | Nije preuzet |
 | Postolje za biljke | Aktivan | Saksije | 35 | 499 / 16.7 | [Fodelec](https://makerworld.com/en/models/2066232-plant-stand) | Nije preuzet |
