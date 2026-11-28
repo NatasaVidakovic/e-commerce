@@ -25,6 +25,9 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { FormsModule } from '@angular/forms';
 import { SignalrService } from '../../core/services/signalr.service';
 import { SiteConfigService, PaymentMethodOption } from '../../core/services/site-config.service';
+import { MatAutocompleteModule, MatAutocompleteSelectedEvent } from '@angular/material/autocomplete';
+import { BihPostalCode } from '../../shared/data/bih-postal-codes';
+import { BIH_COUNTRY, bihCodeLabel, codesForBihCity, findBihCity, isBihCountry, isValidBihPair, placesForBihCode, searchBihCities, searchBihCodes } from '../../shared/data/bih-postal-lookup';
 import { MatSelectModule } from '@angular/material/select';
 
 @Component({
@@ -44,7 +47,8 @@ import { MatSelectModule } from '@angular/material/select';
     MatProgressSpinner,
     TranslatePipe,
     FormsModule,
-    MatSelectModule
+    MatSelectModule,
+    MatAutocompleteModule
   ],
   templateUrl: './checkout.component.html',
   styleUrl: './checkout.component.scss'
@@ -116,9 +120,84 @@ export class CheckoutComponent implements OnInit, OnDestroy {
     if (!this.addressForm.country && this.allowedCountries.length === 1) {
       this.addressForm.country = this.allowedCountries[0];
     }
+    // The shop delivers in Bosnia and Herzegovina unless the administrator lists other countries.
+    if (!this.addressForm.country && this.allowedCountries.length === 0) {
+      this.addressForm.country = BIH_COUNTRY;
+    }
+    this.cityOptions = searchBihCities(this.addressForm.city);
+    this.codeOptions = searchBihCodes('', this.addressForm.city);
 
     this.validateAddress();
     this.validateGuestInfo();
+  }
+
+  // Bosnia and Herzegovina: the place and the postal code are picked from the list and fill each other in,
+  // so a typo cannot reach the courier.
+  cityOptions: string[] = [];
+  codeOptions: BihPostalCode[] = [];
+  readonly codeLabel = bihCodeLabel;
+
+  get isBih(): boolean {
+    return isBihCountry(this.addressForm.country);
+  }
+
+  get cityInvalid(): boolean {
+    return this.isBih && !!this.addressForm.city && !findBihCity(this.addressForm.city);
+  }
+
+  get codeInvalid(): boolean {
+    return this.isBih && !!this.addressForm.postalCode && !this.cityInvalid
+      && !!this.addressForm.city && !isValidBihPair(this.addressForm.city, this.addressForm.postalCode);
+  }
+
+  onCityTyped(value: string) {
+    this.addressForm.city = value;
+    this.cityOptions = searchBihCities(value);
+    this.validateAddress();
+  }
+
+  onCityChosen(event: MatAutocompleteSelectedEvent) {
+    this.applyCity(event.option.value);
+  }
+
+  /** On leaving the field, a name typed in full (any case, with or without diacritics) counts as chosen. */
+  onCityBlur() {
+    const city = findBihCity(this.addressForm.city);
+    if (city) this.applyCity(city);
+  }
+
+  private applyCity(city: string) {
+    this.addressForm.city = city;
+    const codes = codesForBihCity(city);
+    if (!codes.some(p => p.code === this.addressForm.postalCode)) {
+      this.addressForm.postalCode = codes[0]?.code ?? '';
+    }
+    this.codeOptions = codes;
+    this.validateAddress();
+  }
+
+  onCodeTyped(value: string) {
+    this.addressForm.postalCode = (value ?? '').replace(/\D/g, '').slice(0, 5);
+    this.codeOptions = searchBihCodes(this.addressForm.postalCode);
+    this.validateAddress();
+  }
+
+  onCodeChosen(event: MatAutocompleteSelectedEvent) {
+    this.applyCode(event.option.value);
+  }
+
+  onCodeBlur() {
+    if (placesForBihCode(this.addressForm.postalCode).length) this.applyCode(this.addressForm.postalCode);
+  }
+
+  private applyCode(code: string) {
+    this.addressForm.postalCode = code;
+    const places = placesForBihCode(code);
+    if (places.length && !places.some(p => p.city === findBihCity(this.addressForm.city))) {
+      this.addressForm.city = places[0].city;
+    }
+    this.cityOptions = searchBihCities(this.addressForm.city);
+    this.validateAddress();
   }
 
   validateAddress() {
@@ -127,7 +206,8 @@ export class CheckoutComponent implements OnInit, OnDestroy {
        this.addressForm.line1 &&
        this.addressForm.city &&
        this.addressForm.postalCode &&
-       this.addressForm.country);
+       this.addressForm.country &&
+       (!this.isBih || isValidBihPair(this.addressForm.city, this.addressForm.postalCode)));
 
     this.completionStatus.update(state => {
       state.address = isComplete;

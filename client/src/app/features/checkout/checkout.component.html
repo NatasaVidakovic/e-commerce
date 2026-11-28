@@ -29,6 +29,42 @@
                     </mat-form-field>
 
                     <div class="flex flex-col sm:flex-row gap-4">
+                        @if (isBih) {
+                        <!-- Bosnia and Herzegovina: place and postal code come from the list and fill each other in. -->
+                        <mat-form-field appearance="fill" class="flex-1">
+                            <mat-label>{{ 'FORM.CITY' | translate }}</mat-label>
+                            <input matInput [ngModel]="addressForm.city" (ngModelChange)="onCityTyped($event)" (blur)="onCityBlur()"
+                                [matAutocomplete]="cityList" autocomplete="off" required>
+                            <mat-autocomplete #cityList="matAutocomplete" (optionSelected)="onCityChosen($event)">
+                                @for (city of cityOptions; track city) {
+                                    <mat-option [value]="city">{{ city }}</mat-option>
+                                }
+                                @if (!cityOptions.length) {
+                                    <mat-option disabled>{{ 'FORM.NO_PLACE_FOUND' | translate }}</mat-option>
+                                }
+                            </mat-autocomplete>
+                            @if (cityInvalid) {
+                                <mat-hint class="field-error">{{ 'FORM.ERRORS.PICK_CITY' | translate }}</mat-hint>
+                            }
+                        </mat-form-field>
+
+                        <mat-form-field appearance="fill" class="flex-1">
+                            <mat-label>{{ 'FORM.POSTAL_CODE' | translate }}</mat-label>
+                            <input matInput [ngModel]="addressForm.postalCode" (ngModelChange)="onCodeTyped($event)" (blur)="onCodeBlur()"
+                                [matAutocomplete]="codeList" inputmode="numeric" maxlength="5" autocomplete="off" required>
+                            <mat-autocomplete #codeList="matAutocomplete" (optionSelected)="onCodeChosen($event)">
+                                @for (option of codeOptions; track option.code + option.city) {
+                                    <mat-option [value]="option.code">{{ codeLabel(option) }}</mat-option>
+                                }
+                                @if (!codeOptions.length) {
+                                    <mat-option disabled>{{ 'FORM.NO_POSTAL_CODE_FOUND' | translate }}</mat-option>
+                                }
+                            </mat-autocomplete>
+                            @if (codeInvalid) {
+                                <mat-hint class="field-error">{{ 'FORM.ERRORS.PICK_POSTAL_CODE' | translate }}</mat-hint>
+                            }
+                        </mat-form-field>
+                        } @else {
                         <mat-form-field appearance="fill" class="flex-1">
                             <mat-label>{{ 'FORM.CITY' | translate }}</mat-label>
                             <input matInput [(ngModel)]="addressForm.city" (ngModelChange)="validateAddress()" required>
@@ -38,6 +74,7 @@
                             <mat-label>{{ 'FORM.POSTAL_CODE' | translate }}</mat-label>
                             <input matInput [(ngModel)]="addressForm.postalCode" (ngModelChange)="validateAddress()" required>
                         </mat-form-field>
+                        }
 
                         <mat-form-field appearance="fill" class="flex-1">
                             <mat-label>{{ 'FORM.COUNTRY' | translate }}</mat-label>

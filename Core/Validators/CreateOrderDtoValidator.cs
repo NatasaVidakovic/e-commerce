@@ -1,3 +1,4 @@
+using Core.Data;
 using Core.DTOs;
 using FluentValidation;
 
@@ -31,5 +32,12 @@ public class CreateOrderDtoValidator : AbstractValidator<CreateOrderDto>
         RuleFor(x => x.ShippingAddress.Country)
             .NotEmpty().WithMessage("Country is required")
             .When(x => x.ShippingAddress != null);
+
+        // In Bosnia and Herzegovina the place and postal code must be a pair from the postal list.
+        RuleFor(x => x.ShippingAddress)
+            .Must(a => BihPostalCodes.IsValidPair(a.City, a.PostalCode))
+            .WithMessage("The postal code does not belong to the chosen place")
+            .When(x => x.ShippingAddress != null && BihPostalCodes.IsBih(x.ShippingAddress.Country)
+                && !string.IsNullOrWhiteSpace(x.ShippingAddress.City) && !string.IsNullOrWhiteSpace(x.ShippingAddress.PostalCode));
     }
 }

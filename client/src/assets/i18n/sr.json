@@ -242,7 +242,9 @@
       "INVALID_EMAIL": "Upiši ispravnu email adresu.",
       "PASSWORD_MISMATCH": "Lozinke se ne poklapaju",
       "PASSWORD_TOO_SHORT": "Lozinka mora imati najmanje 8 karaktera",
-      "VALIDATION_ERRORS": "Ispravi ove greške:"
+      "VALIDATION_ERRORS": "Ispravi ove greške:",
+      "PICK_CITY": "Izaberi mjesto s liste.",
+      "PICK_POSTAL_CODE": "Ovaj poštanski broj ne pripada izabranom mjestu."
     },
     "SEARCH_PRODUCTS": "Pretraži proizvode...",
     "FULL_NAME_PLACEHOLDER": "Ime i prezime",
@@ -253,7 +255,9 @@
     "POSTAL_CODE_PLACEHOLDER": "Poštanski broj",
     "COUNTRY_PLACEHOLDER": "Država",
     "STATE": "Država/Provincija",
-    "MIN_LENGTH": "Potrebno je najmanje {{min}} znakova."
+    "MIN_LENGTH": "Potrebno je najmanje {{min}} znakova.",
+    "NO_PLACE_FOUND": "Nema tog mjesta na listi",
+    "NO_POSTAL_CODE_FOUND": "Nema tog poštanskog broja na listi"
   },
   "ERRORS": {
     "REQUIRED_FIELD": "Ovo polje je obavezno.",

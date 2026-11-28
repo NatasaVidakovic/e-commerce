@@ -242,7 +242,9 @@
       "INVALID_EMAIL": "Please enter a valid email address",
       "PASSWORD_MISMATCH": "Passwords do not match",
       "PASSWORD_TOO_SHORT": "Password must be at least 8 characters long",
-      "VALIDATION_ERRORS": "Please fix the following errors"
+      "VALIDATION_ERRORS": "Please fix the following errors",
+      "PICK_CITY": "Choose a place from the list.",
+      "PICK_POSTAL_CODE": "This postal code does not belong to the chosen place."
     },
     "SEARCH_PRODUCTS": "Search products...",
     "FULL_NAME_PLACEHOLDER": "Enter your full name",
@@ -253,7 +255,9 @@
     "POSTAL_CODE_PLACEHOLDER": "Postal code",
     "COUNTRY_PLACEHOLDER": "Country",
     "STATE": "State / Province",
-    "MIN_LENGTH": "At least {{min}} characters are required."
+    "MIN_LENGTH": "At least {{min}} characters are required.",
+    "NO_PLACE_FOUND": "No such place on the list",
+    "NO_POSTAL_CODE_FOUND": "No such postal code on the list"
   },
   "ERRORS": {
     "REQUIRED_FIELD": "This field is required.",

@@ -1,0 +1,589 @@
+# Bosnia and Herzegovina postal codes, CODE|Place|District|Operator.
+# Source: the official post office search of Pošte Srpske, which covers all three operators
+# (https://www.postesrpske.com/pronadji-poste/, read 28.11.2026), merged with the official BH Pošta post office
+# list (https://www.posta.ba/postanska-mreza/, see bhposta-official.txt). Counters for companies, police,
+# customs, kiosks and sorting centres are left out: they are not delivery addresses.
+# Fix a line here and run build_postal_codes.py to regenerate the client and server data.
+70101|Jajce||HP Mostar
+70202|Vinac||BH Pošta
+70204|Divičani||HP Mostar
+70206|Jezero||Pošte Srpske
+70210|Dobretići||HP Mostar
+70220|Donji Vakuf||BH Pošta
+70223|Prusac||BH Pošta
+70224|Torlakovac||BH Pošta
+70225|Oborci||BH Pošta
+70230|Bugojno||BH Pošta
+70233|Gračanica kod Bugojna||BH Pošta
+70234|Vesela||BH Pošta
+70235|Karadže||BH Pošta
+70237|Drvetine||BH Pošta
+70240|Gornji Vakuf||BH Pošta
+70243|Pajić Polje||BH Pošta
+70260|Mrkonjić Grad||Pošte Srpske
+70266|Podrašnica||Pošte Srpske
+70267|Baraći||Pošte Srpske
+70270|Šipovo||Pošte Srpske
+70273|Strojice||Pošte Srpske
+70274|Kupres||Pošte Srpske
+70280|Uskoplje||HP Mostar
+71101|Sarajevo||BH Pošta
+71103|Sarajevo||BH Pošta
+71104|Sarajevo||BH Pošta
+71106|Sarajevo||BH Pošta
+71107|Sarajevo||BH Pošta
+71108|Sarajevo||BH Pošta
+71109|Sarajevo||BH Pošta
+71120|Sarajevo||BH Pošta
+71121|Sarajevo||BH Pošta
+71122|Sarajevo||BH Pošta
+71123|Istočno Sarajevo||Pošte Srpske
+71123|Sarajevo||BH Pošta
+71124|Dobrinja||Pošte Srpske
+71124|Sarajevo||BH Pošta
+71125|Sarajevo||BH Pošta
+71126|Lukavica||Pošte Srpske
+71127|Sarajevo||BH Pošta
+71128|Istočno Sarajevo||Pošte Srpske
+71129|Istočno Sarajevo||Pošte Srpske
+71140|Sarajevo||BH Pošta
+71141|Sarajevo||BH Pošta
+71142|Sarajevo||BH Pošta
+71143|Sarajevo||BH Pošta
+71144|Hreša||Pošte Srpske
+71145|Sarajevo||BH Pošta
+71160|Sarajevo||BH Pošta
+71161|Sarajevo||BH Pošta
+71162|Sarajevo||BH Pošta
+71163|Sarajevo||BH Pošta
+71164|Sarajevo||BH Pošta
+71165|Sarajevo||BH Pošta
+71166|Sarajevo||BH Pošta
+71167|Sarajevo||BH Pošta
+71168|Sarajevo||BH Pošta
+71210|Ilidža||BH Pošta
+71211|Sarajevo||BH Pošta
+71212|Hrasnica||BH Pošta
+71213|Kasindo||Pošte Srpske
+71213|Otes||BH Pošta
+71214|Butmir||BH Pošta
+71214|Vojkovići||Pošte Srpske
+71215|Blažuj||BH Pošta
+71216|Kula||Pošte Srpske
+71216|Osjek||BH Pošta
+71217|Rakovica||BH Pošta
+71218|Sokolović Kolonija||BH Pošta
+71219|Sarajevo||BH Pošta
+71220|Trnovo||Pošte Srpske
+71223|Trnovo||BH Pošta
+71230|Kalinovik||Pošte Srpske
+71240|Hadžići||BH Pošta
+71243|Pazarić||BH Pošta
+71244|Tarčin||BH Pošta
+71250|Kiseljak||HP Mostar
+71253|Bilalovac||BH Pošta
+71254|Lepenica||HP Mostar
+71255|Brestovsko||HP Mostar
+71260|Kreševo||HP Mostar
+71270|Fojnica||BH Pošta
+71275|Gojevići||HP Mostar
+71300|Visoko||BH Pošta
+71305|Donje Moštre||BH Pošta
+71320|Vogošća||BH Pošta
+71321|Semizovac||BH Pošta
+71322|Hotonj||BH Pošta
+71323|Kobilja Glava||BH Pošta
+71330|Vareš||BH Pošta
+71333|Vareš Majdan||BH Pošta
+71335|Pržići||HP Mostar
+71340|Olovo||BH Pošta
+71347|Careva Ćuprija||BH Pošta
+71350|Sokolac||Pošte Srpske
+71356|Knežina||Pošte Srpske
+71357|Sokolovići||Pošte Srpske
+71360|Han Pijesak||Pošte Srpske
+71370|Breza||BH Pošta
+71373|Župča||BH Pošta
+71380|Ilijaš||BH Pošta
+71381|Stari Ilijaš||BH Pošta
+71383|Nišići||BH Pošta
+71385|Srednje||BH Pošta
+71387|Podlugovi||BH Pošta
+71420|Pale||Pošte Srpske
+71425|Podgrab||Pošte Srpske
+71428|Mokro||Pošte Srpske
+72101|Zenica||BH Pošta
+72102|Zenica||BH Pošta
+72103|Zenica||BH Pošta
+72104|Zenica||BH Pošta
+72105|Zenica||BH Pošta
+72106|Zenica||BH Pošta
+72108|Zenica||BH Pošta
+72109|Zenica||BH Pošta
+72112|Zenica||BH Pošta
+72207|Puhovac||BH Pošta
+72209|Stranjani||BH Pošta
+72212|Nemila||BH Pošta
+72213|Topčić Polje||BH Pošta
+72215|Janjići||BH Pošta
+72220|Zavidovići||BH Pošta
+72224|Čardak||BH Pošta
+72225|Hajdarevići||BH Pošta
+72226|Kovači||BH Pošta
+72227|Vozuća||BH Pošta
+72230|Žepče||HP Mostar
+72233|Begov Han||BH Pošta
+72236|Željezno Polje||BH Pošta
+72240|Kakanj||BH Pošta
+72243|Brnjic||BH Pošta
+72244|Kraljeva Sutjeska||BH Pošta
+72245|Haljinići||BH Pošta
+72246|Čatići||BH Pošta
+72248|Bilješevo||BH Pošta
+72250|Vitez||HP Mostar
+72251|Stari Vitez||BH Pošta
+72252|Počulica||BH Pošta
+72256|Bila||HP Mostar
+72260|Busovača||HP Mostar
+72264|Kaćuni||BH Pošta
+72265|Kaonik||BH Pošta
+72270|Travnik||BH Pošta
+72273|Travnik||BH Pošta
+72274|Travnik||BH Pošta
+72276|Nova Bila||HP Mostar
+72277|Guča Gora||BH Pošta
+72278|Dolac na Lašvi||BH Pošta
+72281|Han Bila||BH Pošta
+72282|Mehurići||BH Pošta
+72283|Turbe||BH Pošta
+72284|Karaula||BH Pošta
+72286|Babanovac||BH Pošta
+72290|Novi Travnik||BH Pošta
+72293|Opara||BH Pošta
+73101|Goražde||BH Pošta
+73102|Goražde||BH Pošta
+73110|Novo Goražde||Pošte Srpske
+73205|Vitkovići||BH Pošta
+73206|Mravinjac||BH Pošta
+73208|Ilovača||BH Pošta
+73220|Rogatica||Pošte Srpske
+73225|Borike||Pošte Srpske
+73240|Višegrad||Pošte Srpske
+73249|Vardište||Pošte Srpske
+73250|Ustikolina||BH Pošta
+73260|Rudo||Pošte Srpske
+73263|Bijelo Brdo||Pošte Srpske
+73265|Uvac||Pošte Srpske
+73280|Čajniče||Pošte Srpske
+73283|Miljeno||Pošte Srpske
+73290|Prača||BH Pošta
+73301|Foča||Pošte Srpske
+73302|Foča||Pošte Srpske
+73307|Čelebići||Pošte Srpske
+73309|Brod na Drini||Pošte Srpske
+73311|Tjentište||Pošte Srpske
+73313|Miljevina||Pošte Srpske
+74101|Doboj||Pošte Srpske
+74103|Doboj||Pošte Srpske
+74105|Doboj||Pošte Srpske
+74203|Matuzići||BH Pošta
+74206|Brijesnica||BH Pošta
+74207|Klokotnica||BH Pošta
+74208|Stanari||Pošte Srpske
+74209|Dragalovci||Pošte Srpske
+74212|Sjenina||Pošte Srpske
+74213|Velika Bukovica||Pošte Srpske
+74215|Kotorsko||Pošte Srpske
+74216|Majevac||Pošte Srpske
+74217|Podnovlje||Pošte Srpske
+74222|Kostajnica||Pošte Srpske
+74225|Osječani||Pošte Srpske
+74230|Usora||HP Mostar
+74231|Usora-Sivša||HP Mostar
+74250|Maglaj||BH Pošta
+74253|Kosova||BH Pošta
+74254|Novi Šeher||HP Mostar
+74255|Paklenica||Pošte Srpske
+74258|Globarica||HP Mostar
+74260|Tešanj||BH Pošta
+74264|Jelah||BH Pošta
+74265|Vitkovci Donji||Pošte Srpske
+74266|Tešanjka||BH Pošta
+74270|Teslić||Pošte Srpske
+74272|Gornji Teslić||Pošte Srpske
+74273|Banja Vrućica||Pošte Srpske
+74274|Čečava||Pošte Srpske
+74275|Blatnica||Pošte Srpske
+74276|Pribinić||Pošte Srpske
+74317|Petrovo||Pošte Srpske
+74322|Boljanić||Pošte Srpske
+74323|Sočkovac||Pošte Srpske
+74400|Derventa||Pošte Srpske
+74412|Osinja||Pošte Srpske
+74413|Kalenderovci||Pošte Srpske
+74450|Brod||Pošte Srpske
+74470|Vukosavlje||Pošte Srpske
+74480|Modriča||Pošte Srpske
+74485|Miloševac||Pošte Srpske
+74487|Vranjak||Pošte Srpske
+74489|Koprivna||Pošte Srpske
+75101|Tuzla||BH Pošta
+75103|Tuzla||BH Pošta
+75104|Tuzla||BH Pošta
+75105|Tuzla||BH Pošta
+75106|Tuzla||BH Pošta
+75107|Tuzla||BH Pošta
+75108|Tuzla||BH Pošta
+75109|Tuzla||BH Pošta
+75113|Tuzla||BH Pošta
+75203|Bukinje||BH Pošta
+75207|Simin Han||BH Pošta
+75208|Gornja Tuzla||BH Pošta
+75211|Kiseljak kod Tuzle||BH Pošta
+75212|Mramor||BH Pošta
+75213|Lipnica||BH Pošta
+75214|Ljubače||BH Pošta
+75216|Husino||BH Pošta
+75240|Lopare||Pošte Srpske
+75245|Šibošnica||BH Pošta
+75246|Čelić||BH Pošta
+75247|Koraj||Pošte Srpske
+75248|Piperi||Pošte Srpske
+75249|Priboj||Pošte Srpske
+75260|Kalesija||BH Pošta
+75265|Tojšići||BH Pošta
+75268|Rainci Gornji||BH Pošta
+75270|Živinice||BH Pošta
+75272|Đurđevik||BH Pošta
+75273|Dubrave Gornje||BH Pošta
+75274|Dubrave Donje||BH Pošta
+75275|Šerići||BH Pošta
+75276|Gračanica (Živinice)||BH Pošta
+75280|Kladanj||BH Pošta
+75283|Stupari||BH Pošta
+75290|Banovići||BH Pošta
+75300|Lukavac||BH Pošta
+75303|Poljice||BH Pošta
+75305|Puračić||BH Pošta
+75306|Turija||BH Pošta
+75308|Duboštica||BH Pošta
+75320|Gračanica||BH Pošta
+75323|Orahovica Donja||BH Pošta
+75324|Stjepan Polje||BH Pošta
+75326|Malešići||BH Pošta
+75327|Lukavica||BH Pošta
+75328|Doborovci||BH Pošta
+75329|Miričina||BH Pošta
+75350|Srebrenik||BH Pošta
+75353|Sladna||BH Pošta
+75355|Podorašje||BH Pošta
+75356|Špionica||BH Pošta
+75357|Tinja||BH Pošta
+75358|Duboki Potok||BH Pošta
+75400|Zvornik||Pošte Srpske
+75401|Zvornik||Pošte Srpske
+75403|Zvornik||Pošte Srpske
+75404|Gušteri||Pošte Srpske
+75405|Caparde||Pošte Srpske
+75406|Osmaci||Pošte Srpske
+75410|Drinjača||Pošte Srpske
+75411|Sapna||BH Pošta
+75412|Pilica||Pošte Srpske
+75413|Kozluk||Pošte Srpske
+75414|Teočak||BH Pošta
+75420|Bratunac||Pošte Srpske
+75422|Kravica||Pošte Srpske
+75430|Srebrenica||Pošte Srpske
+75436|Skelani||Pošte Srpske
+75440|Vlasenica||Pošte Srpske
+75445|Nova Kasaba||Pošte Srpske
+75446|Milići||Pošte Srpske
+75450|Šekovići||Pošte Srpske
+75453|Papraća||Pošte Srpske
+75455|Tišća||Pošte Srpske
+76101|Brčko||Pošte Srpske
+76105|Brčko||Pošte Srpske
+76106|Brčko||Pošte Srpske
+76107|Brčko||Pošte Srpske
+76120|Brčko||BH Pošta
+76204|Bijela||HP Mostar
+76205|Seonjaci||HP Mostar
+76206|Brka||BH Pošta
+76207|Gornji Rahić||BH Pošta
+76208|Maoča||BH Pošta
+76209|Šatorovići||BH Pošta
+76210|Boće||HP Mostar
+76212|Krepšić||Pošte Srpske
+76214|Gornji Zovik||HP Mostar
+76216|Brezovo Polje||Pošte Srpske
+76218|Ražljevo||Pošte Srpske
+76230|Šamac||Pošte Srpske
+76233|Domaljevac||HP Mostar
+76235|Obudovac||Pošte Srpske
+76237|Donja Slatina||Pošte Srpske
+76238|Gornja Slatina||Pošte Srpske
+76239|Crkvina||Pošte Srpske
+76250|Gradačac||BH Pošta
+76254|Vučkovci||BH Pošta
+76256|Pelagićevo||Pošte Srpske
+76257|Donja Međiđa||BH Pošta
+76259|Zelinja||BH Pošta
+76270|Orašje||HP Mostar
+76271|Matići||HP Mostar
+76272|Tolisa||HP Mostar
+76273|Donji Žabar||Pošte Srpske
+76274|Donja Mahala||HP Mostar
+76275|Vidovice||HP Mostar
+76276|Kostrč||HP Mostar
+76277|Bok||HP Mostar
+76278|Lončari||Pošte Srpske
+76279|Oštra Luka||HP Mostar
+76290|Odžak||HP Mostar
+76292|Prud||HP Mostar
+76296|Gornja Dubica||HP Mostar
+76297|Donji Svilaj||HP Mostar
+76300|Bijeljina||Pošte Srpske
+76303|Bijeljina||Pošte Srpske
+76305|Bijeljina||Pošte Srpske
+76306|Bijeljina||Pošte Srpske
+76310|Trnjaci||Pošte Srpske
+76311|Dvorovi||Pošte Srpske
+76312|Batković||Pošte Srpske
+76313|Brodac||Pošte Srpske
+76315|Patkovača||Pošte Srpske
+76316|Janja||Pošte Srpske
+76318|Glavičice||Pošte Srpske
+76321|Suho Polje||Pošte Srpske
+76323|Dragaljevac||Pošte Srpske
+76325|Vršani||Pošte Srpske
+76328|Crnjelovo||Pošte Srpske
+76329|Velika Obarska||Pošte Srpske
+76330|Ugljevik||Pošte Srpske
+76335|Trnova Donja||Pošte Srpske
+77101|Bihać||BH Pošta
+77103|Bihać||BH Pošta
+77104|Bihać||BH Pošta
+77105|Bihać||BH Pošta
+77106|Bihać||BH Pošta
+77203|Vrsta||BH Pošta
+77204|Kamenica||BH Pošta
+77205|Brekovica||BH Pošta
+77206|Kulen Vakuf||BH Pošta
+77207|Velika Gata||BH Pošta
+77208|Izačić||BH Pošta
+77209|Pokoj||BH Pošta
+77215|Ripač||BH Pošta
+77220|Cazin||BH Pošta
+77222|Gornja Koprivna||BH Pošta
+77223|Šturlić||BH Pošta
+77224|Stijena||BH Pošta
+77225|Tržačka Raštela||BH Pošta
+77226|Ćoralići||BH Pošta
+77227|Pećigrad||BH Pošta
+77228|Ostrožac (Cazin)||BH Pošta
+77230|Velika Kladuša||BH Pošta
+77231|Vrnograč||BH Pošta
+77232|Podzvizd||BH Pošta
+77233|Todorovo||BH Pošta
+77234|Šumatac||BH Pošta
+77235|Mala Kladuša||BH Pošta
+77236|Zborište||BH Pošta
+77240|Bosanska Krupa||BH Pošta
+77241|Jezerski||BH Pošta
+77243|Varoška Rijeka||BH Pošta
+77244|Otoka||BH Pošta
+77245|Bužim||BH Pošta
+77249|Konjodor||BH Pošta
+77250|Bosanski Petrovac||BH Pošta
+77253|Krnjeuša||BH Pošta
+78000|Banja Luka||Pošte Srpske
+78101|Banja Luka||Pošte Srpske
+78102|Banja Luka||Pošte Srpske
+78103|Banja Luka||Pošte Srpske
+78104|Banja Luka||Pošte Srpske
+78105|Banja Luka||Pošte Srpske
+78106|Banja Luka||Pošte Srpske
+78107|Banja Luka||Pošte Srpske
+78109|Banja Luka||Pošte Srpske
+78110|Banja Luka||Pošte Srpske
+78111|Banja Luka||Pošte Srpske
+78112|Banja Luka||Pošte Srpske
+78113|Banja Luka||Pošte Srpske
+78114|Banja Luka||Pošte Srpske
+78117|Banja Luka||Pošte Srpske
+78118|Banja Luka||Pošte Srpske
+78119|Banja Luka||Pošte Srpske
+78202|Saračica||Pošte Srpske
+78204|Bronzani Majdan||Pošte Srpske
+78206|Krupa na Vrbasu||Pošte Srpske
+78207|Kola||Pošte Srpske
+78211|Vrbanja||Pošte Srpske
+78212|Kuljani||Pošte Srpske
+78214|Zalužani||Pošte Srpske
+78215|Dragočaj||Pošte Srpske
+78216|Potkozarje||Pošte Srpske
+78217|Piskavica||Pošte Srpske
+78220|Kotor Varoš||Pošte Srpske
+78223|Maslovare||Pošte Srpske
+78224|Šiprage||Pošte Srpske
+78225|Vrbanjci||Pošte Srpske
+78230|Imljani||Pošte Srpske
+78230|Kneževo||Pošte Srpske
+78233|Javorani||Pošte Srpske
+78240|Čelinac||Pošte Srpske
+78243|Stara Dubrava||Pošte Srpske
+78244|Jošavka||Pošte Srpske
+78250|Laktaši||Pošte Srpske
+78252|Trn||Pošte Srpske
+78253|Slatina Ilidža||Pošte Srpske
+78255|Aleksandrovac||Pošte Srpske
+78256|Kriškovci||Pošte Srpske
+78400|Gradiška||Pošte Srpske
+78400|Orahova||Pošte Srpske
+78400|Senjak||Pošte Srpske
+78404|Turjak||Pošte Srpske
+78405|Gornji Podgradci||Pošte Srpske
+78407|Laminci||Pošte Srpske
+78411|Dubrave||Pošte Srpske
+78418|Nova Topola||Pošte Srpske
+78420|Srbac||Pošte Srpske
+78422|Sitneši||Pošte Srpske
+78423|Kobaš||Pošte Srpske
+78424|Kukulje||Pošte Srpske
+78428|Nožičko||Pošte Srpske
+78429|Razboj Lijevče||Pošte Srpske
+78430|Kulaši||Pošte Srpske
+78430|Prnjavor||Pošte Srpske
+78430|Smrtići||Pošte Srpske
+78432|Donji Vijačani||Pošte Srpske
+78433|Šibovska||Pošte Srpske
+78434|Naseobina Lišnja||Pošte Srpske
+78435|Potočani||Pošte Srpske
+78436|Hrvaćani||Pošte Srpske
+79101|Prijedor||Pošte Srpske
+79102|Prijedor||Pošte Srpske
+79103|Prijedor||Pošte Srpske
+79104|Prijedor||Pošte Srpske
+79105|Prijedor||Pošte Srpske
+79202|Kozarac||Pošte Srpske
+79203|Omarska||Pošte Srpske
+79204|Gornja Lamovita||Pošte Srpske
+79206|Ljubija||Pošte Srpske
+79208|Brezičani||Pošte Srpske
+79220|Novi Grad||Pošte Srpske
+79223|Dobrljin||Pošte Srpske
+79224|Kostajnica||Pošte Srpske
+79226|Rudice||Pošte Srpske
+79227|Dubovik||Pošte Srpske
+79228|Donji Agići||Pošte Srpske
+79229|Svodna||Pošte Srpske
+79240|Kozarska Dubica||Pošte Srpske
+79243|Demirovac||Pošte Srpske
+79246|Knežica||Pošte Srpske
+79247|Međuvođe||Pošte Srpske
+79260|Sanski Most||BH Pošta
+79262|Vrhpolje||BH Pošta
+79263|Oštra Luka||Pošte Srpske
+79264|Fajtovci||BH Pošta
+79266|Donji Kamengrad||BH Pošta
+79267|Lušci Palanka||BH Pošta
+79268|Stari Majdan||BH Pošta
+79280|Ključ||BH Pošta
+79283|Sitnica||Pošte Srpske
+79284|Krasulje||BH Pošta
+79285|Sanica Gornja||BH Pošta
+79287|Previja||Pošte Srpske
+79288|Gornji Ribnik||Pošte Srpske
+79289|Donji Vrbljani||Pošte Srpske
+79290|Drinić||Pošte Srpske
+79291|Istočni Drvar||Pošte Srpske
+80101|Livno||HP Mostar
+80204|Lištani||HP Mostar
+80206|Orguz||HP Mostar
+80208|Vidoši||HP Mostar
+80209|Podhum||HP Mostar
+80230|Glamoč||HP Mostar
+80240|Tomislavgrad||HP Mostar
+80243|Mesihovina||HP Mostar
+80245|Prisoje||HP Mostar
+80247|Roško Polje||HP Mostar
+80249|Šujica||HP Mostar
+80260|Drvar||HP Mostar
+80270|Bosansko Grahovo||HP Mostar
+80320|Kupres||HP Mostar
+88000|Mostar||HP Mostar
+88101|Mostar||HP Mostar
+88103|Mostar||BH Pošta
+88104|Mostar||BH Pošta
+88105|Mostar|Avenija|HP Mostar
+88106|Mostar|Rodoč|HP Mostar
+88107|Mostar|Balinovac|HP Mostar
+88108|Mostar||BH Pošta
+88109|Mostar|Cim|HP Mostar
+88110|Mostar||BH Pošta
+88113|Vrapčići||BH Pošta
+88201|Blagaj||BH Pošta
+88202|Buna||HP Mostar
+88203|Kruševo||HP Mostar
+88206|Podvelež||BH Pošta
+88208|Potoci||BH Pošta
+88215|Drežnica||BH Pošta
+88220|Široki Brijeg||HP Mostar
+88223|Ljuti Dolac||HP Mostar
+88224|Jare||HP Mostar
+88226|Kočerin||HP Mostar
+88240|Posušje||HP Mostar
+88243|Broćanac||HP Mostar
+88245|Rakitno||HP Mostar
+88247|Vir||HP Mostar
+88260|Čitluk||HP Mostar
+88263|Blatnica||HP Mostar
+88265|Čerin||HP Mostar
+88266|Međugorje||HP Mostar
+88268|Biletić Polje||HP Mostar
+88280|Nevesinje||Pošte Srpske
+88285|Odžak||Pošte Srpske
+88286|Zovi Do||Pošte Srpske
+88300|Čapljina||HP Mostar
+88305|Domanovići||HP Mostar
+88306|Gabela||HP Mostar
+88307|Višići||HP Mostar
+88320|Ljubuški||HP Mostar
+88323|Studenci||HP Mostar
+88324|Klobuk||HP Mostar
+88325|Radišići||HP Mostar
+88326|Vitina||HP Mostar
+88340|Grude||HP Mostar
+88342|Dužice||HP Mostar
+88343|Donji Mamići||HP Mostar
+88344|Drinovci||HP Mostar
+88345|Sovići||HP Mostar
+88347|Ružići||HP Mostar
+88348|Tihaljina||HP Mostar
+88360|Stolac||HP Mostar
+88363|Berkovići||Pošte Srpske
+88367|Crnići||HP Mostar
+88370|Ravno||HP Mostar
+88380|Ljubinje||Pošte Srpske
+88390|Neum||HP Mostar
+88394|Hutovo||HP Mostar
+88400|Konjic||BH Pošta
+88403|Podorašac||BH Pošta
+88404|Čelebići||BH Pošta
+88406|Glavatičevo||BH Pošta
+88407|Bjelimići||BH Pošta
+88409|Buturović Polje||BH Pošta
+88420|Jablanica||BH Pošta
+88422|Glogošnica||BH Pošta
+88423|Ostrožac||BH Pošta
+88440|Prozor||HP Mostar
+88443|Gračac||HP Mostar
+88444|Uzdol||HP Mostar
+88446|Doljani||HP Mostar
+89101|Trebinje||Pošte Srpske
+89103|Trebinje||Pošte Srpske
+89204|Mosko||Pošte Srpske
+89208|Lastva||Pošte Srpske
+89230|Bileća||Pošte Srpske
+89240|Gacko||Pošte Srpske
+89245|Avtovac||Pošte Srpske
