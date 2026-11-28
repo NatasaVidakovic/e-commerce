@@ -2,7 +2,7 @@
 
 Each piece is cut out of its studio photo (the same GrabCut as make_cover.py) and set on a cream and
 dune-sand background in the brand colours, with a soft shadow, so the row reads as one calm scene.
-Writes client/public/brand/nana/hero-shelf.jpg.
+Writes client/public/brand/nana/hero-shelf.jpg (1000 x 1500).
 """
 import importlib.util
 import sys
@@ -16,8 +16,9 @@ spec = importlib.util.spec_from_file_location('make_cover', HERE / 'make_cover.p
 mc = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mc)
 
-W, H = 1200, 1000
-BASELINE = int(H * 0.84)
+# Upright for phones: an empty cream wall above for the logo and words, the shelf of pieces below.
+W, H = 1000, 1500
+BASELINE = int(H * 0.90)
 # Piece, its height relative to the tallest, where its centre sits (0..1 of the width), and the box
 # (fractions of its studio photo) that holds the piece, so the cut-out takes nothing of the backdrop.
 PIECES = [
@@ -27,7 +28,7 @@ PIECES = [
     ('duga-saksija-studio.png', 0.30, 0.74, (0.08, 0.30, 0.92, 0.84)),
     ('svijecnjaci-stapici-studio.png', 0.56, 0.91, (0.26, 0.24, 0.74, 0.90)),
 ]
-TALLEST = int(H * 0.54)
+TALLEST = int(H * 0.33)
 
 
 def background() -> np.ndarray:
