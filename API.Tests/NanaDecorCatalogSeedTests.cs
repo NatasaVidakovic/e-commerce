@@ -95,7 +95,8 @@ public class NanaDecorCatalogSeedTests
         Assert.True(retained.Price > 1);
         Assert.Equal(retained.PictureUrl, retained.Images.Single(i => i.IsPrimary).Url);
         Assert.Equal(retained.Images.Count, retained.Images.Select(i => i.Url).Distinct().Count());
-        Assert.EndsWith("curved-vaza-studio.png", retained.PictureUrl);
+        Assert.EndsWith("curved-vaza-cover.jpg", retained.PictureUrl);
+        Assert.DoesNotContain(retained.Images, i => i.Url.EndsWith("curved-vaza-studio.png"));
     }
 
     [Theory]

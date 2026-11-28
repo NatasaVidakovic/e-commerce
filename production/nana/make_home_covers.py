@@ -123,7 +123,6 @@ CROPS: dict[str, tuple[float, float, float]] = {
     'zephyr-vaza': (.5, .58, .8),
     'origami-lampica': (.5, .52, .9),
     'japandi-set': (.51, .46, .9),
-    'spiralna-jelka': (.5, .5, .88),
     'biserni-okvir': (.6, .45, 1),
     'kumo-okvir': (.5, .5, 1),
     'void-drop': (.5, .56, 1),
@@ -131,6 +130,9 @@ CROPS: dict[str, tuple[float, float, float]] = {
     'rebrasta-okrugla-posudica': (.5, .52, .85),
     'podmetac-zen': (.34, .7, .62),
 }
+# Pieces whose edited cover looked worse than the photo itself (for example blocky shadows on a dark
+# backdrop): the original photo is the cover, unchanged.
+ORIGINALS = {'spiralna-jelka': '1'}
 # How far loud colour may go (Lab chroma) and how much of it is kept, per colour setting.
 CHROMA = {'keep': (34, .85), 'soft': (22, .7), 'mute': (11, .5)}
 
@@ -209,6 +211,13 @@ def main() -> None:
     catalog = json.loads(CATALOG.read_text(encoding='utf-8'))
     by_slug = {p['slug']: p for p in catalog}
     for slug in slugs:
+        product = by_slug[slug]
+        if slug in ORIGINALS:
+            (DECOR / f'{slug}-cover.jpg').unlink(missing_ok=True)
+            product['primaryImage'] = f'{slug}-{ORIGINALS[slug]}.jpg'
+            product['imageKind'] = 'original-photo'
+            print(product['primaryImage'])
+            continue
         source, cx, cy, side, colour = COVERS[slug]
         name = f'{slug}-{source}' + ('' if '.' in source else '.jpg')
         img = cv2.imread(str(DECOR / name))
@@ -221,7 +230,6 @@ def main() -> None:
         cover = grade(crop(img, cx, cy, side), colour)
         out = DECOR / f'{slug}-cover.jpg'
         out.write_bytes(cv2.imencode('.jpg', cover, [cv2.IMWRITE_JPEG_QUALITY, 86])[1].tobytes())
-        product = by_slug[slug]
         product['primaryImage'] = out.name
         product['imageKind'] = 'edited-photo' if product.get('imageCount') else 'stl-render'
         print(out.name)

@@ -91,8 +91,11 @@ public static class NanaDecorCatalogSeed
             foreach (var image in product.Images) image.IsPrimary = false;
             var urls = new[] { product.PictureUrl }.Concat(Enumerable.Range(1, piece.ImageCount)
                 .Select(n => $"{ImageRoot}{piece.Slug}-{n}.jpg")).Distinct().ToArray();
+            // Generated covers (old cut-out "-studio." images and graded "-cover." photos) that are no
+            // longer the piece's cover leave the gallery; real photos and administrator uploads stay.
             foreach (var image in product.Images.Where(i => i.Url.StartsWith(ImageRoot, StringComparison.Ordinal)
-                && i.Url.Contains("-studio.", StringComparison.Ordinal) && !urls.Contains(i.Url)).ToArray())
+                && (i.Url.Contains("-studio.", StringComparison.Ordinal) || i.Url.Contains("-cover.", StringComparison.Ordinal))
+                && !urls.Contains(i.Url)).ToArray())
             {
                 product.Images.Remove(image);
                 context.ProductImages.Remove(image);

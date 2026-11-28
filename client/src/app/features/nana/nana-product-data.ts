@@ -282,7 +282,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "TheHexArtist",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "edited-photo",
+    "imageKind": "original-photo",
     "homeOrder": 29,
     "homeSize": "medium",
     "homeGallery": true

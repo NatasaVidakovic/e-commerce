@@ -1638,8 +1638,8 @@
       "contributionPercent": 52.2,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "edited-photo",
-    "primaryImage": "spiralna-jelka-cover.jpg",
+    "imageKind": "original-photo",
+    "primaryImage": "spiralna-jelka-1.jpg",
     "homeOrder": 29,
     "isActive": true,
     "storefrontStatus": "active",
