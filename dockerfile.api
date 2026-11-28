@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 COPY ["API/API.csproj", "API/"]
 COPY ["Core/Core.csproj", "Core/"]
@@ -10,14 +10,15 @@ COPY . .
 WORKDIR /src/API
 RUN dotnet publish "API.csproj" -c Release -o /app/publish /p:UseAppHost=false
 
-FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
 WORKDIR /app
 COPY --from=build /app/publish .
 # Delivery methods and site settings are read from Data/SeedData next to API.dll.
 COPY Infrastructure/Data/SeedData/ ./Data/SeedData/
 
 # Uploaded product images and data protection keys live in volumes owned by the non-root app user.
-RUN mkdir -p /app/wwwroot/images /app/keys && chown -R $APP_UID /app/wwwroot/images /app/keys
+RUN mkdir -p /app/wwwroot/images /app/keys /app/data-protection \
+    && chown -R $APP_UID /app/wwwroot/images /app/keys /app/data-protection
 USER $APP_UID
 
 ENV ASPNETCORE_HTTP_PORTS=8080

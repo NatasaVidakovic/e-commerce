@@ -74,6 +74,8 @@ services:
     environment:
       ASPNETCORE_ENVIRONMENT: Production
       ASPNETCORE_HTTP_PORTS: "8080"
+      Database__Provider: SqlServer
+      Database__MigrateOnStartup: "false"
       AllowedHosts: ${WEBSHOP_HOSTNAME:?set WEBSHOP_HOSTNAME}
       ReverseProxy__KnownProxy: ${WEBSHOP_PROXY_IP:-10.203.212.2}
       DataProtection__KeysPath: /app/data-protection

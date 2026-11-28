@@ -1,6 +1,6 @@
 ### stripe setup
 ``` bash
-stripe listen --forward-to https://localhost:5001/api/payments/webhook -e payment_intent.succeeded --api-key sk_test_51SDgJ4IrOvm46oJjvQIgiRuhKY2zSzOIMRThdAZh64c36Sb8n6EAJbwuFgztLWTDphE7fb7qrCBC57sfgI4dRrkv001flQJTRM
+stripe listen --forward-to https://localhost:5001/api/payments/webhook -e payment_intent.succeeded --api-key <STRIPE_TEST_KEY>
 ```
 
 ## Users
@@ -52,44 +52,6 @@ dotnet ef migrations remove -p Infrastructure -s API --context StoreContext
 
 dotnet ef database update ColumnNames -p Infrastructure -s API
 
-```
-az login
-az acr login --name webshopacr
+## Objava
 
-
-```
-
-## CICD
-
-### docker image deploy
-t
-``` bash
-
-docker build -f dockerfile.frontend -t webshopacr.azurecr.io/webshop-frontend:latest . --no-cache
-docker push webshopacr.azurecr.io/webshop-frontend:latest
-az containerapp update --name webshop-frontend --resource-group WebShopRG --image webshopacr.azurecr.io/webshop-frontend:latest --min-replicas 1
-
-docker build -f dockerfile.api -t webshopacr.azurecr.io/webshop-api:latest . --no-cache
-docker push webshopacr.azurecr.io/webshop-api:latest
-az containerapp update --name webshop-api --resource-group WebShopRG --image webshopacr.azurecr.io/webshop-api:latest --min-replicas 1
-
-docker build -f dockerfile.redis -t webshopacr.azurecr.io/webshop-redis:latest . --no-cache
-docker push webshopacr.azurecr.io/webshop-redis:latest
-az containerapp update --name webshop-redis --resource-group WebShopRG --min-replicas 0
-
-
-```
-
-```bash
-az containerapp update --name webshop-frontend --resource-group WebShopRG --min-replicas 0
-az containerapp update --name webshop-frontend --resource-group WebShopRG --min-replicas 1
-
-az containerapp update --name webshop-api --resource-group WebShopRG --min-replicas 0
-az containerapp update --name webshop-api --resource-group WebShopRG --min-replicas 1
-
-
-docker build -f dockerfile.frontend -t webshopacr.azurecr.io/webshop-frontend:latest . --no-cache
-
-
-```
-
+[Ručno pokretanje na Hostingeru](deploy/hostinger/README.md).

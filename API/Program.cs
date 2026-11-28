@@ -1,4 +1,6 @@
+using System.Net;
 using System.Threading.RateLimiting;
+using API.Deployment;
 using API.Filters;
 using API.Mappings;
 using API.Middleware;
@@ -22,9 +24,16 @@ using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
 using StackExchange.Redis;
-using Microsoft.AspNetCore.HttpOverrides;
 
-var builder = WebApplication.CreateBuilder(args);
+var migrateWebshop = args is ["--migrate-webshop"];
+var builder = WebApplication.CreateBuilder(migrateWebshop ? [] : args);
+
+if (migrateWebshop)
+{
+    await WebshopDatabaseSetup.RunAsync(builder.Configuration);
+    return;
+}
+
 
 // Add services to the container.
 
@@ -359,20 +368,25 @@ if (!string.IsNullOrWhiteSpace(dataProtectionKeysPath))
 
 builder.Services.Configure<ForwardedHeadersOptions>(options =>
 {
-    // Hosting proxies (Render, Vercel rewrites, Azure) terminate TLS; without X-Forwarded-Proto the API
-    // would treat requests as plain HTTP and the Secure antiforgery cookie would fail.
     options.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto;
-    // Behind a frontend rewrite plus the host's own proxy the client address is two hops back.
-    options.ForwardLimit = builder.Configuration.GetValue<int?>("ForwardedHeaders:ForwardLimit") ?? 1;
-
-    options.KnownNetworks.Clear();
+    options.KnownIPNetworks.Clear();
     options.KnownProxies.Clear();
+
+    if (builder.Configuration["ReverseProxy:KnownProxy"] is { Length: > 0 } proxyAddress)
+    {
+        options.KnownProxies.Add(IPAddress.Parse(proxyAddress));
+        options.ForwardLimit = 1;
+    }
+    else
+    {
+        // Preserve externally managed proxy chains for the other deployment profiles.
+        options.ForwardLimit = builder.Configuration.GetValue<int?>("ForwardedHeaders:ForwardLimit") ?? 1;
+    }
 });
 
 
 var app = builder.Build();
 
-// Uses the options configured above; passing new options here would drop the cleared proxy lists.
 app.UseForwardedHeaders();
 
 if (!app.Environment.IsDevelopment())
@@ -502,6 +516,11 @@ if (!app.Environment.IsDevelopment())
 
 app.MapControllers();
 app.MapHub<NotificationHub>("/hub/notifications");
+app.MapGet("/health/ready", async (StoreContext db, IConnectionMultiplexer cache, CancellationToken cancellationToken) =>
+{
+    var ready = cache.IsConnected && await db.Database.CanConnectAsync(cancellationToken);
+    return ready ? Results.NoContent() : Results.StatusCode(StatusCodes.Status503ServiceUnavailable);
+}).AllowAnonymous();
 
 if (!app.Environment.IsDevelopment())
 {

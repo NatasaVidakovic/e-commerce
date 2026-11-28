@@ -1,8 +1,5 @@
 using Core.Interfaces;
 using Microsoft.Extensions.Options;
-using SixLabors.ImageSharp;
-using SixLabors.ImageSharp.Formats.Webp;
-using SixLabors.ImageSharp.Processing;
 
 namespace Infrastructure.Services;
 
@@ -13,7 +10,6 @@ public class LocalImageStorageService(IOptions<ImageStorageOptions> options) : I
     private static readonly string[] AllowedMimeTypes = ["image/jpeg", "image/png", "image/webp", "image/gif"];
     private static readonly string[] AllowedExtensions = [".jpg", ".jpeg", ".png", ".webp", ".gif"];
     private const long MaxFileSizeBytes = 5 * 1024 * 1024; // 5 MB
-    private const long MaxImagePixels = 20_000_000;
 
     private static readonly (string Suffix, int Width)[] Sizes =
     [
@@ -34,10 +30,8 @@ public class LocalImageStorageService(IOptions<ImageStorageOptions> options) : I
 
         // Load image bytes into memory once so the stream can be read multiple times
         request.FileStream.Position = 0;
-        using var image = await Image.LoadAsync(request.FileStream);
-        ValidateDecodedImage(image);
+        using var image = WebpVariants.Read(request.FileStream);
 
-        var encoder = new WebpEncoder { Quality = 82 };
         var urlDict = new Dictionary<string, string>();
         var writtenFiles = new List<string>();
 
@@ -45,17 +39,11 @@ public class LocalImageStorageService(IOptions<ImageStorageOptions> options) : I
         {
             foreach (var (suffix, width) in Sizes)
             {
-                var height = (int)Math.Round(image.Height * ((double)width / image.Width));
-                using var resized = image.Clone(ctx => ctx.Resize(new ResizeOptions
-                {
-                    Size = new Size(width, height),
-                    Mode = ResizeMode.Max
-                }));
-
                 var fileName = $"{slug}-{suffix}.webp";
                 var filePath = Path.Combine(folder, fileName);
-                await resized.SaveAsync(filePath, encoder);
+                await using var output = File.Create(filePath);
                 writtenFiles.Add(filePath);
+                await WebpVariants.WriteAsync(image, width, output);
                 urlDict[suffix] = $"/api/products/local-images/{productId}/{fileName}";
             }
         }
@@ -101,10 +89,8 @@ public class LocalImageStorageService(IOptions<ImageStorageOptions> options) : I
 
         // Load image bytes into memory once so the stream can be read multiple times
         request.FileStream.Position = 0;
-        using var image = await Image.LoadAsync(request.FileStream);
-        ValidateDecodedImage(image);
+        using var image = WebpVariants.Read(request.FileStream);
 
-        var encoder = new WebpEncoder { Quality = 82 };
         var urlDict = new Dictionary<string, string>();
         var writtenFiles = new List<string>();
 
@@ -112,17 +98,11 @@ public class LocalImageStorageService(IOptions<ImageStorageOptions> options) : I
         {
             foreach (var (suffix, width) in Sizes)
             {
-                var height = (int)Math.Round(image.Height * ((double)width / image.Width));
-                using var resized = image.Clone(ctx => ctx.Resize(new ResizeOptions
-                {
-                    Size = new Size(width, height),
-                    Mode = ResizeMode.Max
-                }));
-
                 var fileName = $"{slug}-{suffix}.webp";
                 var filePath = Path.Combine(folder, fileName);
-                await resized.SaveAsync(filePath, encoder);
+                await using var output = File.Create(filePath);
                 writtenFiles.Add(filePath);
+                await WebpVariants.WriteAsync(image, width, output);
                 urlDict[suffix] = $"/images/gallery/{fileName}";
             }
         }
@@ -150,15 +130,6 @@ public class LocalImageStorageService(IOptions<ImageStorageOptions> options) : I
     }
 
     // ── helpers ────────────────────────────────────────────────────────────────
-
-    private static void ValidateDecodedImage(Image image)
-    {
-        if (image.Width <= 0 || image.Height <= 0)
-            throw new InvalidOperationException("Image dimensions are invalid.");
-
-        if ((long)image.Width * image.Height > MaxImagePixels)
-            throw new InvalidOperationException("Image dimensions exceed the allowed pixel limit.");
-    }
 
     private static void ValidateFile(ImageUploadRequest req)
     {

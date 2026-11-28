@@ -18,11 +18,12 @@ c() {
         --env-file "$root/compose.env" -f "$root/compose.hostinger.yml" "$@"
 }
 
+containers="$(d ps -aq --filter "label=com.docker.compose.project=$project")"
 while IFS= read -r container; do
     [[ -z "$container" ]] && continue
     workdir="$(d inspect --format '{{ index .Config.Labels "com.docker.compose.project.working_dir" }}' "$container")"
     [[ "$workdir" == "$root" ]] || { echo "Compose project already used in $workdir" >&2; exit 1; }
-done < <(d ps -aq --filter "label=com.docker.compose.project=$project")
+done <<< "$containers"
 
 capacity() {
     local ram disk docker_dir
@@ -53,11 +54,12 @@ case "$1" in
         c up -d --pull never api frontend jsreport nginx
         c exec -T nginx sh -ec '
             for i in $(seq 1 40); do
-                wget -q -O /dev/null --header="Host: $WEBSHOP_HOSTNAME" http://127.0.0.1/health/ready &&
-                wget -q -O /dev/null --header="Host: $WEBSHOP_HOSTNAME" http://127.0.0.1/ &&
+                wget -q -T 15 -O /dev/null --header="Host: $WEBSHOP_HOSTNAME" http://127.0.0.1/health/ready 2>/dev/null &&
+                wget -q -T 15 -O /dev/null --header="Host: $WEBSHOP_HOSTNAME" http://127.0.0.1/ 2>/dev/null &&
                 exit 0
                 sleep 2
             done
+            echo "Webshop readiness failed. Check the scoped API and nginx logs." >&2
             exit 1'
         ;;
     publish)

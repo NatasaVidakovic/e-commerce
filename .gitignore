@@ -6,6 +6,8 @@
 # dotenv files
 .env
 .codex-run/
+/deploy/hostinger/*.env
+/deploy/hostinger/*.token
 
 # Local development secrets — never commit these
 API/appsettings.Development.json

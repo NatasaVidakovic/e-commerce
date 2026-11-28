@@ -1,4 +1,6 @@
-# Hostinger deploy: kod koji nedostaje u repou
+# Hostinger deploy: istorija obnove izvornog koda
+
+Kod za novu verziju je vraćen u repozitorijum. Koristi [aktuelni Hostinger README](../deploy/hostinger/README.md) za tag `hostinger-20261128.2`. Lokalni MSSQL restore šeme od nule potvrdio je 25 EF migracija i runtime SQL login. Ispod je istorija problema sa prethodnim `:first` image-ima i redosled narednog ručnog deploy-a i prenosa podataka.
 
 Runbook za agenta na računaru sa kog su napravljeni Hostinger image-i. Cilj je da sav kod i konfiguracija iz kojih je izgrađen `webshop-prod` na `srv2138321` budu u `main`, uz potpun README, tako da bilo koji agent kasnije može ponoviti isti deploy iz čistog klona. Prenos baze ([hostinger-db-migration.md](hostinger-db-migration.md)) čeka ovaj korak.
 
