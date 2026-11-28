@@ -1,4 +1,22 @@
 @if (branding.usesStudioLayout()) {
+@if (!product) {
+<!-- Loading: the same layout as the product page, a photo on the left and the details on the right. -->
+<section class="pd-skeleton" role="status" aria-busy="true">
+  <span class="sr-only">{{ 'COMMON.LOADING' | translate }}</span>
+  <div class="sk sk-photo" aria-hidden="true"></div>
+  <div class="sk-info" aria-hidden="true">
+    <div class="sk sk-line" style="width: 22%"></div>
+    <div class="sk sk-title"></div>
+    <div class="sk sk-line" style="width: 28%; height: 22px"></div>
+    <div class="sk sk-line" style="width: 92%"></div>
+    <div class="sk sk-line" style="width: 78%"></div>
+    <div class="sk-swatches">
+      @for (i of [1, 2, 3, 4]; track i) { <div class="sk sk-swatch"></div> }
+    </div>
+    <div class="sk sk-button"></div>
+  </div>
+</section>
+}
 @if (product) {
 <section class="pd-section">
   <div class="pd-container">

@@ -107,9 +107,8 @@ button {
   position: fixed;
   inset: var(--nana-header-height, 56px) 0 0;
   z-index: 99;
-  background: var(--nana-material-thick);
-  backdrop-filter: var(--nana-blur);
-  -webkit-backdrop-filter: var(--nana-blur);
+  // Opaque page colour: the page beneath must not show through the menu text.
+  background: var(--color-bg-primary, #fff);
   overflow-y: auto;
   animation: menu-in 0.35s var(--nana-ease-out);
 }

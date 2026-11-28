@@ -1,6 +1,6 @@
 # Držač za olovke s imenom
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.
 
 Dizajn: Custom Name Pen Holder Desk Organizer with Heart — GreedyDog
 Izvor: https://makerworld.com/en/models/3381601-custom-name-pen-holder-desk-organizer-with-heart

@@ -1,6 +1,6 @@
 # Slovo s imenom
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.
 
 Dizajn: Customizable parametric Name + Letter — stampa3dAVstudi
 Izvor: https://makerworld.com/en/models/1423975-customizable-parametric-name-letter-model

@@ -884,9 +884,11 @@
   background: var(--nana-soft-strong, var(--color-bg-tertiary));
   border-radius: 999px;
 }
+// The photo block takes the warm wash of the real product photos, so the swap to real cards is calm.
 .skeleton-image {
   aspect-ratio: 1;
   border-radius: var(--nana-radius-lg, 16px);
+  background: color-mix(in srgb, var(--nana-brown, #6b5a4e) 12%, transparent);
 }
 .skeleton-line {
   height: 14px;

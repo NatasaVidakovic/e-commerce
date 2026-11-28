@@ -391,3 +391,11 @@
   }
 
 }
+
+// Google mark sits on the text baseline inside the Material button label.
+.google-mark {
+  display: inline-block;
+  flex-shrink: 0;
+  margin-right: 10px;
+  vertical-align: -3px;
+}

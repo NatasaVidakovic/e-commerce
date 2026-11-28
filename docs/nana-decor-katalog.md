@@ -1,6 +1,6 @@
 # Nana katalog
 
-Ažurirano 27.11.2026. Aktivnih proizvoda: 98. Povučenih zapisa iz prethodne kolekcije: 8.
+Ažurirano 27.11.2026. Aktivnih proizvoda: 93. Povučenih zapisa iz prethodne kolekcije: 13.
 
 Po ispravci vlasnika vraćena je prethodna kolekcija, fotografije i cijene. Povučen je proizvod 158 — Rebrasta klizna kutija. Vlasnik je 27.11.2026. uklonio i figurice bez funkcije (Polarni medvjed, Mali meda, Flusso skulptura, Jelen, Orašar, Meda s kapom, Anđeo svijećnjak); one su arhivirane, ne obrisane. ID-jevi i istorijske reference su sačuvani.
 
@@ -92,12 +92,12 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Cvjetni podmetač | Aktivan | Podmetači | 9 | 22 / 1.5 | [T3DObjects](https://makerworld.com/en/models/137264-flower-coaster) | Nije preuzet |
 | Cvjetni straničnici | Aktivan | Straničnici | 12 | 18 / 2 | [Margo_t](https://makerworld.com/en/models/2823261-floral-paperclip-bookmarks-cute-flower-set) | Nije preuzet |
 | Čipkasti straničnik | Aktivan | Straničnici | 9 | 8 / 1.2 | [human_37](https://makerworld.com/en/models/2773601-flower-cutout-bookmark-fast-single-color-print) | Nije preuzet |
-| Slovo s imenom | Aktivan | S imenom | 29 | 95 / 5 | [stampa3dAVstudi](https://makerworld.com/en/models/1423975-customizable-parametric-name-letter-model) | Nije preuzet |
-| Ime u pisanim slovima | Aktivan | S imenom | 19 | 40 / 3 | [3d.house.pt](https://makerworld.com/en/models/1377642-custom-decorative-names) | Nije preuzet |
-| Ime za policu | Aktivan | S imenom | 19 | 45 / 3 | [kikinou](https://makerworld.com/en/models/3148171-customizable-3d-name) | Nije preuzet |
-| Ukras s imenom | Aktivan | S imenom | 12 | 16 / 1.8 | [Pakev](https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name) | Nije preuzet |
-| Držač za olovke s imenom | Aktivan | S imenom | 25 | 100 / 6 | [GreedyDog](https://makerworld.com/en/models/3381601-custom-name-pen-holder-desk-organizer-with-heart) | Nije preuzet |
-| Topper za tortu s imenom | Aktivan | S imenom | 12 | 18 / 2 | [OS3D_Official](https://makerworld.com/en/models/2641013-3-line-cake-topper-generator-number-name-text) | Nije preuzet |
+| Slovo s imenom | Povučen | S imenom | 29 | 95 / 5 | [stampa3dAVstudi](https://makerworld.com/en/models/1423975-customizable-parametric-name-letter-model) | Nije preuzet |
+| Ime u pisanim slovima | Povučen | S imenom | 19 | 40 / 3 | [3d.house.pt](https://makerworld.com/en/models/1377642-custom-decorative-names) | Nije preuzet |
+| Ime za policu | Povučen | S imenom | 19 | 45 / 3 | [kikinou](https://makerworld.com/en/models/3148171-customizable-3d-name) | Nije preuzet |
+| Ukras s imenom | Aktivan | Novogodišnji ukrasi | 12 | 16 / 1.8 | [Pakev](https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name) | Nije preuzet |
+| Držač za olovke s imenom | Povučen | S imenom | 25 | 100 / 6 | [GreedyDog](https://makerworld.com/en/models/3381601-custom-name-pen-holder-desk-organizer-with-heart) | Nije preuzet |
+| Topper za tortu s imenom | Povučen | S imenom | 12 | 18 / 2 | [OS3D_Official](https://makerworld.com/en/models/2641013-3-line-cake-topper-generator-number-name-text) | Nije preuzet |
 | Ovalna tacna | Aktivan | Odlaganje | 17 | 85 / 6 | [wilson05](https://www.thingiverse.com/thing:2333962) | Da |
 | Mjesečeva posudica | Aktivan | Odlaganje | 15 | 44 / 3.5 | [JohnHopkins](https://www.thingiverse.com/thing:4898859) | Da |
 | Rebrasta klizna kutija | Povučen | Odlaganje | 15 | 53 / 4 | [Wilson_stl](https://www.thingiverse.com/thing:7293642) | Da |

@@ -23,6 +23,10 @@ import { BrandingService } from '../../../core/services/branding.service';
           @case ('shield') { <path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6Z"/><path d="m9 12 2 2 4-4"/> }
           @case ('filter') { <path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/> }
           @case ('grid') { <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/> }
+          @case ('step-order') { <path d="M5.5 8h13l-1.2 12H6.7z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/> }
+          @case ('step-print') { <rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M3.5 7.5h17"/><path d="M10.5 7.5h3L12 10z"/><path d="M9 16.8h6M9.5 14.8h5M10.2 12.8h3.6"/><path d="M6 18.8h12"/> }
+          @case ('step-pack') { <path d="M3.5 8.2 12 4l8.5 4.2v8.6L12 21l-8.5-4.2z"/><path d="M3.5 8.2 12 12.4l8.5-4.2M12 12.4V21"/><path d="m7.8 6.1 8.4 4.2"/> }
+          @case ('step-home') { <path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M10 20v-5.5h4V20"/> }
           @default { <path d="M4 12h15m-4-4 4 4-4 4"/> }
         }
       } @else {

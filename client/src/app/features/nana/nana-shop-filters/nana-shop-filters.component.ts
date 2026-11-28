@@ -6,6 +6,7 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import { CatalogTextPipe } from '../../../shared/pipes/catalog-text-pipe';
 import { NoliIconComponent } from '../../../shared/components/noli-icon/noli-icon.component';
 import { CurrencyService } from '../../../core/services/currency.service';
+import { nanaCategoryRank } from '../nana-catalog';
 
 interface Chip { label: string; remove: Params; }
 
@@ -30,6 +31,9 @@ export class NanaShopFiltersComponent {
   readonly types = input<string[]>([]);
   readonly sortOptions = input<{ label: string }[]>([]);
   readonly hasActiveDiscounts = input(false);
+  // Categories follow the same natural order as the home page (lamps, vases, planters ...), not the alphabet.
+  readonly orderedTypes = computed(() =>
+    [...this.types()].sort((a, b) => nanaCategoryRank(a) - nanaCategoryRank(b) || a.localeCompare(b)));
 
   readonly panelOpen = signal(false);
   private searchTimer?: ReturnType<typeof setTimeout>;

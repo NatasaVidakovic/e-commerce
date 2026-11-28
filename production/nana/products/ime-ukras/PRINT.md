@@ -1,6 +1,6 @@
 # Ime u pisanim slovima
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.
 
 Dizajn: Custom decorative names — 3d.house.pt
 Izvor: https://makerworld.com/en/models/1377642-custom-decorative-names
