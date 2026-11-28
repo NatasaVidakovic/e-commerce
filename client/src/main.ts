@@ -1,3 +1,4 @@
+import { provideZoneChangeDetection } from '@angular/core';
 // main.ts
 import { bootstrapApplication } from '@angular/platform-browser';
 import { provideRouter, withNavigationErrorHandler } from '@angular/router';
@@ -14,6 +15,7 @@ function navigationErrorHandler(error: any) {
 bootstrapApplication(AppComponent, {
   ...appConfig,
   providers: [
+    provideZoneChangeDetection(),
     ...appConfig.providers,
     provideRouter(routes, withNavigationErrorHandler(navigationErrorHandler))
   ]

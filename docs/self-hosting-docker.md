@@ -2,13 +2,13 @@
 
 Cijela aplikacija radi na tvom serveru, bez Vercela i Supabasea: korpa, nalozi, narudžbe, plaćanje, e-mail, admin panel i PDF fakture.
 
-> **Hostinger (`srv2138321`, projekat `webshop-prod`)** koristi zaseban stack iz [`deploy/hostinger`](../deploy/hostinger/hostinger-deploy.md). Dio koda za taj image još nije u repou, vidi [hostinger-deploy-missing-code.md](hostinger-deploy-missing-code.md). Prenos baze: [hostinger-db-migration.md](hostinger-db-migration.md).
+> **Hostinger (`srv2138321`, projekat `webshop-prod`)** koristi zaseban stack iz [`deploy/hostinger`](../deploy/hostinger/README.md). Istorija obnove koda: [hostinger-deploy-missing-code.md](hostinger-deploy-missing-code.md). Prenos baze: [hostinger-db-migration.md](hostinger-db-migration.md).
 
 ## Šta se pokreće
 
 ```text
 Internet → Cloudflare Tunnel → cloudflared → nginx:80 ─┬→ frontend:80  (Angular, izgrađen Node-om, služi ga nginx)
-                                                       └→ api:8080     (.NET 9) ─┬→ sql      (SQL Server 2022 Express)
+                                                       └→ api:8080     (.NET 10) ─┬→ sql      (SQL Server 2022 Express)
                                                                                  ├→ redis    (korpe i keš)
                                                                                  └→ jsreport (PDF fakture)
 ```
@@ -139,9 +139,9 @@ docker compose -f docker-compose.production.yml down                     # zaust
 
 Obični `docker compose up -d --build` (bez `-f`) radi isto, jer `docker-compose.yml` uključuje `docker-compose.production.yml`. Stariji `docker-compose.yml` imao je druge volumene: ako si njega pokretala na serveru, nova postavka počinje s praznom bazom.
 
-## Automatska objava preko GitHub Actions (neobavezno)
+## Ručno pokretanje GitHub Actions workflow-a (neobavezno)
 
-`.github/workflows/e-commerce-docker-cloudflared.yml` na push u `main` testira aplikaciju, gradi imageove u GHCR i na serveru (self-hosted runner) radi `pull` i `up -d` s `docker-compose.production.yml`. Treba: self-hosted runner s oznakom `linux` na serveru, secret `ECOMMERCE_DEPLOY_PATH` (folder s ovim repozitorijem i `.env`) i environment `production`. Workflow ne radi `git pull`, pa nove verzije `docker-compose.production.yml` i `nginx/nginx.conf` moraš sama povući u taj folder.
+`.github/workflows/e-commerce-docker-cloudflared.yml` na ručnom `workflow_dispatch` pokretanju testira aplikaciju, gradi imageove u GHCR i na serveru (self-hosted runner) radi `pull` i `up -d` s `docker-compose.production.yml`. Treba: self-hosted runner s oznakom `linux` na serveru, secret `ECOMMERCE_DEPLOY_PATH` (folder s ovim repozitorijem i `.env`) i environment `production`. Workflow ne radi `git pull`, pa nove verzije `docker-compose.production.yml` i `nginx/nginx.conf` moraš sama povući u taj folder.
 
 ## Prije stvarne prodaje
 

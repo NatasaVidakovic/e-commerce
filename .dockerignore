@@ -15,3 +15,13 @@
 **/.angular/
 .local/
 production/
+**/.env
+**/.env.*
+**/appsettings.Development.json
+**/*.bak
+**/*.bacpac
+**/*.tar
+**/api.env
+**/compose.env
+**/tunnel.token
+docs/db_data

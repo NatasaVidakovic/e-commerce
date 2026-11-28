@@ -2,9 +2,6 @@ using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using Core.Interfaces;
 using Microsoft.Extensions.Options;
-using SixLabors.ImageSharp;
-using SixLabors.ImageSharp.Formats.Webp;
-using SixLabors.ImageSharp.Processing;
 
 namespace Infrastructure.Services;
 
@@ -16,7 +13,6 @@ public class SupabaseImageStorageService : IImageStorageService
     private static readonly string[] AllowedMimeTypes = ["image/jpeg", "image/png", "image/webp", "image/gif"];
     private static readonly string[] AllowedExtensions = [".jpg", ".jpeg", ".png", ".webp", ".gif"];
     private const long MaxFileSizeBytes = 5 * 1024 * 1024; // 5 MB
-    private const long MaxImagePixels = 20_000_000;
 
     private static readonly (string Suffix, int Width)[] Sizes =
     [
@@ -50,27 +46,18 @@ public class SupabaseImageStorageService : IImageStorageService
         ValidateFile(request);
 
         request.FileStream.Position = 0;
-        using var image = await Image.LoadAsync(request.FileStream);
-        ValidateDecodedImage(image);
+        using var image = WebpVariants.Read(request.FileStream);
 
         var slug    = Guid.NewGuid().ToString("N")[..12];
         var folder  = $"products/{productId}";
-        var encoder = new WebpEncoder { Quality = 82 };
         var urlDict = new Dictionary<string, string>();
 
         // Upload all size variants in parallel for speed
         var uploadTasks = Sizes.Select(async sizeInfo =>
         {
             var (suffix, width) = sizeInfo;
-            var height = (int)Math.Round(image.Height * ((double)width / image.Width));
-            using var resized = image.Clone(ctx => ctx.Resize(new ResizeOptions
-            {
-                Size = new Size(width, height),
-                Mode = ResizeMode.Max
-            }));
-
             using var ms = new MemoryStream();
-            await resized.SaveAsync(ms, encoder);
+            await WebpVariants.WriteAsync(image, width, ms);
             ms.Position = 0;
 
             var objectPath = $"{folder}/{slug}-{suffix}.webp";
@@ -139,27 +126,18 @@ public class SupabaseImageStorageService : IImageStorageService
         ValidateFile(request);
 
         request.FileStream.Position = 0;
-        using var image = await Image.LoadAsync(request.FileStream);
-        ValidateDecodedImage(image);
+        using var image = WebpVariants.Read(request.FileStream);
 
         var slug = Guid.NewGuid().ToString("N")[..12];
         var folder = "gallery";
-        var encoder = new WebpEncoder { Quality = 82 };
         var urlDict = new Dictionary<string, string>();
 
         // Upload all size variants in parallel for speed
         var uploadTasks = Sizes.Select(async sizeInfo =>
         {
             var (suffix, width) = sizeInfo;
-            var height = (int)Math.Round(image.Height * ((double)width / image.Width));
-            using var resized = image.Clone(ctx => ctx.Resize(new ResizeOptions
-            {
-                Size = new Size(width, height),
-                Mode = ResizeMode.Max
-            }));
-
             using var ms = new MemoryStream();
-            await resized.SaveAsync(ms, encoder);
+            await WebpVariants.WriteAsync(image, width, ms);
             ms.Position = 0;
 
             var objectPath = $"{folder}/{slug}-{suffix}.webp";
@@ -244,15 +222,6 @@ public class SupabaseImageStorageService : IImageStorageService
         var idx = url.IndexOf(marker, StringComparison.OrdinalIgnoreCase);
         if (idx < 0) return string.Empty;
         return url[(idx + marker.Length)..];
-    }
-
-    private static void ValidateDecodedImage(Image image)
-    {
-        if (image.Width <= 0 || image.Height <= 0)
-            throw new InvalidOperationException("Image dimensions are invalid.");
-
-        if ((long)image.Width * image.Height > MaxImagePixels)
-            throw new InvalidOperationException("Image dimensions exceed the allowed pixel limit.");
     }
 
     private static void ValidateFile(ImageUploadRequest req)
