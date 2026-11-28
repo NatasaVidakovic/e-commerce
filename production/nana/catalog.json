@@ -61,7 +61,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "cumulis-lampa-studio.png",
+    "primaryImage": "cumulis-lampa-cover.jpg",
     "homeOrder": 2,
     "isActive": true,
     "storefrontStatus": "active",
@@ -123,7 +123,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "tronozac-lampa-studio.png",
+    "primaryImage": "tronozac-lampa-cover.jpg",
     "homeOrder": 1,
     "isActive": true,
     "storefrontStatus": "active",
@@ -188,7 +188,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "rebrasta-led-lampa-studio.png",
+    "primaryImage": "rebrasta-led-lampa-cover.jpg",
     "homeOrder": 4,
     "isActive": true,
     "storefrontStatus": "active",
@@ -250,7 +250,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "lisnata-lampa-studio.png",
+    "primaryImage": "lisnata-lampa-cover.jpg",
     "homeOrder": 0,
     "isActive": true,
     "storefrontStatus": "active",
@@ -312,7 +312,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "valovita-lampa-studio.png",
+    "primaryImage": "valovita-lampa-cover.jpg",
     "homeOrder": 3,
     "isActive": true,
     "storefrontStatus": "active",
@@ -381,7 +381,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "origami-lampica-studio.png",
+    "primaryImage": "origami-lampica-cover.jpg",
     "homeOrder": 14,
     "isActive": true,
     "storefrontStatus": "active",
@@ -437,7 +437,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "curved-vaza-studio.png",
+    "primaryImage": "curved-vaza-cover.jpg",
     "selectedFile": "sotvl_thick_2mm.stl",
     "dimensionsMm": [
       109.76,
@@ -498,8 +498,8 @@
       "contributionPercent": 49.5,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "zephyr-vaza-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "zephyr-vaza-cover.jpg",
     "homeOrder": 10,
     "isActive": true,
     "storefrontStatus": "active",
@@ -563,7 +563,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "zara-vaza-studio.png",
+    "primaryImage": "zara-vaza-cover.jpg",
     "homeOrder": 7,
     "isActive": true,
     "storefrontStatus": "active",
@@ -630,7 +630,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "aurelia-vaza-studio.png",
+    "primaryImage": "aurelia-vaza-cover.jpg",
     "homeOrder": 5,
     "isActive": true,
     "storefrontStatus": "active",
@@ -694,7 +694,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "rebrasta-vaza-studio.png",
+    "primaryImage": "rebrasta-vaza-cover.jpg",
     "homeOrder": 6,
     "isActive": true,
     "storefrontStatus": "active",
@@ -761,7 +761,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "japandi-set-studio.png",
+    "primaryImage": "japandi-set-cover.jpg",
     "homeOrder": 22,
     "isActive": true,
     "storefrontStatus": "active",
@@ -816,8 +816,8 @@
       "contributionPercent": 37.1,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "geometrijska-saksija-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "geometrijska-saksija-cover.jpg",
     "homeOrder": 19,
     "isActive": true,
     "storefrontStatus": "active",
@@ -881,7 +881,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "duga-saksija-studio.png",
+    "primaryImage": "duga-saksija-cover.jpg",
     "homeOrder": 11,
     "isActive": true,
     "storefrontStatus": "active",
@@ -943,7 +943,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "macka-saksija-studio.png",
+    "primaryImage": "macka-saksija-cover.jpg",
     "homeOrder": 35,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1004,8 +1004,8 @@
       "contributionPercent": 31.5,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "zidna-saksija-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "zidna-saksija-cover.jpg",
     "homeOrder": 20,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1069,7 +1069,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "jastucasta-saksija-studio.png",
+    "primaryImage": "jastucasta-saksija-cover.jpg",
     "homeOrder": 21,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1132,8 +1132,8 @@
       "contributionPercent": 30.4,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "rebrasta-zdjela-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "rebrasta-zdjela-cover.jpg",
     "homeOrder": 12,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1195,7 +1195,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "mrezasta-zdjela-studio.png",
+    "primaryImage": "mrezasta-zdjela-cover.jpg",
     "homeOrder": 13,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1259,7 +1259,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "okrugla-posudica-studio.png",
+    "primaryImage": "okrugla-posudica-cover.jpg",
     "homeOrder": 52,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1323,7 +1323,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "posudica-srce-studio.png",
+    "primaryImage": "posudica-srce-cover.jpg",
     "homeOrder": 53,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1388,7 +1388,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "japandi-svijecnjak-studio.png",
+    "primaryImage": "japandi-svijecnjak-cover.jpg",
     "homeOrder": 39,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1450,7 +1450,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "svijecnjaci-stapici-studio.png",
+    "primaryImage": "svijecnjaci-stapici-cover.jpg",
     "homeOrder": 38,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1514,8 +1514,8 @@
       "contributionPercent": 56.8,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "rebrasta-jelka-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "rebrasta-jelka-cover.jpg",
     "homeOrder": 28,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1576,8 +1576,8 @@
       "contributionPercent": 70.7,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "japandi-jelka-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "japandi-jelka-cover.jpg",
     "homeOrder": 30,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1639,7 +1639,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "spiralna-jelka-studio.png",
+    "primaryImage": "spiralna-jelka-cover.jpg",
     "homeOrder": 29,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1701,7 +1701,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "origami-zvijezde-studio.png",
+    "primaryImage": "origami-zvijezde-cover.jpg",
     "homeOrder": 72,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1768,7 +1768,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "cipkasta-pahulja-studio.png",
+    "primaryImage": "cipkasta-pahulja-cover.jpg",
     "homeOrder": 73,
     "isActive": true,
     "storefrontStatus": "active",
@@ -1835,7 +1835,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "zvjezdasta-pahulja-studio.png",
+    "primaryImage": "zvjezdasta-pahulja-cover.jpg",
     "homeOrder": 74,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2152,7 +2152,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "listic-posudice-studio.png",
+    "primaryImage": "listic-posudice-cover.jpg",
     "homeOrder": 51,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2216,7 +2216,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "rebrasta-kutija-studio.png",
+    "primaryImage": "rebrasta-kutija-cover.jpg",
     "homeOrder": 41,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2279,8 +2279,8 @@
       "contributionPercent": 30.2,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "kutija-ladice-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "kutija-ladice-cover.jpg",
     "homeOrder": 15,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2342,7 +2342,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "stalak-ogrlice-studio.png",
+    "primaryImage": "stalak-ogrlice-cover.jpg",
     "homeOrder": 18,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2409,7 +2409,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "konus-prstenje-studio.png",
+    "primaryImage": "konus-prstenje-cover.jpg",
     "homeOrder": 69,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2471,7 +2471,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "rebrasta-kutijica-studio.png",
+    "primaryImage": "rebrasta-kutijica-cover.jpg",
     "homeOrder": 47,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2536,8 +2536,8 @@
       "contributionPercent": 63.4,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "kutija-uzorak-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "kutija-uzorak-cover.jpg",
     "homeOrder": 48,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2601,7 +2601,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "kutija-sarka-studio.png",
+    "primaryImage": "kutija-sarka-cover.jpg",
     "homeOrder": 49,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2665,7 +2665,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "rebrasta-casa-studio.png",
+    "primaryImage": "rebrasta-casa-cover.jpg",
     "homeOrder": 42,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2727,7 +2727,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "torbica-cetkice-studio.png",
+    "primaryImage": "torbica-cetkice-cover.jpg",
     "homeOrder": 45,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2789,7 +2789,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "nordijski-organizer-studio.png",
+    "primaryImage": "nordijski-organizer-cover.jpg",
     "homeOrder": 23,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2850,8 +2850,8 @@
       "contributionPercent": 30.1,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "organizer-vata-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "organizer-vata-cover.jpg",
     "homeOrder": 44,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2914,8 +2914,8 @@
       "contributionPercent": 37.9,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "rebrasti-organizer-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "rebrasti-organizer-cover.jpg",
     "homeOrder": 43,
     "isActive": true,
     "storefrontStatus": "active",
@@ -2977,7 +2977,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "balerina-gumice-studio.png",
+    "primaryImage": "balerina-gumice-cover.jpg",
     "homeOrder": 26,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3039,7 +3039,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "stalak-gumice-studio.png",
+    "primaryImage": "stalak-gumice-cover.jpg",
     "homeOrder": 27,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3106,7 +3106,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "biserni-okvir-studio.png",
+    "primaryImage": "biserni-okvir-cover.jpg",
     "homeOrder": 17,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3172,7 +3172,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "instax-okvir-studio.png",
+    "primaryImage": "instax-okvir-cover.jpg",
     "homeOrder": 63,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3234,7 +3234,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "srce-polaroid-studio.png",
+    "primaryImage": "srce-polaroid-cover.jpg",
     "homeOrder": 64,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3296,7 +3296,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "kumo-okvir-studio.png",
+    "primaryImage": "kumo-okvir-cover.jpg",
     "homeOrder": 16,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3544,7 +3544,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "stalak-slusalice-studio.png",
+    "primaryImage": "stalak-slusalice-cover.jpg",
     "homeOrder": 9,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3608,7 +3608,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "maca-stalak-telefon-studio.png",
+    "primaryImage": "maca-stalak-telefon-cover.jpg",
     "homeOrder": 46,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3672,7 +3672,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "masna-stalak-telefon-studio.png",
+    "primaryImage": "masna-stalak-telefon-cover.jpg",
     "homeOrder": 65,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3734,7 +3734,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "stalak-tablet-studio.png",
+    "primaryImage": "stalak-tablet-cover.jpg",
     "homeOrder": 36,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3796,7 +3796,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "futrola-airpods-studio.png",
+    "primaryImage": "futrola-airpods-cover.jpg",
     "homeOrder": 77,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3861,7 +3861,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "spirala-podmetaci-studio.png",
+    "primaryImage": "spirala-podmetaci-cover.jpg",
     "homeOrder": 54,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3917,7 +3917,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "monstera-podmetaci-studio.png",
+    "primaryImage": "monstera-podmetaci-cover.jpg",
     "homeOrder": 55,
     "isActive": true,
     "storefrontStatus": "active",
@@ -3988,7 +3988,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "jelka-podmetaci-studio.png",
+    "primaryImage": "jelka-podmetaci-cover.jpg",
     "homeOrder": 32,
     "isActive": true,
     "storefrontStatus": "active",
@@ -4053,7 +4053,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "podmetac-zen-studio.png",
+    "primaryImage": "podmetac-zen-cover.jpg",
     "homeOrder": 70,
     "isActive": true,
     "storefrontStatus": "active",
@@ -4115,7 +4115,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "podmetaci-set-studio.png",
+    "primaryImage": "podmetaci-set-cover.jpg",
     "homeOrder": 56,
     "isActive": true,
     "storefrontStatus": "active",
@@ -4177,7 +4177,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "cvjetni-podmetac-studio.png",
+    "primaryImage": "cvjetni-podmetac-cover.jpg",
     "homeOrder": 71,
     "isActive": true,
     "storefrontStatus": "active",
@@ -4238,8 +4238,8 @@
       "contributionPercent": 58.2,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "cvjetni-stranicnici-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "cvjetni-stranicnici-cover.jpg",
     "homeOrder": 79,
     "isActive": true,
     "storefrontStatus": "active",
@@ -4301,7 +4301,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "cipkasti-stranicnik-studio.png",
+    "primaryImage": "cipkasti-stranicnik-cover.jpg",
     "homeOrder": 78,
     "isActive": true,
     "storefrontStatus": "active",
@@ -4549,7 +4549,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "ukras-s-imenom-studio.png",
+    "primaryImage": "ukras-s-imenom-cover.jpg",
     "homeOrder": 75,
     "isActive": true,
     "storefrontStatus": "active",
@@ -4730,7 +4730,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "stl-render",
-    "primaryImage": "ovalna-tacna-studio.webp",
+    "primaryImage": "ovalna-tacna-cover.jpg",
     "dimensionsMm": [
       101.6,
       152.4,
@@ -4794,7 +4794,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "stl-render",
-    "primaryImage": "mjesec-posudica-studio.webp",
+    "primaryImage": "mjesec-posudica-cover.jpg",
     "dimensionsMm": [
       149.22,
       176.99,
@@ -4922,7 +4922,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "stl-render",
-    "primaryImage": "rebrasta-kvadratna-posudica-studio.webp",
+    "primaryImage": "rebrasta-kvadratna-posudica-cover.jpg",
     "dimensionsMm": [
       101.98,
       101.98,
@@ -4986,7 +4986,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "stl-render",
-    "primaryImage": "rebrasta-okrugla-posudica-studio.webp",
+    "primaryImage": "rebrasta-okrugla-posudica-cover.jpg",
     "dimensionsMm": [
       101.92,
       101.92,
@@ -5050,7 +5050,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "stl-render",
-    "primaryImage": "rebrasta-cvjetna-posudica-studio.webp",
+    "primaryImage": "rebrasta-cvjetna-posudica-cover.jpg",
     "dimensionsMm": [
       148.06,
       144.34,
@@ -5116,8 +5116,8 @@
       "contributionPercent": 38.9,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "zidna-saksija-plitica-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "zidna-saksija-plitica-cover.jpg",
     "homeOrder": 80,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5178,8 +5178,8 @@
       "contributionPercent": -34.5,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "saksija-na-sipki-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "saksija-na-sipki-cover.jpg",
     "homeOrder": 81,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5240,8 +5240,8 @@
       "contributionPercent": 37.9,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "zidna-vaza-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "zidna-vaza-cover.jpg",
     "homeOrder": 82,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5302,8 +5302,8 @@
       "contributionPercent": -105.7,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "nosac-sipki-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "nosac-sipki-cover.jpg",
     "homeOrder": 83,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5364,8 +5364,8 @@
       "contributionPercent": 46.0,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "stanica-reznice-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "stanica-reznice-cover.jpg",
     "homeOrder": 84,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5426,8 +5426,8 @@
       "contributionPercent": 44.4,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "saksija-uze-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "saksija-uze-cover.jpg",
     "homeOrder": 85,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5488,8 +5488,8 @@
       "contributionPercent": -12.4,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "postolje-biljke-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "postolje-biljke-cover.jpg",
     "homeOrder": 86,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5551,7 +5551,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "lucni-salvete-studio.png",
+    "primaryImage": "lucni-salvete-cover.jpg",
     "homeOrder": 87,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5612,8 +5612,8 @@
       "contributionPercent": 59.5,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "monstera-salvete-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "monstera-salvete-cover.jpg",
     "homeOrder": 88,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5674,8 +5674,8 @@
       "contributionPercent": 32.6,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "kutija-maramice-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "kutija-maramice-cover.jpg",
     "homeOrder": 89,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5737,7 +5737,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "posudica-sapun-studio.png",
+    "primaryImage": "posudica-sapun-cover.jpg",
     "homeOrder": 90,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5798,8 +5798,8 @@
       "contributionPercent": 11.5,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "macka-sapun-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "macka-sapun-cover.jpg",
     "homeOrder": 91,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5860,8 +5860,8 @@
       "contributionPercent": 64.9,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "pladanj-aura-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "pladanj-aura-cover.jpg",
     "homeOrder": 92,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5923,7 +5923,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "pladanj-mjehurici-studio.png",
+    "primaryImage": "pladanj-mjehurici-cover.jpg",
     "homeOrder": 93,
     "isActive": true,
     "storefrontStatus": "active",
@@ -5985,7 +5985,7 @@
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
     "imageKind": "edited-photo",
-    "primaryImage": "pladanj-japandi-studio.png",
+    "primaryImage": "pladanj-japandi-cover.jpg",
     "homeOrder": 94,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6046,8 +6046,8 @@
       "contributionPercent": 65.4,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "pladanj-ovalni-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "pladanj-ovalni-cover.jpg",
     "homeOrder": 95,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6108,8 +6108,8 @@
       "contributionPercent": 8.7,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "rebrasti-pladanj-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "rebrasti-pladanj-cover.jpg",
     "homeOrder": 96,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6170,8 +6170,8 @@
       "contributionPercent": 67.3,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "bloom-zdjelica-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "bloom-zdjelica-cover.jpg",
     "homeOrder": 97,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6232,8 +6232,8 @@
       "contributionPercent": -2.1,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "svjetleca-kugla-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "svjetleca-kugla-cover.jpg",
     "homeOrder": 98,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6294,8 +6294,8 @@
       "contributionPercent": 12.1,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "rebrasti-cajni-svijecnjak-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "rebrasti-cajni-svijecnjak-cover.jpg",
     "homeOrder": 99,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6356,8 +6356,8 @@
       "contributionPercent": 39.9,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "void-drop-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "void-drop-cover.jpg",
     "homeOrder": 100,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6418,8 +6418,8 @@
       "contributionPercent": 46.2,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "polica-kljucevi-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "polica-kljucevi-cover.jpg",
     "homeOrder": 101,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6480,8 +6480,8 @@
       "contributionPercent": 67.3,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "odlagaliste-kljucevi-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "odlagaliste-kljucevi-cover.jpg",
     "homeOrder": 102,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6542,8 +6542,8 @@
       "contributionPercent": 54.0,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "zidna-kuka-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "zidna-kuka-cover.jpg",
     "homeOrder": 103,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6604,8 +6604,8 @@
       "contributionPercent": 29.2,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "rebrasti-organizer-kozmetika-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "rebrasti-organizer-kozmetika-cover.jpg",
     "homeOrder": 104,
     "isActive": true,
     "storefrontStatus": "active",
@@ -6666,8 +6666,8 @@
       "contributionPercent": -20.5,
       "exclusions": "Porezi, doprinosi, dostava, reklamacije i eventualna pretplata/licenca nisu uključeni. Ovo je doprinos poslije navedenih troškova, ne neto dobit."
     },
-    "imageKind": "original-photo",
-    "primaryImage": "mrezasta-casa-1.jpg",
+    "imageKind": "edited-photo",
+    "primaryImage": "mrezasta-casa-cover.jpg",
     "homeOrder": 105,
     "isActive": true,
     "storefrontStatus": "active",
