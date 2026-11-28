@@ -1124,3 +1124,13 @@
   width: 20px;
   height: 20px;
 }
+
+// Nana: small details on the type scale.
+:host-context(html[data-brand="nana"]) {
+  :is(.gallery-counter, .pd-sug-brand) {
+    font-size: var(--nana-text-caption) !important;
+  }
+  .pd-qty-value {
+    font-size: var(--nana-text-callout) !important;
+  }
+}

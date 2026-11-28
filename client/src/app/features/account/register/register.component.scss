@@ -25,3 +25,8 @@
   @media (max-width: 767px) { mat-card { margin-top: 16px; padding: 16px; } }
 
 }
+
+// Nana: buttons on the type scale.
+:host-context(html[data-brand="nana"]) ::ng-deep .mdc-button__label {
+  font-size: var(--nana-text-callout) !important;
+}

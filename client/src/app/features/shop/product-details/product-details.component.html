@@ -124,11 +124,6 @@
                 @if (data.license.startsWith('https://creativecommons.org/')) {
                   <a [href]="data.license" target="_blank" rel="noopener noreferrer">Creative Commons</a>
                 }
-                @if (data.imageKind === 'edited-photo') {
-                  <p class="image-note">{{ 'NANA.EDITED_PHOTO_NOTE' | translate }}</p>
-                } @else if (data.imageKind === 'stl-render') {
-                  <p class="image-note">{{ 'NANA.MODEL_RENDER_NOTE' | translate }}</p>
-                }
               </details>
             }
 

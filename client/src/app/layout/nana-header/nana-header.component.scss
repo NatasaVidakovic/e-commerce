@@ -126,31 +126,78 @@ button {
     animation-delay: #{$i * 30}ms;
   }
 }
-.mobile-overlay a,
-.mobile-overlay button {
-  min-height: 48px;
+// One type scale: main pages at title 3 (20px), account links at body (16px), section labels at caption (12px).
+.menu-group {
+  display: flex;
+  flex-direction: column;
+}
+.menu-group :is(a, button) {
   display: flex;
   align-items: center;
+  gap: 14px;
+  min-height: 48px;
+  padding: 0 12px;
+  margin: 0 -12px;
   border: 0;
-  padding: 0;
+  border-radius: var(--nana-radius);
   background: none;
-  font-family: var(--font-display);
-  font-style: normal;
-  font-size: 28px;
-  line-height: 1.2;
+  font-family: var(--font-body);
+  font-size: var(--nana-text-body);
+  font-weight: 400;
+  line-height: 1.3;
   text-align: left;
   color: var(--nana-ink);
   cursor: pointer;
 }
-.mobile-overlay .small {
-  min-height: 44px;
-  font-family: var(--font-body);
-  font-style: normal;
-  font-size: var(--nana-text-body);
-  color: var(--color-text-secondary);
+.menu-group :is(a, button):hover,
+.menu-group a.active {
+  background: var(--nana-soft);
 }
-.menu-rule {
-  height: 24px;
+.menu-group app-noli-icon {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  color: var(--nana-brown);
+}
+.menu-group.primary :is(a, button) {
+  min-height: 56px;
+  font-size: var(--nana-text-title3);
+  font-weight: 500;
+}
+.menu-label {
+  margin: 28px 0 6px;
+  padding-top: 20px;
+  border-top: 1px solid var(--nana-soft-strong);
+  font-size: var(--nana-text-caption);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+// Language: a two-part switch, the active language raised on white.
+.language-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--nana-soft);
+}
+.language-switch button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  font-family: var(--font-body);
+  font-size: var(--nana-text-callout);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+.language-switch button.active {
+  background: var(--color-bg-primary);
+  color: var(--nana-ink);
+  font-weight: 500;
+  box-shadow: 0 1px 3px #3d332c1f;
 }
 @keyframes menu-in {
   from {

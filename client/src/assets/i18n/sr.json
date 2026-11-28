@@ -2037,6 +2037,7 @@
     "STEP_ORDER_TEXT": "Izabereš predmet u prodavnici.",
     "STEP_MAKE_TEXT": "Štampamo ga na našem 3D štampaču.",
     "STEP_PACK_TEXT": "Očistimo ga i stavimo u kutiju.",
-    "STEP_DOOR_TEXT": "Kurir ga donosi na tvoju adresu."
+    "STEP_DOOR_TEXT": "Kurir ga donosi na tvoju adresu.",
+    "LANGUAGE": "Jezik"
   }
 }

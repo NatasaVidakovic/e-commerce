@@ -703,3 +703,35 @@
   }
 
 }
+
+// Nana: card meta on the type scale, and just the favourite heart in the top-right corner of the photo.
+:host-context(html[data-brand="nana"]) {
+  :is(.product-brand, .product-type) {
+    font-size: var(--nana-text-caption) !important;
+  }
+  .product-card {
+    position: relative;
+  }
+  .product-fav.product-fav {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    background: none !important;
+    color: var(--nana-ink);
+    filter: drop-shadow(0 0 3px #ffffffcc);
+  }
+  .product-fav app-noli-icon {
+    width: 22px;
+    height: 22px;
+  }
+  .product-fav ::ng-deep :is(.mat-mdc-button-persistent-ripple, .mat-mdc-focus-indicator) {
+    display: none;
+  }
+  .product-fav.text-favorite {
+    color: var(--nana-brown) !important;
+  }
+}

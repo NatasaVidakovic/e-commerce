@@ -193,9 +193,9 @@ input.control::-webkit-outer-spin-button {
   height: 18px;
   padding: 0 5px;
   border-radius: 999px;
-  background: var(--nana-ink);
-  color: var(--color-bg-primary);
-  font-size: 11px;
+  background: var(--nana-sand);
+  color: var(--nana-ink);
+  font-size: var(--nana-text-caption);
   font-weight: 600;
 }
 
@@ -254,7 +254,8 @@ input.control::-webkit-outer-spin-button {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background: color-mix(in srgb, var(--nana-ink) 18%, transparent);
+  // A warm cream wash over the page instead of a grey dim.
+  background: color-mix(in srgb, var(--nana-cream) 70%, transparent);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   animation: fade-in 0.3s var(--nana-ease-out);
@@ -265,7 +266,7 @@ input.control::-webkit-outer-spin-button {
   z-index: 201;
   display: flex;
   flex-direction: column;
-  max-height: min(86svh, 720px);
+  max-height: min(92svh, 760px);
   border-radius: 24px 24px 0 0;
   // Nearly opaque so the filters stay readable; the blur still hints at the page behind.
   background: color-mix(in srgb, var(--color-bg-primary) 96%, transparent);
@@ -317,12 +318,12 @@ input.control::-webkit-outer-spin-button {
   flex: 1;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 8px 24px 16px;
+  padding: 4px 20px 12px;
 }
 .group {
   min-inline-size: 0; // fieldsets default to min-content and would push the price fields off-screen
   margin: 0;
-  padding: 12px 0 16px;
+  padding: 10px 0 12px;
   border: 0;
 }
 .group legend {
@@ -342,6 +343,22 @@ input.control::-webkit-outer-spin-button {
 }
 .group .price {
   clear: both;
+}
+// Categories in the sheet: an even two-column grid of compact pills, so all fit on a phone screen.
+.sheet .group:first-of-type .pills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.sheet .group:first-of-type .pills .control {
+  justify-content: flex-start;
+  height: 38px;
+  min-height: 38px;
+  padding: 0 14px;
+  font-size: var(--nana-text-subhead);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .group .price input.control {
   flex: 1;
@@ -376,15 +393,15 @@ input.control::-webkit-outer-spin-button {
   height: 48px;
   border: 0;
   border-radius: 999px;
-  background: var(--nana-ink);
-  color: var(--color-bg-primary);
+  background: var(--nana-sand);
+  color: var(--nana-ink);
   font-size: var(--nana-text-callout);
   font-weight: 500;
   cursor: pointer;
-  transition: opacity 0.2s var(--nana-ease);
+  transition: background 0.2s var(--nana-ease);
 }
 .sheet-foot .primary:hover {
-  opacity: 0.9;
+  background: var(--nana-sand-strong);
 }
 
 @keyframes sheet-up {

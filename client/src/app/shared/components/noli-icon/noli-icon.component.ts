@@ -23,6 +23,8 @@ import { BrandingService } from '../../../core/services/branding.service';
           @case ('shield') { <path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6Z"/><path d="m9 12 2 2 4-4"/> }
           @case ('filter') { <path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/> }
           @case ('grid') { <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/> }
+          @case ('store') { <path d="M4 9.5 5.5 4h13L20 9.5"/><path d="M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5.5 12v8h13v-8M10 20v-4.5h4V20"/> }
+          @case ('leaf') { <path d="M12 3.5c5 3.6 6.2 10 0 17-6.2-7-5-13.4 0-17Z"/><path d="M12 6v16.5"/> }
           @case ('chevron-left') { <path d="m14.5 5.5-6.5 6.5 6.5 6.5"/> }
           @case ('chevron-right') { <path d="m9.5 5.5 6.5 6.5-6.5 6.5"/> }
           @case ('trash') { <path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13"/><path d="M10.5 11v5.5M13.5 11v5.5"/> }
