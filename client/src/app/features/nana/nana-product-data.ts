@@ -84,7 +84,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Clockspring",
     "license": "MyMiniFactory Exclusive – Credit – Noncommercial",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 10,
     "homeSize": "large",
     "homeGallery": true
@@ -139,7 +139,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "SchulteGeileTechnik",
     "license": "CC BY-NC",
     "material": "PETG",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 19,
     "homeSize": "large",
     "homeGallery": true
@@ -172,7 +172,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "nordicreativa",
     "license": "CC BY-ND (prodaja dozvoljena bez izmjena modela)",
     "material": "PETG",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 20,
     "homeSize": "large",
     "homeGallery": true
@@ -194,7 +194,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "3dagon",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 12,
     "homeSize": "large",
     "homeGallery": false
@@ -260,7 +260,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "LucasAbooo",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 28,
     "homeSize": "medium",
     "homeGallery": true
@@ -271,7 +271,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "CaneForgeStudio",
     "license": "MakerWorld Exclusive (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 30,
     "homeSize": "medium",
     "homeGallery": true
@@ -348,7 +348,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "drewbot88",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 15,
     "homeSize": "large",
     "homeGallery": false
@@ -392,7 +392,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Marcove",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 48,
     "homeSize": "medium",
     "homeGallery": true
@@ -447,7 +447,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "markiel3d",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 44,
     "homeSize": "medium",
     "homeGallery": true
@@ -458,7 +458,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "idlemade",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 43,
     "homeSize": "medium",
     "homeGallery": true
@@ -656,7 +656,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Margo_t",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 79,
     "homeSize": "small",
     "homeGallery": false
@@ -744,7 +744,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "nordicreativa",
     "license": "https://creativecommons.org/licenses/by-nd/4.0/",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 80,
     "homeSize": "medium",
     "homeGallery": true
@@ -755,7 +755,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "The_Print",
     "license": "MakerWorld Exclusive (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 81,
     "homeSize": "medium",
     "homeGallery": false
@@ -766,7 +766,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "zidri",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 82,
     "homeSize": "medium",
     "homeGallery": false
@@ -777,7 +777,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Phillip_VSA",
     "license": "MakerWorld Exclusive (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 83,
     "homeSize": "medium",
     "homeGallery": false
@@ -788,7 +788,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "anielores",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 84,
     "homeSize": "medium",
     "homeGallery": false
@@ -799,7 +799,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "PrintMa",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 85,
     "homeSize": "medium",
     "homeGallery": true
@@ -810,7 +810,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Fodelec",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 86,
     "homeSize": "medium",
     "homeGallery": false
@@ -832,7 +832,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "dastoole",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 88,
     "homeSize": "medium",
     "homeGallery": false
@@ -843,7 +843,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "objektwrk",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 89,
     "homeSize": "medium",
     "homeGallery": false
@@ -865,7 +865,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "szeregowybob",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 91,
     "homeSize": "medium",
     "homeGallery": true
@@ -876,7 +876,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "clube",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 92,
     "homeSize": "medium",
     "homeGallery": false
@@ -909,7 +909,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "clube",
     "license": "MakerWorld Exclusive (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 95,
     "homeSize": "medium",
     "homeGallery": true
@@ -920,7 +920,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Sipowka",
     "license": "MakerWorld Exclusive (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 96,
     "homeSize": "medium",
     "homeGallery": true
@@ -931,7 +931,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "ByAmia",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 97,
     "homeSize": "medium",
     "homeGallery": true
@@ -942,7 +942,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Rayxa",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 98,
     "homeSize": "medium",
     "homeGallery": false
@@ -953,7 +953,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Furby_3D",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 99,
     "homeSize": "medium",
     "homeGallery": true
@@ -964,7 +964,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "duemakers",
     "license": "https://creativecommons.org/licenses/by-nd/4.0/",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 100,
     "homeSize": "medium",
     "homeGallery": false
@@ -975,7 +975,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "Q_Craft",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 101,
     "homeSize": "medium",
     "homeGallery": true
@@ -986,7 +986,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "lab_creator",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 102,
     "homeSize": "medium",
     "homeGallery": false
@@ -997,7 +997,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "yekta",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 103,
     "homeSize": "medium",
     "homeGallery": false
@@ -1008,7 +1008,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "biy.shop",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 104,
     "homeSize": "medium",
     "homeGallery": true
@@ -1019,7 +1019,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "janberrydesign",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "original-photo",
+    "imageKind": "edited-photo",
     "homeOrder": 105,
     "homeSize": "medium",
     "homeGallery": true

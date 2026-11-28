@@ -34,15 +34,16 @@ export class NanaHomeComponent extends HomeComponent {
   private readonly savingFavourites = signal<ReadonlySet<number>>(new Set());
 
   readonly showHeroImage = computed(() => this.nanaTheme.themeConfig().showWelcomeImage !== false);
-  // Three studio photographs of printed pieces fill the entrance; an administrator's welcome image takes the first place.
+  // Three real photos of printed pieces, in the same cream tone as the covers, fill the entrance;
+  // an administrator's welcome image takes the first place.
   readonly heroPhotos = computed(() => {
     const configured = this.nanaTheme.themeConfig().welcomeImageUrl;
     const first = configured && configured !== '/brand/nana/hero.jpg'
-      ? configured : '/brand/nana/products/decor/cumulis-lampa-studio.png';
+      ? configured : '/brand/nana/products/decor/cumulis-lampa-cover.jpg';
     return [
       first,
-      '/brand/nana/products/decor/zara-vaza-studio.png',
-      '/brand/nana/products/decor/japandi-svijecnjak-studio.png',
+      '/brand/nana/products/decor/japandi-set-cover.jpg',
+      '/brand/nana/products/decor/geometrijska-saksija-cover.jpg',
     ];
   });
   // Real photographs of printed pieces at home.
