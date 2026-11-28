@@ -3,23 +3,25 @@
   <aside class="sidebar">
     <div class="sidebar-header">
       <span class="sidebar-title" *ngIf="!collapsed()">{{ 'ADMIN.DASHBOARD' | translate }}</span>
-      <button class="collapse-btn" (click)="toggleCollapse()" [matTooltip]="collapsed() ? 'Expand' : 'Collapse'">
+      <button class="collapse-btn" (click)="toggleCollapse()" [matTooltip]="(collapsed() ? 'NOLI.EXPAND' : 'NOLI.COLLAPSE') | translate" [attr.aria-label]="(collapsed() ? 'NOLI.EXPAND' : 'NOLI.COLLAPSE') | translate">
         <mat-icon>{{ collapsed() ? 'chevron_right' : 'chevron_left' }}</mat-icon>
       </button>
     </div>
 
-    <nav class="sidebar-nav">
+    <nav #sidebarNav class="sidebar-nav" [attr.aria-label]="'NAVIGATION.ADMIN' | translate">
       <a
+        #navItem
         *ngFor="let item of navItems"
         [routerLink]="item.route"
         routerLinkActive="active"
+        (isActiveChange)="onActiveItemChange($event, navItem)"
         [routerLinkActiveOptions]="{ exact: true }"
         class="nav-item"
         [matTooltip]="(collapsed() || isMobile()) ? (item.labelKey | translate) : ''"
         [matTooltipPosition]="isMobile() ? 'above' : 'right'"
         [attr.aria-label]="item.labelKey | translate">
         <mat-icon class="nav-icon">{{ item.icon }}</mat-icon>
-        <span class="nav-label" *ngIf="!collapsed() && !isMobile()">{{ item.labelKey | translate }}</span>
+        <span class="nav-label" *ngIf="!collapsed() || isMobile()">{{ item.labelKey | translate }}</span>
       </a>
     </nav>
   </aside>

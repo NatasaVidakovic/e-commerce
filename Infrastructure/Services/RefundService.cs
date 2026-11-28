@@ -37,31 +37,31 @@ public class RefundService : IRefundService
             .Include(o => o.DeliveryMethod)
             .Include(o => o.OrderItems)
             .FirstOrDefaultAsync(o => o.Id == orderId)
-            ?? throw new Exception("Order not found");
+            ?? throw new InvalidOperationException("Order not found");
 
         if (order.BuyerEmail != userEmail)
             throw new UnauthorizedAccessException("You can only request refunds for your own orders");
 
         // Order must be Delivered and Paid
         if (order.Status != OrderStatus.Delivered)
-            throw new Exception("Refund is only available for delivered orders");
+            throw new InvalidOperationException("Refund is only available for delivered orders");
 
         if (order.PaymentStatus != PaymentStatus.Paid)
-            throw new Exception("Refund is only available for paid orders");
+            throw new InvalidOperationException("Refund is only available for paid orders");
 
         // 14-day return window from when order was last updated (delivered)
         var daysSinceDelivered = (DateTime.UtcNow - order.UpdatedAt).TotalDays;
         if (daysSinceDelivered > 14)
-            throw new Exception("The 14-day return window has expired for this order");
+            throw new InvalidOperationException("The 14-day return window has expired for this order");
 
         var existingRefund = await _context.Refunds
             .FirstOrDefaultAsync(r => r.OrderId == orderId && r.Status != RefundStatus.Rejected && r.Status != RefundStatus.Cancelled);
 
         if (existingRefund != null)
-            throw new Exception("A refund request already exists for this order");
+            throw new InvalidOperationException("A refund request already exists for this order");
 
         if (dto.Amount <= 0)
-            throw new Exception("Refund amount must be greater than zero");
+            throw new InvalidOperationException("Refund amount must be greater than zero");
 
         var orderItemsByProductId = order.OrderItems
             .GroupBy(i => i.ItemOrdered.ProductId)
@@ -79,18 +79,18 @@ public class RefundService : IRefundService
         if (dto.IsPartialRefund)
         {
             if (dto.Items.Count == 0)
-                throw new Exception("At least one item is required for a partial refund");
+                throw new InvalidOperationException("At least one item is required for a partial refund");
 
             foreach (var item in dto.Items)
             {
                 if (item.Quantity <= 0)
-                    throw new Exception("Refund item quantity must be greater than zero");
+                    throw new InvalidOperationException("Refund item quantity must be greater than zero");
 
                 if (!orderItemsByProductId.TryGetValue(item.ProductId, out var orderItem))
-                    throw new Exception("Refund item does not belong to this order");
+                    throw new InvalidOperationException("Refund item does not belong to this order");
 
                 if (item.Quantity > orderItem.OrderedQuantity)
-                    throw new Exception("Refund item quantity exceeds ordered quantity");
+                    throw new InvalidOperationException("Refund item quantity exceeds ordered quantity");
 
                 validatedItems.Add(new RefundItem
                 {
@@ -105,7 +105,7 @@ public class RefundService : IRefundService
         }
 
         if (dto.Amount > maxRefundAmount)
-            throw new Exception("Refund amount cannot exceed refundable order items");
+            throw new InvalidOperationException("Refund amount cannot exceed refundable order items");
 
         var refund = new Refund
         {
@@ -136,10 +136,10 @@ public class RefundService : IRefundService
             .Include(r => r.Order)
             .ThenInclude(o => o.DeliveryMethod)
             .FirstOrDefaultAsync(r => r.Id == refundId)
-            ?? throw new Exception("Refund not found");
+            ?? throw new InvalidOperationException("Refund not found");
 
         if (refund.Status != RefundStatus.Requested && refund.Status != RefundStatus.UnderReview)
-            throw new Exception("Refund cannot be processed in current status");
+            throw new InvalidOperationException("Refund cannot be processed in current status");
 
         if (!dto.Approve)
         {
@@ -182,7 +182,7 @@ public class RefundService : IRefundService
         if (refund.Order.PaymentType == PaymentType.Stripe)
         {
             if (string.IsNullOrEmpty(refund.Order.PaymentIntentId))
-                throw new Exception("No payment intent found for Stripe refund");
+                throw new InvalidOperationException("No payment intent found for Stripe refund");
 
             try
             {
@@ -207,7 +207,7 @@ public class RefundService : IRefundService
                 }
                 else
                 {
-                    throw new Exception($"Stripe refund failed with status: {stripeRefundStatus}");
+                    throw new InvalidOperationException($"Stripe refund failed with status: {stripeRefundStatus}");
                 }
             }
             catch (Exception ex)
@@ -219,7 +219,7 @@ public class RefundService : IRefundService
         else if (refund.Order.PaymentType == PaymentType.CashOnDelivery)
         {
             if (refund.Order.PaymentStatus != PaymentStatus.Paid)
-                throw new Exception("Cannot refund COD order that hasn't been paid");
+                throw new InvalidOperationException("Cannot refund COD order that hasn't been paid");
 
             _logger.LogInformation("COD refund approved for order {OrderId}, awaiting admin confirmation", refund.OrderId);
 
@@ -237,13 +237,13 @@ public class RefundService : IRefundService
             .Include(r => r.Order)
             .ThenInclude(o => o.DeliveryMethod)
             .FirstOrDefaultAsync(r => r.Id == refundId)
-            ?? throw new Exception("Refund not found");
+            ?? throw new InvalidOperationException("Refund not found");
 
         if (refund.Status != RefundStatus.Approved)
-            throw new Exception("Refund must be approved before confirming completion");
+            throw new InvalidOperationException("Refund must be approved before confirming completion");
 
         if (refund.Order.PaymentType != PaymentType.CashOnDelivery)
-            throw new Exception("This method is only for cash-on-delivery refunds");
+            throw new InvalidOperationException("This method is only for cash-on-delivery refunds");
 
         refund.Status = RefundStatus.Completed;
         refund.CompletedAt = DateTime.UtcNow;

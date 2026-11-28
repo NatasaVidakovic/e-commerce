@@ -1,7 +1,13 @@
 <div class="shop-container">
+  @if (branding.isNoli()) {   <section class="noli-shop-intro"><img src="/brand/noli-mascot.png" alt="Noli" width="68" height="68"><span>{{ 'NOLI.LITTLE_WORLD' | translate }}</span><h1>{{ 'NOLI.SHOP_TITLE' | translate }}</h1><p>{{ 'NOLI.SHOP_TEXT' | translate }}</p></section> }
+  @if (branding.isNana()) {
+    <h1 class="sr-only">{{ 'NANA.SHOP_TITLE' | translate }}</h1>
+    <app-nana-shop-filters [types]="types" [sortOptions]="sortOptions" [hasActiveDiscounts]="hasActiveDiscounts" />
+  }
+  @if (branding.isLumen()) { <section class="lumen-shop-intro"><span class="lumen-eyebrow">LUMEN STUDIO</span><h1>{{ 'LUMEN.SHOP_TITLE' | translate }}</h1><p>{{ 'LUMEN.SHOP_NOTE' | translate }}</p></section> }
 
-  <!-- Filter Bar - Full Width -->
-  @if (filterDefinitions.length > 0) {
+  <!-- Filter Bar - Full Width (Nana uses its own quiet toolbar above) -->
+  @if (filterDefinitions.length > 0 && !branding.isNana()) {
     <app-dynamic-filter-bar
       [filterDefinitions]="filterDefinitions"
       [sortOptions]="sortOptions"
@@ -19,7 +25,7 @@
   }
 
   <!-- Quick discount filter toggle -->
-  @if (hasActiveDiscounts || discountedOnly) {
+  @if ((hasActiveDiscounts || discountedOnly) && !branding.isNana()) {
     <div class="quick-filters-bar">
       <button
         class="quick-filter-btn"
@@ -27,7 +33,7 @@
         (click)="toggleDiscountedOnly()"
         type="button">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
-        Promotivna cijena
+        {{ 'NOLI.PROMO_PRICE' | translate }}
       </button>
     </div>
   }
@@ -36,7 +42,7 @@
   <div class="products-content flex flex-col gap-4">
 
     <!-- Active filter chips -->
-    @if (activeChips.length > 0) {
+    @if (activeChips.length > 0 && !branding.isNana()) {
       <div class="active-filters-bar">
         <span class="active-filters-label">{{ 'FILTER.ACTIVE_FILTERS' | translate }}:</span>
         <div class="active-filter-chips">
@@ -49,15 +55,24 @@
         </div>
         <button class="clear-all-btn" (click)="onDynamicReset()" type="button">
           <mat-icon>filter_alt_off</mat-icon>
-          Clear All
+          {{ 'FILTER.CLEAR_ALL' | translate }}
         </button>
       </div>
     }
 
     <!-- Loading state -->
     @if (loading) {
-      <div class="shop-loading">
-        <div class="loading-spinner"></div>
+      <!-- Skeleton cards keep the grid's shape while products load, so nothing jumps when they arrive. -->
+      <div class="product-container product-grid shop-skeleton" role="status" aria-busy="true">
+        <span class="sr-only">{{ 'COMMON.LOADING' | translate }}</span>
+        @for (i of skeletonCards; track i) {
+          <div class="skeleton-card" aria-hidden="true" [style.--i]="i">
+            <div class="skeleton-block skeleton-image"></div>
+            <div class="skeleton-block skeleton-line"></div>
+            <div class="skeleton-block skeleton-line short"></div>
+            <div class="skeleton-block skeleton-button"></div>
+          </div>
+        }
       </div>
     }
 
@@ -93,7 +108,8 @@
         }
       </div>
 
-      <!-- Pagination -->
+      <!-- Pagination (Nana hides it while everything fits on one page) -->
+      @if (!branding.isNana() || totalCount > pageSize) {
       <app-pagination
         (page)="handlePageEvent($event)"
         [length]="totalCount"
@@ -102,6 +118,7 @@
         [pageSizeOptions]="pageSizeOptions"
         [showFirstLastButtons]="true">
       </app-pagination>
+      }
     }
 
   </div>

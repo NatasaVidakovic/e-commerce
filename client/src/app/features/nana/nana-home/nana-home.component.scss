@@ -1,0 +1,346 @@
+:host {
+  display: block;
+  color: var(--nana-ink);
+}
+.collection-categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  padding: 32px var(--nana-gutter) 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  a { color: var(--color-text-secondary); padding-block: 6px; text-underline-offset: 5px; }
+  a:hover, a:focus-visible { color: var(--nana-ink); text-decoration: underline; }
+  a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+}
+// Phones and small tablets: one row of soft chips that scrolls sideways instead of five wrapped lines.
+@media (max-width: 899px) {
+  .collection-categories {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 8px;
+    padding-top: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: var(--nana-gutter);
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    &::-webkit-scrollbar { display: none; }
+    a {
+      flex: 0 0 auto;
+      scroll-snap-align: start;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--nana-soft);
+      white-space: nowrap;
+      text-decoration: none;
+    }
+  }
+}
+h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--nana-display-weight);
+  color: var(--nana-ink);
+}
+app-noli-icon {
+  width: 16px;
+  height: 16px;
+}
+
+// Hero
+.nana-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+  align-items: center;
+  min-height: min(76svh, 660px);
+  padding-top: var(--nana-header-height);
+}
+.hero-copy {
+  padding: clamp(32px, 5vw, 72px) var(--nana-gutter);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+.hero-copy h1 {
+  font-size: var(--nana-text-large);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+.hero-copy p {
+  max-width: 380px;
+  margin: -12px 0 0;
+  font-size: var(--nana-text-body);
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+// The hero settles in once: copy rises, the photograph fades up behind it.
+.hero-copy > * {
+  animation: rise 0.9s var(--nana-ease-out) both;
+}
+.hero-copy > :nth-child(2) {
+  animation-delay: 0.08s;
+}
+.hero-copy > :nth-child(3) {
+  animation-delay: 0.16s;
+}
+.hero-media {
+  animation: fade 1.2s var(--nana-ease) both;
+}
+.hero-media {
+  align-self: stretch;
+  position: relative;
+  overflow: hidden;
+  min-height: 360px;
+}
+.hero-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 40% 50%;
+  mix-blend-mode: multiply;
+  mask-image: linear-gradient(90deg, transparent 0, #000 24%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24%);
+}
+.nana-hero.text-only {
+  grid-template-columns: 1fr;
+  min-height: 0;
+  text-align: center;
+}
+.nana-hero.text-only .hero-copy {
+  align-items: center;
+  margin: 0 auto;
+  padding-block: clamp(64px, 10vw, 120px);
+}
+
+// Gallery: image first, nothing else but a soft add-to-bag button.
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2.2vw, 32px);
+  padding: var(--nana-space-section) var(--nana-gutter) 0;
+}
+.collection-group {
+  padding-top: clamp(40px, 5vw, 64px);
+}
+.collection-heading {
+  margin: 0;
+  padding-inline: var(--nana-gutter);
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: var(--nana-display-weight);
+  line-height: 1.3;
+  color: var(--nana-ink);
+}
+.collection-group .gallery {
+  padding-top: 20px;
+}
+// Signature moment: the objects arrive one after another, like pieces set on a shelf.
+.piece {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: var(--nana-radius-lg);
+  background: #e0d8d0;
+  animation: rise 0.8s var(--nana-ease-out) both;
+  animation-delay: calc(min(var(--i, 0), 11) * 55ms + 0.15s);
+  isolation: isolate;
+}
+.piece.placeholder {
+  animation: nana-breathe 1.6s ease-in-out infinite alternate;
+}
+.piece-image,
+.piece-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.piece-image img {
+  // Fill the square card so studio images and real photos of other proportions look alike.
+  object-fit: cover;
+  transition: transform 0.9s var(--nana-ease-out), opacity 0.4s;
+}
+.piece:hover .piece-image img {
+  transform: scale(1.03);
+}
+.piece-image:focus-visible {
+  outline-offset: -3px;
+  border-radius: inherit;
+}
+.piece-add {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--nana-target);
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--nana-material);
+  backdrop-filter: var(--nana-blur);
+  -webkit-backdrop-filter: var(--nana-blur);
+  box-shadow: 0 4px 16px #3d332c14;
+  color: var(--nana-ink);
+  font-family: var(--font-body);
+  font-size: var(--nana-text-subhead);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  opacity: 0;
+  transform: translate(-50%, 8px);
+  transition: opacity 0.35s var(--nana-ease-out), transform 0.35s var(--nana-ease-out), background 0.2s;
+}
+.piece-add:active:not(:disabled) {
+  transform: translate(-50%, 0) scale(0.96);
+}
+.piece:hover .piece-add,
+.piece:focus-within .piece-add {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.piece-add:hover:not(:disabled) {
+  background: var(--nana-material-thick);
+}
+.piece-add:disabled {
+  cursor: default;
+  color: var(--color-text-tertiary);
+}
+// Touch screens have no hover, so the button stays visible there.
+@media (hover: none) {
+  .piece-add {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.2vw, 16px);
+  padding: clamp(56px, 8vw, 104px) var(--nana-gutter) 0;
+}
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-radius: var(--nana-radius-lg);
+  background: var(--nana-card);
+}
+.benefit app-noli-icon {
+  width: 28px;
+  height: 28px;
+  color: var(--nana-brown);
+}
+.benefit h2 {
+  margin: 0 0 2px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--nana-text-callout);
+  letter-spacing: 0.005em;
+  color: var(--nana-ink);
+}
+.benefit p {
+  margin: 0;
+  font-size: var(--nana-text-subhead);
+  line-height: 1.45;
+  color: var(--color-text-tertiary);
+}
+.packaging {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(8px, 1.2vw, 16px);
+  padding: clamp(56px, 8vw, 104px) var(--nana-gutter) 0;
+}
+.packaging img {
+  display: block;
+  border-radius: var(--nana-radius-lg);
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.collection-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 48px 16px 0;
+  color: var(--color-text-secondary);
+}
+@keyframes nana-breathe {
+  to {
+    opacity: 0.55;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 1023px) {
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .nana-hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .hero-media {
+    order: -1;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+  .hero-media img {
+    mask-image: linear-gradient(180deg, #000 78%, transparent);
+    -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent);
+  }
+  .hero-copy {
+    align-items: center;
+    text-align: center;
+    padding-top: 8px;
+    gap: 22px;
+  }
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .piece-add {
+    bottom: 8px;
+    padding: 0 14px;
+    font-size: var(--nana-text-footnote);
+  }
+  .benefits {
+    grid-template-columns: 1fr;
+  }
+  .benefit {
+    padding: 16px;
+  }
+  .packaging {
+    grid-template-columns: 1fr 1fr;
+  }
+  .packaging img:first-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .piece,
+  .hero-copy > *,
+  .hero-media {
+    animation: none;
+  }
+}

@@ -7,21 +7,22 @@
   // ==========================================
   
   // Primary Colors
-  --color-primary: #3b82f6;
-  --color-primary-hover: #2563eb;
-  --color-primary-active: #1d4ed8;
-  --color-primary-light: #dbeafe;
-  --color-primary-lighter: #eff6ff;
+  // One colour family: indigo for actions, deep indigo ink for secondary actions.
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-primary-active: #3730a3;
+  --color-primary-light: #e0e7ff;
+  --color-primary-lighter: #eef2ff;
   
   // Secondary Colors
-  --color-secondary: #9333ea;
-  --color-secondary-hover: #7e22ce;
-  --color-secondary-active: #6b21a8;
-  --color-secondary-light: #f3e8ff;
+  --color-secondary: #1e1b4b;
+  --color-secondary-hover: #312e81;
+  --color-secondary-active: #15133a;
+  --color-secondary-light: #eef2ff;
   
   // Accent Colors
-  --color-accent: #7d00fa;
-  --color-accent-hover: #6b00d9;
+  --color-accent: #6366f1;
+  --color-accent-hover: #4f46e5;
   
   // Success Colors
   --color-success: #16a34a;
@@ -108,9 +109,9 @@
   --color-badge-default-text: #374151;
   
   // Gradient Colors
-  --gradient-primary: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
-  --gradient-secondary: linear-gradient(135deg, #9333ea 0%, #7e22ce 100%);
-  --gradient-accent: linear-gradient(to bottom right, #3b82f6, #9333ea);
+  --gradient-primary: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  --gradient-secondary: linear-gradient(135deg, #312e81 0%, #1e1b4b 100%);
+  --gradient-accent: linear-gradient(to bottom right, #6366f1, #8b5cf6);
   --gradient-surface: linear-gradient(to bottom right, #ffffff, #f9fafb);
   
   // Notification/Snackbar Colors
@@ -150,21 +151,21 @@
 // ==========================================
 [data-theme="dark"] {
   // Primary Colors
-  --color-primary: #60a5fa;
-  --color-primary-hover: #3b82f6;
-  --color-primary-active: #2563eb;
-  --color-primary-light: #1e3a8a;
-  --color-primary-lighter: #1e40af;
+  --color-primary: #818cf8;
+  --color-primary-hover: #6366f1;
+  --color-primary-active: #4f46e5;
+  --color-primary-light: #312e81;
+  --color-primary-lighter: #3730a3;
   
   // Secondary Colors
-  --color-secondary: #a855f7;
-  --color-secondary-hover: #9333ea;
-  --color-secondary-active: #7e22ce;
-  --color-secondary-light: #581c87;
+  --color-secondary: #4f46e5;
+  --color-secondary-hover: #4338ca;
+  --color-secondary-active: #3730a3;
+  --color-secondary-light: #312e81;
   
   // Accent Colors
-  --color-accent: #a855f7;
-  --color-accent-hover: #9333ea;
+  --color-accent: #a5b4fc;
+  --color-accent-hover: #818cf8;
   
   // Success Colors
   --color-success: #22c55e;
@@ -251,9 +252,9 @@
   --color-badge-default-text: #e5e7eb;
   
   // Gradient Colors
-  --gradient-primary: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
-  --gradient-secondary: linear-gradient(135deg, #a855f7 0%, #9333ea 100%);
-  --gradient-accent: linear-gradient(to bottom right, #60a5fa, #a855f7);
+  --gradient-primary: linear-gradient(135deg, #818cf8 0%, #6366f1 100%);
+  --gradient-secondary: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  --gradient-accent: linear-gradient(to bottom right, #818cf8, #a78bfa);
   --gradient-surface: linear-gradient(to bottom right, #1f2937, #374151);
   
   // Notification/Snackbar Colors (better contrast)

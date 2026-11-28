@@ -370,6 +370,89 @@
   letter-spacing: 0.03em;
 }
 
+// Colour the piece is printed in
+.pd-colors {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pd-colors-label {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+
+  strong {
+    font-weight: 500;
+    color: var(--color-text-primary);
+  }
+}
+
+.pd-colors-list {
+  display: flex;
+  gap: 10px;
+}
+
+.pd-color {
+  width: 36px;
+  height: 36px;
+  padding: 3px;
+  border: 1.5px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover { transform: scale(1.06); }
+  &.is-selected { border-color: var(--color-text-primary); }
+  &:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.pd-color-dot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+// Personalization (name printed on the piece)
+.pd-personalize {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 360px;
+}
+
+.pd-personalize-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.pd-personalize-input {
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--color-border-primary);
+  border-radius: 8px;
+  background: var(--color-bg-primary, transparent);
+  color: var(--color-text-primary);
+  font: inherit;
+  font-size: 1rem;
+
+  &:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 1px;
+  }
+}
+
+.pd-personalize-hint {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
 // Actions row (qty + add to cart + wishlist)
 .pd-actions-row {
   display: flex;
@@ -954,4 +1037,45 @@
     opacity: 1;
     border-color: #fff;
   }
+}
+
+:host-context([data-brand='noli']) {
+  .pd-top-grid, .pd-tabs-section { border: 0; box-shadow: none; }
+  .pd-tabs-header { border-bottom: 0; }
+  .pd-rating-row { gap: 10px 16px; flex-wrap: wrap; min-height: 32px; }
+  .pd-stars { flex: 0 0 auto; gap: 3px; }
+  .pd-star-icon { color: var(--color-star); flex: 0 0 18px; line-height: 18px; overflow: visible; }
+  .pd-in-stock, .pd-out-of-stock { gap: 6px; white-space: nowrap; line-height: 1.4; }
+  .pd-status-icon, .pd-feature-icon { line-height: 16px; overflow: visible; }
+  .pd-sug-star { color: var(--color-star); }
+  .pd-name { font-family: var(--font-display); font-weight: 400; font-size: clamp(36px, 4vw, 52px); text-transform: none; letter-spacing: -.025em; }
+}
+
+// Responsive Noli layout. The base shop keeps its original styling.
+:host-context([data-brand='noli']) {
+
+  .pd-top-grid > *, .pd-features-grid > * { min-width: 0; }
+  .pd-name { overflow-wrap: anywhere; }
+  @media (max-width: 767px) {
+    .pd-section { padding-top: 8px; }
+    .pd-top-grid { padding: 0; gap: 24px; }
+    .pd-name { font-size: clamp(30px, 7vw, 44px); }
+    .pd-add-cart-btn, .pd-buy-now-btn, .pd-qty-btn, .pd-wishlist-btn { min-height: 44px; }
+    .pd-add-cart-btn { min-width: 0; font-size: 14px; }
+    .pd-features-grid { grid-template-columns: 1fr; }
+  }
+
+}
+.nana-product-provenance {
+  margin-block: 0 24px;
+  padding-block: 12px;
+  border-block: 1px solid var(--color-border-primary);
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  summary { cursor: pointer; color: var(--color-text-primary); padding-block: 4px; }
+  summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  p { margin: 10px 0 0; }
+  a { text-decoration: underline; text-underline-offset: 3px; }
+  .image-note { max-width: 42ch; }
 }

@@ -19,7 +19,18 @@ export type CartItem = {
   pictureUrl: string;
   brand: string;
   type: string;
+  /** Name or short text for a personalizable product. */
+  personalization?: string;
+  /** Colour key the piece is printed in. */
+  color?: string;
 }
+
+/** Cart lines are the same product with the same personalization and colour. */
+export const isSameCartLine = (item: Pick<CartItem, 'productId' | 'personalization' | 'color'>, productId: number,
+  personalization?: string | null, color?: string | null) =>
+  item.productId === productId
+  && (item.personalization || '') === (personalization || '')
+  && (item.color || '') === (color || '');
 
 export class Cart implements CartType {
   id = nanoid();

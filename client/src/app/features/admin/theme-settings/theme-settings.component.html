@@ -7,8 +7,46 @@
       </mat-card-title>
       <mat-card-subtitle>{{ 'THEME_SETTINGS.SUBTITLE' | translate }}</mat-card-subtitle>
     </mat-card-header>
-    
+
     <mat-card-content>
+      @if (accountService.isAdmin()) {
+      <section class="settings-section brand-section" aria-labelledby="storefront-brand-title">
+        <h3 class="section-title" id="storefront-brand-title">
+          <mat-icon>auto_awesome</mat-icon>
+          {{ 'THEME_SETTINGS.STOREFRONT_BRAND' | translate }}
+        </h3>
+        <p class="section-description">{{ 'THEME_SETTINGS.STOREFRONT_BRAND_DESC' | translate }}</p>
+        <fieldset class="brand-options" [disabled]="savingBrand()">
+          <legend class="sr-only">{{ 'THEME_SETTINGS.STOREFRONT_BRAND' | translate }}</legend>
+          <label class="brand-option" [class.selected]="selectedBrand() === 'default'">
+            <input type="radio" name="storefrontBrand" value="default" [ngModel]="selectedBrand()" (ngModelChange)="selectedBrand.set($event)">
+            <span><strong>{{ 'THEME_SETTINGS.BASE_BRAND' | translate }}</strong><small>{{ 'THEME_SETTINGS.BASE_BRAND_DESC' | translate }}</small></span>
+          </label>
+          <label class="brand-option" [class.selected]="selectedBrand() === 'noli'">
+            <input type="radio" name="storefrontBrand" value="noli" [ngModel]="selectedBrand()" (ngModelChange)="selectedBrand.set($event)">
+            <span><strong>{{ 'THEME_SETTINGS.NOLI_BRAND' | translate }}</strong><small>{{ 'THEME_SETTINGS.NOLI_BRAND_DESC' | translate }}</small></span>
+          </label>
+          <label class="brand-option" [class.selected]="selectedBrand() === 'lumen'">
+            <input type="radio" name="storefrontBrand" value="lumen" [ngModel]="selectedBrand()" (ngModelChange)="selectedBrand.set($event)">
+            <span><strong>Lumen</strong><small>{{ 'LUMEN.THEME_DESCRIPTION' | translate }}</small></span>
+          </label>
+          <label class="brand-option" [class.selected]="selectedBrand() === 'nana'">
+            <input type="radio" name="storefrontBrand" value="nana" [ngModel]="selectedBrand()" (ngModelChange)="selectedBrand.set($event)">
+            <span><strong>Nana</strong><small>{{ 'NANA.THEME_DESCRIPTION' | translate }}</small></span>
+          </label>
+        </fieldset>
+        <p class="section-description brand-hint">{{ 'THEME_SETTINGS.BRAND_RELOAD_HINT' | translate }}</p>
+        @if (brandError()) {
+          <p role="alert" class="brand-error">{{ brandError() | translate }}</p>
+        }
+        <button mat-flat-button type="button" (click)="saveBrand()" [disabled]="savingBrand() || selectedBrand() === branding.activeBrand()">
+          <mat-icon>{{ savingBrand() ? 'hourglass_top' : 'save' }}</mat-icon>
+          {{ (savingBrand() ? 'THEME_SETTINGS.BRAND_SAVING' : 'THEME_SETTINGS.BRAND_SAVE') | translate }}
+        </button>
+      </section>
+      <mat-divider></mat-divider>
+      }
+
       <!-- Theme Mode Section -->
       <section class="settings-section">
         <h3 class="section-title">
@@ -42,7 +80,7 @@
         <p class="section-description">
           {{ 'THEME_SETTINGS.BRAND_COLORS_DESC' | translate }}
         </p>
-        
+
         <div class="color-inputs">
           <div class="color-input-group">
             <label class="color-label">
@@ -60,7 +98,7 @@
                 type="text"
                 [(ngModel)]="primaryColor"
                 (ngModelChange)="onColorChange()"
-                placeholder="#3b82f6"
+                placeholder="#ad6652"
                 class="color-text-input"
                 pattern="^#[0-9A-Fa-f]{6}$">
             </div>
@@ -83,7 +121,7 @@
                 type="text"
                 [(ngModel)]="secondaryColor"
                 (ngModelChange)="onColorChange()"
-                placeholder="#9333ea"
+                placeholder="#7b866e"
                 class="color-text-input"
                 pattern="^#[0-9A-Fa-f]{6}$">
             </div>
@@ -106,7 +144,7 @@
                 type="text"
                 [(ngModel)]="accentColor"
                 (ngModelChange)="onColorChange()"
-                placeholder="#7d00fa"
+                placeholder="#c78772"
                 class="color-text-input"
                 pattern="^#[0-9A-Fa-f]{6}$">
             </div>
@@ -126,7 +164,7 @@
         <p class="section-description">
           {{ 'THEME_SETTINGS.TEXT_COLORS_DESC' | translate }}
         </p>
-        
+
         <div class="color-inputs">
           <div class="color-input-group">
             <label class="color-label">
@@ -210,7 +248,7 @@
         <p class="section-description">
           {{ 'THEME_SETTINGS.BACKGROUND_COLORS_DESC' | translate }}
         </p>
-        
+
         <div class="color-inputs">
           <div class="color-input-group">
             <label class="color-label">
@@ -299,7 +337,7 @@
               {{ 'THEME_SETTINGS.ADVANCED_UI_DESC' | translate }}
             </mat-panel-description>
           </mat-expansion-panel-header>
-          
+
           <div class="color-inputs">
             <div class="color-input-group">
               <label class="color-label">

@@ -10,6 +10,7 @@ public class ProductConfiguration : IEntityTypeConfiguration<Product>
     {
         builder.Property(x => x.Price).HasColumnType("decimal(18,2)");
         builder.Property(x => x.Name).IsRequired();
+        builder.Property(x => x.ColorOptions).HasMaxLength(Product.ColorOptionsMaxLength);
         
         builder.HasOne(p => p.ProductType)
             .WithMany(pt => pt.Products)

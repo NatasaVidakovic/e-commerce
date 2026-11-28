@@ -1,3 +1,5 @@
+import { inject } from '@angular/core';
+import { BrandingService } from './core/services/branding.service';
 import { Routes } from '@angular/router';
 import { authGuard } from './core/guards/auth-guard';
 import { adminGuard } from './core/guards/admin-guard';
@@ -6,11 +8,23 @@ import { notAdminGuard } from './core/guards/not-admin.guard';
 export const routes: Routes = [
     {
         path: '',
-        loadComponent: () => import('./features/home/home.component').then(m => m.HomeComponent)
+        loadComponent: () => inject(BrandingService).isNana()
+          ? import('./features/nana/nana-home/nana-home.component').then(m => m.NanaHomeComponent)
+          : inject(BrandingService).isLumen()
+          ? import('./features/lumen/lumen-home/lumen-home.component').then(m => m.LumenHomeComponent)
+          : inject(BrandingService).isNoli()
+          ? import('./features/home/home.component').then(m => m.HomeComponent)
+          : import('./features/home/base-home.component').then(m => m.BaseHomeComponent)
     },
     {
         path: 'about',
-        loadComponent: () => import('./features/about/about.component').then(m => m.AboutComponent)
+        loadComponent: () => inject(BrandingService).isNana()
+          ? import('./features/nana/nana-about/nana-about.component').then(m => m.NanaAboutComponent)
+          : inject(BrandingService).isLumen()
+          ? import('./features/lumen/lumen-about/lumen-about.component').then(m => m.LumenAboutComponent)
+          : inject(BrandingService).isNoli()
+          ? import('./features/about/about.component').then(m => m.AboutComponent)
+          : import('./features/about/base-about.component').then(m => m.BaseAboutComponent)
     },
     {
         path: 'shop',
@@ -126,6 +140,7 @@ export const routes: Routes = [
             },
             {
                 path: 'theme-settings',
+                canActivate: [adminGuard],
                 loadComponent: () => import('./features/admin/theme-settings/theme-settings.component').then(m => m.ThemeSettingsComponent)
             },
             {

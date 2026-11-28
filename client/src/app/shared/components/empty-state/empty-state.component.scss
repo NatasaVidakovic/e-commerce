@@ -1,3 +1,41 @@
-.icon-display {
-    transform: scale(3);
+.empty-state {
+  background-color: var(--color-surface);
+  border-radius: 24px;
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--color-text-primary, #111) 6%, transparent);
+}
+
+.empty-state__icon {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  margin-bottom: 24px;
+  border-radius: 50%;
+  color: var(--color-primary);
+  background: color-mix(in srgb, var(--color-primary, #6b7280) 9%, transparent);
+  animation: empty-float 4.5s ease-in-out infinite;
+
+  .mat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 40px;
+    font-variation-settings: 'FILL' 0, 'wght' 250, 'GRAD' 0, 'opsz' 40;
+  }
+}
+
+.empty-state__message {
+  margin: 0 0 20px;
+  max-width: 36ch;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+@keyframes empty-float {
+  50% { transform: translateY(-4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .empty-state__icon { animation: none; }
 }

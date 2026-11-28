@@ -1,3 +1,4 @@
+import { BrandingService } from '../../../core/services/branding.service';
 import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ReactiveFormsModule, FormBuilder } from '@angular/forms';
@@ -9,13 +10,17 @@ import { MatIcon } from '@angular/material/icon';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { AccountService } from '../../../core/services/account.service';
 import { TranslatePipe } from '@ngx-translate/core';
+import { switchMap } from 'rxjs';
+import { LumenLogoComponent } from '../../../shared/components/lumen-logo/lumen-logo.component';
+import { NanaLogoComponent } from '../../../shared/components/nana-logo/nana-logo.component';
 @Component({
   selector: 'app-login',
-  imports: [CommonModule, ReactiveFormsModule, MatCard, MatFormField, MatInput, MatButton, MatIconButton, MatLabel, MatSuffix, MatIcon, RouterLink, TranslatePipe],
+  imports: [LumenLogoComponent, NanaLogoComponent, CommonModule, ReactiveFormsModule, MatCard, MatFormField, MatInput, MatButton, MatIconButton, MatLabel, MatSuffix, MatIcon, RouterLink, TranslatePipe],
   templateUrl: './login.component.html',
   styleUrl: './login.component.scss'
 })
 export class LoginComponent {
+  readonly branding = inject(BrandingService);
   private fb = inject(FormBuilder);
   private accountService = inject(AccountService);
   private router = inject(Router);
@@ -27,14 +32,14 @@ export class LoginComponent {
   constructor() {
     const url = this.activatedRoute.snapshot.queryParams['returnUrl'];
     if (url) this.returnUrl = url;
-    
+
     // Check for stored Google login return URL
     const googleReturnUrl = sessionStorage.getItem('googleLoginReturnUrl');
     if (googleReturnUrl) {
       this.returnUrl = googleReturnUrl;
       sessionStorage.removeItem('googleLoginReturnUrl'); // Clean up
     }
-    
+
     // Check if user is already authenticated (from Google OAuth callback)
     this.checkAuthStatus();
   }
@@ -64,13 +69,14 @@ export class LoginComponent {
     const email = this.loginForm.value.email || '';
     const password = this.loginForm.value.password || '';
 
-    this.accountService.loginWithFeedback({ email, password }).subscribe({
+    this.accountService.loginWithFeedback({ email, password }).pipe(
+      switchMap(() => this.accountService.getUserInfo())
+    ).subscribe({
       next: () => {
-        this.accountService.getUserInfo().subscribe();
         this.router.navigateByUrl(this.returnUrl);
       },
       error: (err: any) => {
-        this.errorMessage = err.error?.message || 'ERRORS.LOGIN_FAILED';
+        this.errorMessage = err?.message?.startsWith('UI.') ? err.message : 'ERRORS.LOGIN_FAILED';
       }
     });
   }

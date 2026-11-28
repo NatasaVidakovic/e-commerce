@@ -1,0 +1,43 @@
+import { map, Observable } from 'rxjs';
+import { ShopService } from '../../core/services/shop.service';
+import { FilterViewModel } from '../../shared/models/dynamic-filtering';
+import { Product } from '../../shared/models/product';
+
+// Noli demo records (brand "noli") do not fit the Nana look, so the Nana storefront leaves them out.
+// Nothing is deleted: the Noli appearance still shows them.
+export const NANA_HIDDEN_BRANDS: readonly string[] = ['noli', 'nana arhiva'];
+
+export const NANA_CATALOG_FILTERS: FilterViewModel[][] = NANA_HIDDEN_BRANDS.map(brand => [{
+  propertyName: 'Brand', firstLevel: '', secondLevel: '', operationType: 'NotEqual', dataType: 'String',
+  value: brand, defaultFilter: false, multipleValues: false,
+}]);
+
+export const isNanaPiece = (product: Pick<Product, 'brand'>): boolean =>
+  !NANA_HIDDEN_BRANDS.includes((product.brand ?? '').toLowerCase());
+
+/** The order in which Nana categories are shown; categories not listed follow alphabetically. */
+export const NANA_CATEGORY_ORDER: readonly string[] = [
+  'Lampe', 'Vaze', 'Saksije', 'Zidne saksije', 'Svijećnjaci', 'Odlaganje', 'Organizacija', 'Kuhinja i kupatilo',
+  'Podmetači', 'Okviri za slike', 'Novogodišnji ukrasi', 'Straničnici', 'S imenom',
+];
+
+export const nanaCategoryRank = (category: string | undefined): number => {
+  const index = NANA_CATEGORY_ORDER.indexOf(category ?? '');
+  return index === -1 ? NANA_CATEGORY_ORDER.length : index;
+};
+
+/** Products, types and brands that the Nana storefront shows. */
+export function loadNanaCatalog(shop: ShopService, pageSize = 200): Observable<{ products: Product[]; types: string[]; brands: string[] }> {
+  return shop.filterProducts({
+    currentPage: 1, pageSize, column: 'Id', accessor: '', ascending: true, descending: false,
+    filters: NANA_CATALOG_FILTERS,
+  }).pipe(map(response => {
+    const products = response.data.filter(isNanaPiece);
+    const distinct = (values: (string | undefined)[]) => [...new Set(values.filter((v): v is string => !!v))].sort((a, b) => a.localeCompare(b));
+    return {
+      products,
+      types: distinct(products.map(p => p.productType?.name || p.type)),
+      brands: distinct(products.map(p => p.brand)),
+    };
+  }));
+}

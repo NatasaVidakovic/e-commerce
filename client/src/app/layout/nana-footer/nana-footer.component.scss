@@ -1,0 +1,58 @@
+:host {
+  display: block;
+}
+// A single quiet line that melts into the page: no rules, no headings.
+.nana-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  margin-top: clamp(64px, 10vw, 128px);
+  padding: 32px var(--nana-gutter) max(32px, env(safe-area-inset-bottom));
+  background: transparent;
+  color: var(--nana-ink);
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  --nana-logo-scale: 0.62;
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 4px;
+}
+.footer-links a {
+  min-height: var(--nana-target);
+  display: inline-flex;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: var(--nana-text-footnote);
+  color: var(--color-text-tertiary);
+  transition: color 0.2s var(--nana-ease), background 0.2s var(--nana-ease);
+}
+.footer-links a:hover {
+  color: var(--nana-ink);
+  background: var(--nana-soft);
+}
+.copyright {
+  font-size: var(--nana-text-footnote);
+  color: var(--color-text-tertiary);
+}
+@media (max-width: 767px) {
+  .nana-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .footer-links {
+    margin-left: -10px;
+  }
+}

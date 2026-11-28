@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "ovalna-tacna",
+    "file": "Elliptical_Tray.stl",
+    "boundsMm": [
+      101.6,
+      152.4,
+      24.43
+    ],
+    "watertight": true,
+    "fitsBed": true
+  },
+  {
+    "slug": "mjesec-posudica",
+    "file": "moon_tray_v1.stl",
+    "boundsMm": [
+      149.22,
+      176.99,
+      12.0
+    ],
+    "watertight": true,
+    "fitsBed": true
+  },
+  {
+    "slug": "rebrasta-klizna-kutija",
+    "file": "Slider_box.stl",
+    "boundsMm": [
+      92.0,
+      81.0,
+      26.0
+    ],
+    "watertight": true,
+    "fitsBed": true
+  },
+  {
+    "slug": "rebrasta-kvadratna-posudica",
+    "file": "İstiflenebilir_tabak_-_Kare__0.15_mm.STL",
+    "boundsMm": [
+      101.98,
+      101.98,
+      31.93
+    ],
+    "watertight": true,
+    "fitsBed": true
+  },
+  {
+    "slug": "rebrasta-okrugla-posudica",
+    "file": "İstiflenebilir_tabak_0.15_mm.STL",
+    "boundsMm": [
+      101.92,
+      101.92,
+      31.9
+    ],
+    "watertight": true,
+    "fitsBed": true
+  },
+  {
+    "slug": "rebrasta-cvjetna-posudica",
+    "file": "İstiflenebilir_tabak_-_5_Yapraklı_Çiçek_0.15_mm.STL",
+    "boundsMm": [
+      148.06,
+      144.34,
+      31.8
+    ],
+    "watertight": true,
+    "fitsBed": true
+  }
+]

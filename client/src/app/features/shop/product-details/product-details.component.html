@@ -1,3 +1,302 @@
+@if (branding.usesStudioLayout()) {
+@if (product) {
+<section class="pd-section">
+  <div class="pd-container">
+    <div class="pd-layout">
+
+      <!-- Back button column -->
+      <div class="pd-back-col">
+        <button class="pd-back-btn" (click)="goBackToShop()" [attr.aria-label]="'ARIA_LABELS.BACK_TO_SHOP' | translate">
+          <mat-icon>arrow_back</mat-icon>
+        </button>
+      </div>
+
+      <!-- Main content column -->
+      <div class="pd-main-col">
+
+        <!-- ===== TOP: Image + Info ===== -->
+        <div class="pd-top-grid">
+
+          <!-- Gallery -->
+          <div class="product-gallery">
+            <div class="gallery-layout">
+              <!-- Vertical thumbnails -->
+              <div class="gallery-thumbs-col" *ngIf="allImages.length > 1">
+                <img *ngFor="let img of allImages; let i = index; trackBy: trackByIndex"
+                     [src]="img"
+                     [class.active]="i === currentImageIndex"
+                     (click)="selectImage(i)"
+                     class="gallery-thumb"
+                     [alt]="'PRODUCT.IMAGE_ALT' | translate: { name: (product.name | catalogText) }"
+                     loading="lazy" />
+              </div>
+              <!-- Main image -->
+              <div class="gallery-main">
+                <span class="gallery-discount-badge" *ngIf="product.hasActiveDiscount && product.discountPercentage">
+                  -{{ product.discountPercentage | number:'1.0-0' }}% OFF
+                </span>
+                <button *ngIf="allImages.length > 1" class="gallery-nav gallery-nav--left" (click)="prevImage()" [attr.aria-label]="'ARIA_LABELS.PREVIOUS_IMAGE' | translate">
+                  <mat-icon>chevron_left</mat-icon>
+                </button>
+                <img class="gallery-main-img gallery-main-img--clickable" [src]="currentImage" [alt]="'PRODUCT.IMAGE_ALT' | translate: { name: (product.name | catalogText) }" loading="lazy" (click)="openLightbox(currentImageIndex)" />
+                <button *ngIf="allImages.length > 1" class="gallery-nav gallery-nav--right" (click)="nextImage()" [attr.aria-label]="'ARIA_LABELS.NEXT_IMAGE' | translate">
+                  <mat-icon>chevron_right</mat-icon>
+                </button>
+                <div *ngIf="allImages.length > 1" class="gallery-counter">
+                  {{ currentImageIndex + 1 }} / {{ allImages.length }}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="pd-info">
+
+            <!-- Nana shows the category as a quiet link above the name. -->
+            @if (branding.isNana() && (product.productType?.name || product.type)) {
+              <a class="nana-pd-type" routerLink="/shop" [queryParams]="{ type: product.productType?.name || product.type }">{{ (product.productType?.name || product.type) | catalogText }}</a>
+            }
+            <!-- Name -->
+            <h1 class="pd-name">{{ (product.name) | catalogText }}</h1>
+
+            <!-- Stars + review count + stock -->
+            <div class="pd-rating-row">
+              <div class="pd-stars">
+                <ng-container *ngFor="let star of [1,2,3,4,5]">
+                  <mat-icon class="pd-star-icon">{{ (product.rating || 0) >= star ? 'star' : (product.rating || 0) >= star - 0.5 ? 'star_half' : 'star_border' }}</mat-icon>
+                </ng-container>
+              </div>
+              <span class="pd-rating-value" *ngIf="product.rating">{{ product.rating | number:'1.1-1' }}</span>
+              <span class="pd-review-count" *ngIf="reviewCount > 0">({{ reviewCount }})</span>
+              <span class="pd-in-stock" *ngIf="product.quantityInStock > 0">
+                <mat-icon class="pd-status-icon">check_circle</mat-icon>
+                {{ 'PRODUCT.IN_STOCK' | translate }}
+              </span>
+              <span class="pd-out-of-stock" *ngIf="product.quantityInStock === 0">
+                <mat-icon class="pd-status-icon">cancel</mat-icon>
+                {{ 'PRODUCT.OUT_OF_STOCK' | translate }}
+              </span>
+            </div>
+
+            <!-- In-cart status -->
+            <div class="pd-status-row" *ngIf="!accountService.isAdmin() && quantityInCart > 0">
+              <span class="pd-in-cart-badge">
+                {{ 'PRODUCT.IN_CART_LABEL' | translate: { quantity: quantityInCart } }}
+              </span>
+            </div>
+
+            <!-- Price block -->
+            <div class="pd-price-block">
+              @if (product.hasActiveDiscount && product.originalPrice) {
+                <span class="pd-price-discounted">{{ product.price | appCurrency }}</span>
+                <span class="pd-price-original">{{ product.originalPrice | appCurrency }}</span>
+              } @else {
+                <span class="pd-price-current">{{ product.price | appCurrency }}</span>
+              }
+            </div>
+
+            @if (branding.isNana() && product.description) {
+              <p class="nana-pd-desc">{{ product.description | catalogText }}</p>
+            }
+            @if (nanaProductData; as data) {
+              <details class="nana-product-provenance">
+                <summary>{{ 'NANA.MATERIAL_AND_DESIGN' | translate }}</summary>
+                <p>{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>
+                <p>{{ 'NANA.DESIGN_BY' | translate }} <a [href]="data.sourceUrl" target="_blank" rel="noopener noreferrer">{{ data.designer }}</a></p>
+                @if (data.license.startsWith('https://creativecommons.org/')) {
+                  <a [href]="data.license" target="_blank" rel="noopener noreferrer">Creative Commons</a>
+                }
+                @if (data.imageKind === 'edited-photo') {
+                  <p class="image-note">{{ 'NANA.EDITED_PHOTO_NOTE' | translate }}</p>
+                } @else if (data.imageKind === 'stl-render') {
+                  <p class="image-note">{{ 'NANA.MODEL_RENDER_NOTE' | translate }}</p>
+                }
+              </details>
+            }
+
+            <!-- Colour the piece is printed in -->
+            @if (colorOptions.length && !accountService.isAdmin()) {
+              <div class="pd-colors" role="radiogroup" [attr.aria-label]="'PRODUCT.COLOR_LABEL' | translate">
+                <span class="pd-colors-label">{{ 'PRODUCT.COLOR_LABEL' | translate }}: <strong>{{ ('COLORS.' + selectedColor) | translate }}</strong></span>
+                <div class="pd-colors-list">
+                  @for (color of colorOptions; track color) {
+                    <button type="button" class="pd-color" role="radio" [class.is-selected]="color === selectedColor"
+                      [attr.aria-checked]="color === selectedColor" [attr.aria-label]="('COLORS.' + color) | translate"
+                      [title]="('COLORS.' + color) | translate" (click)="selectColor(color)">
+                      <span class="pd-color-dot" [style.background]="swatch(color)"></span>
+                    </button>
+                  }
+                </div>
+              </div>
+            }
+
+            <!-- Personalization: name printed on the piece -->
+            @if (product.isPersonalizable && !accountService.isAdmin()) {
+              <label class="pd-personalize">
+                <span class="pd-personalize-label">{{ 'PRODUCT.PERSONALIZATION_LABEL' | translate }}</span>
+                <input class="pd-personalize-input" type="text" autocomplete="off" spellcheck="false"
+                  [value]="personalization" [attr.maxlength]="personalizationMax"
+                  [placeholder]="'PRODUCT.PERSONALIZATION_PLACEHOLDER' | translate"
+                  (input)="onPersonalizationInput($any($event.target).value)">
+                <span class="pd-personalize-hint">{{ 'PRODUCT.PERSONALIZATION_HINT' | translate: { max: personalizationMax } }}</span>
+              </label>
+            }
+
+            <!-- Quantity + Add to Cart + Wishlist -->
+            <div class="pd-actions-row" *ngIf="!accountService.isAdmin()">
+              <div class="pd-qty-control">
+                <button class="pd-qty-btn" (click)="decrementQuantity()" [disabled]="quantity <= 1" [attr.aria-label]="'ARIA_LABELS.DECREASE_QUANTITY' | translate">
+                  <mat-icon>remove</mat-icon>
+                </button>
+                <span class="pd-qty-value">{{ quantity }}</span>
+                <button class="pd-qty-btn" (click)="incrementQuantity()" [disabled]="quantity >= product.quantityInStock" [attr.aria-label]="'ARIA_LABELS.INCREASE_QUANTITY' | translate">
+                  <mat-icon>add</mat-icon>
+                </button>
+              </div>
+
+              <button class="pd-add-cart-btn" (click)="updateCart($event)" [attr.aria-busy]="savingCart()"
+                [disabled]="savingCart() || needsName || quantity === quantityInCart || product.quantityInStock === 0">
+                <app-noli-icon name="bag"></app-noli-icon>
+                {{ getButtonText() | translate }}
+              </button>
+
+              <button class="pd-wishlist-btn" *ngIf="accountService.currentUser() && !accountService.isAdmin()" [class.text-favorite]="isFavourite" [class.text-gray-400]="!isFavourite" (click)="toggleFavorite($event)" [disabled]="savingFavourite()" [attr.aria-pressed]="isFavourite" [attr.aria-label]="'ARIA_LABELS.WISHLIST' | translate">
+                <app-noli-icon name="heart" [filled]="isFavourite"></app-noli-icon>
+              </button>
+            </div>
+
+            <!-- Buy Now -->
+            <button class="pd-buy-now-btn" *ngIf="!accountService.isAdmin()" (click)="buyNow()"
+              [disabled]="savingCart() || needsName || product.quantityInStock === 0">
+              {{ 'PRODUCT.BUY_NOW' | translate }}
+            </button>
+
+          </div>
+        </div>
+
+        <!-- ===== TABS: Description / Reviews ===== -->
+        <!-- Nana has no reviews; its description sits beside the purchase instead. -->
+        @if (!branding.isNana()) {
+        <div class="pd-tabs-section">
+          <div class="pd-tabs-header">
+            <button class="pd-tab-btn" [class.active]="activeTab === 'description'" (click)="activeTab = 'description'">
+              {{ 'PRODUCT.DESCRIPTION' | translate }}
+            </button>
+            <button class="pd-tab-btn" [class.active]="activeTab === 'reviews'" (click)="activeTab = 'reviews'">
+              {{ 'PRODUCT.REVIEWS.TITLE' | translate }} ({{ reviewCount }})
+            </button>
+          </div>
+
+          <div class="pd-tab-content">
+
+            <!-- Description tab -->
+            <div *ngIf="activeTab === 'description'" class="pd-description-tab">
+              <p class="pd-desc-text">{{ (product.description) | catalogText }}</p>
+
+              <div class="pd-features" *ngIf="product.brand || product.productType?.name || product.type">
+                <h3 class="pd-features-title">{{ 'PRODUCT.KEY_FEATURES' | translate }}</h3>
+                <div class="pd-features-grid">
+                  <div class="pd-feature-item" *ngIf="product.brand">
+                    <mat-icon class="pd-feature-icon">check_circle</mat-icon>
+                    <span>{{ 'PRODUCT.BRAND' | translate }}: <strong>{{ product.brand }}</strong></span>
+                  </div>
+                  <div class="pd-feature-item" *ngIf="product.productType?.name || product.type">
+                    <mat-icon class="pd-feature-icon">check_circle</mat-icon>
+                    <span>{{ 'PRODUCT.TYPE' | translate }}: <strong>{{ (product.productType?.name || product.type) | catalogText }}</strong></span>
+                  </div>
+                  <div class="pd-feature-item" *ngIf="product.rating">
+                    <mat-icon class="pd-feature-icon">check_circle</mat-icon>
+                    <span>{{ 'PRODUCT.RATING' | translate }}: <strong>{{ product.rating | number:'1.1-1' }} / 5</strong></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reviews tab -->
+            <div *ngIf="activeTab === 'reviews'">
+              <product-reviews
+                [reviews]="product.reviews || []"
+                [productId]="product.id"
+                [loggedIn]="accountService.isLoggedIn()"
+                (reviewsChanged)="onReviewsChanged($event)">
+              </product-reviews>
+            </div>
+
+          </div>
+        </div>
+        }
+
+        <!-- ===== YOU MAY ALSO LIKE ===== -->
+        <div class="pd-suggested-section" *ngIf="suggestedProducts.length > 0">
+          <h2 class="pd-suggested-title">{{ 'PRODUCT.YOU_MAY_ALSO_LIKE' | translate }}</h2>
+          <div class="pd-suggested-grid">
+            <a *ngFor="let p of suggestedProducts; trackBy: trackByProductId" [routerLink]="['/shop', p.id]" class="pd-suggested-card">
+              <div class="pd-suggested-img-wrap">
+                <img [src]="p.pictureUrl" [alt]="p.name | catalogText" loading="lazy" class="pd-suggested-img" />
+                <span class="pd-suggested-badge" *ngIf="p.hasActiveDiscount && p.discountPercentage">
+                  {{ p.discountPercentage | number:'1.0-0' }}% OFF
+                </span>
+              </div>
+              <div class="pd-suggested-info">
+                <div class="pd-suggested-meta" *ngIf="p.brand">
+                  <span class="pd-sug-brand">{{ p.brand }}</span>
+                </div>
+                <p class="pd-suggested-name">{{ (p.name) | catalogText }}</p>
+                <div class="pd-suggested-price">
+                  @if (p.hasActiveDiscount && p.originalPrice) {
+                    <span class="pd-sug-price-original">{{ p.originalPrice | appCurrency }}</span>
+                    <span class="pd-sug-price-current pd-sug-price--discounted">{{ p.price | appCurrency }}</span>
+                  } @else {
+                    <span class="pd-sug-price-current">{{ p.price | appCurrency }}</span>
+                  }
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div><!-- end pd-main-col -->
+    </div><!-- end pd-layout -->
+  </div><!-- end pd-container -->
+</section>
+
+}
+
+<!-- ===== LIGHTBOX ===== -->
+@if (lightboxOpen) {
+<div class="lb-backdrop" (click)="closeLightbox()" role="dialog" aria-modal="true">
+  <div class="lb-panel" (click)="$event.stopPropagation()">
+
+    <button class="lb-close" (click)="closeLightbox()" [attr.aria-label]="'ARIA_LABELS.CLOSE' | translate">
+      <mat-icon>close</mat-icon>
+    </button>
+
+    <div class="lb-counter">{{ lightboxIndex + 1 }} / {{ allImages.length }}</div>
+
+    <div class="lb-image-area">
+      <button class="lb-nav lb-nav--left" (click)="lightboxPrev()" *ngIf="allImages.length > 1" [attr.aria-label]="'ARIA_LABELS.PREVIOUS' | translate">
+        <mat-icon>chevron_left</mat-icon>
+      </button>
+      <img class="lb-img" [src]="allImages[lightboxIndex]" [alt]="product?.name | catalogText" />
+      <button class="lb-nav lb-nav--right" (click)="lightboxNext()" *ngIf="allImages.length > 1" [attr.aria-label]="'ARIA_LABELS.NEXT' | translate">
+        <mat-icon>chevron_right</mat-icon>
+      </button>
+    </div>
+
+    <div class="lb-thumbs" *ngIf="allImages.length > 1">
+      <img *ngFor="let img of allImages; let i = index; trackBy: trackByIndex"
+           [src]="img"
+           [class.lb-thumb--active]="i === lightboxIndex"
+           class="lb-thumb"
+           (click)="lightboxIndex = i"
+           [alt]="'Image ' + (i + 1)" />
+    </div>
+
+  </div>
+</div>
+}
+
+} @else {
 ﻿@if (product) {
 <section class="pd-section">
   <div class="pd-container">
@@ -90,6 +389,34 @@
               }
             </div>
 
+            <!-- Colour the piece is printed in -->
+            @if (colorOptions.length && !accountService.isAdmin()) {
+              <div class="pd-colors" role="radiogroup" [attr.aria-label]="'PRODUCT.COLOR_LABEL' | translate">
+                <span class="pd-colors-label">{{ 'PRODUCT.COLOR_LABEL' | translate }}: <strong>{{ ('COLORS.' + selectedColor) | translate }}</strong></span>
+                <div class="pd-colors-list">
+                  @for (color of colorOptions; track color) {
+                    <button type="button" class="pd-color" role="radio" [class.is-selected]="color === selectedColor"
+                      [attr.aria-checked]="color === selectedColor" [attr.aria-label]="('COLORS.' + color) | translate"
+                      [title]="('COLORS.' + color) | translate" (click)="selectColor(color)">
+                      <span class="pd-color-dot" [style.background]="swatch(color)"></span>
+                    </button>
+                  }
+                </div>
+              </div>
+            }
+
+            <!-- Personalization: name printed on the piece -->
+            @if (product.isPersonalizable && !accountService.isAdmin()) {
+              <label class="pd-personalize">
+                <span class="pd-personalize-label">{{ 'PRODUCT.PERSONALIZATION_LABEL' | translate }}</span>
+                <input class="pd-personalize-input" type="text" autocomplete="off" spellcheck="false"
+                  [value]="personalization" [attr.maxlength]="personalizationMax"
+                  [placeholder]="'PRODUCT.PERSONALIZATION_PLACEHOLDER' | translate"
+                  (input)="onPersonalizationInput($any($event.target).value)">
+                <span class="pd-personalize-hint">{{ 'PRODUCT.PERSONALIZATION_HINT' | translate: { max: personalizationMax } }}</span>
+              </label>
+            }
+
             <!-- Quantity + Add to Cart + Wishlist -->
             <div class="pd-actions-row" *ngIf="!accountService.isAdmin()">
               <div class="pd-qty-control">
@@ -102,20 +429,20 @@
                 </button>
               </div>
 
-              <button class="pd-add-cart-btn" (click)="updateCart()"
-                [disabled]="quantity === quantityInCart || product.quantityInStock === 0">
+              <button class="pd-add-cart-btn" (click)="updateCart($event)"
+                [disabled]="needsName || quantity === quantityInCart || product.quantityInStock === 0">
                 <mat-icon>shopping_cart</mat-icon>
                 {{ getButtonText() | translate }}
               </button>
 
-              <button class="pd-wishlist-btn" *ngIf="accountService.currentUser() && !accountService.isAdmin()" [class.text-favorite]="isFavourite" [class.text-gray-400]="!isFavourite" (click)="toggleFavorite()" [attr.aria-label]="'ARIA_LABELS.WISHLIST' | translate">
+              <button class="pd-wishlist-btn" *ngIf="accountService.currentUser() && !accountService.isAdmin()" [class.text-favorite]="isFavourite" [class.text-gray-400]="!isFavourite" (click)="toggleFavorite($event)" [attr.aria-label]="'ARIA_LABELS.WISHLIST' | translate">
                 <mat-icon>{{ isFavourite ? 'favorite' : 'favorite_border' }}</mat-icon>
               </button>
             </div>
 
             <!-- Buy Now -->
             <button class="pd-buy-now-btn" *ngIf="!accountService.isAdmin()" (click)="buyNow()"
-              [disabled]="product.quantityInStock === 0">
+              [disabled]="needsName || product.quantityInStock === 0">
               {{ 'PRODUCT.BUY_NOW' | translate }}
             </button>
 
@@ -239,4 +566,6 @@
 
   </div>
 </div>
+}
+
 }

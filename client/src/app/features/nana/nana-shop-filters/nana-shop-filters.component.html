@@ -1,0 +1,135 @@
+<!--
+  Wide screens (1280px+): visible wrapping categories, then search, price and sort.
+  Phones and tablets: search and a Filter button; the button opens a standard filter sheet.
+-->
+<div class="toolbar">
+  <nav class="types wide-only" [attr.aria-label]="'NANA.CATEGORIES' | translate">
+    <button type="button" [class.active]="!activeTypes().length" [attr.aria-pressed]="!activeTypes().length" (click)="showAll()">
+      {{ 'NANA.ALL' | translate }}
+    </button>
+    @for (type of types(); track type) {
+      <button type="button" [class.active]="isActive(type)" [attr.aria-pressed]="isActive(type)" (click)="toggleType(type)">
+        {{ type | catalogText }}
+      </button>
+    }
+  </nav>
+
+  <div class="tools">
+    <label class="control search">
+      <app-noli-icon name="search" />
+      <span class="sr-only">{{ 'NANA.SEARCH' | translate }}</span>
+      <input #searchInput type="search" [value]="search()" [placeholder]="'NANA.SEARCH' | translate" autocomplete="off" enterkeyhint="search"
+        (input)="onSearchInput(searchInput.value)" (keydown.escape)="searchInput.value = ''; onSearchInput('')" />
+      @if (searchInput.value) {
+        <button type="button" class="clear-search" (click)="searchInput.value = ''; onSearchInput(''); searchInput.focus()"
+          [attr.aria-label]="'COMMON.CLOSE' | translate"><app-noli-icon name="close" /></button>
+      }
+    </label>
+
+    <div class="price wide-only" role="group" [attr.aria-label]="'NANA.PRICE' | translate">
+      <input #minWide class="control" type="number" min="0" inputmode="decimal" [value]="minPrice()" [placeholder]="('NANA.PRICE' | translate) + ' ' + ('NANA.FROM' | translate)"
+        [attr.aria-label]="('NANA.PRICE' | translate) + ' ' + ('NANA.FROM' | translate)" (change)="applyPrice(minWide.value, maxWide.value)" />
+      <input #maxWide class="control" type="number" min="0" inputmode="decimal" [value]="maxPrice()" [placeholder]="'NANA.TO' | translate"
+        [attr.aria-label]="('NANA.PRICE' | translate) + ' ' + ('NANA.TO' | translate)" (change)="applyPrice(minWide.value, maxWide.value)" />
+    </div>
+    @if (hasActiveDiscounts() || discountedOnly()) {
+      <button type="button" class="control toggle wide-only" [class.active]="discountedOnly()" [attr.aria-pressed]="discountedOnly()" (click)="toggleDiscounted()">
+        {{ 'NANA.ON_SALE' | translate }}
+      </button>
+    }
+    @if (sortOptions().length) {
+      <label class="control sort wide-only">
+        <span class="sr-only">{{ 'NANA.SORT' | translate }}</span>
+        <select #sortSelect (change)="applySort(sortSelect.value)">
+          @for (option of sortOptions(); track option.label; let i = $index) {
+            <option [value]="i" [selected]="i === sortIndex()">{{ option.label | translate }}</option>
+          }
+        </select>
+      </label>
+    }
+
+    <button type="button" class="control more narrow-only" [class.active]="activeCount() > 0" (click)="openSheet()"
+      aria-haspopup="dialog" [attr.aria-expanded]="panelOpen()" aria-controls="nana-filter-sheet">
+      <app-noli-icon name="filter" />
+      <span>{{ 'NANA.FILTER' | translate }}</span>
+      @if (activeCount()) { <span class="count">{{ activeCount() }}</span> }
+    </button>
+  </div>
+</div>
+
+@if (chips().length) {
+  <div class="chips">
+    @for (chip of chips(); track chip.label) {
+      <button type="button" class="chip" (click)="remove(chip)" [attr.aria-label]="'NANA.REMOVE_FILTER' | translate: { name: chip.label }">
+        {{ chip.label | catalogText }}
+        <app-noli-icon name="close" />
+      </button>
+    }
+    <button type="button" class="clear" (click)="clearAll()">{{ 'NANA.CLEAR_ALL' | translate }}</button>
+  </div>
+}
+
+@if (panelOpen()) {
+  <div class="sheet-backdrop narrow-only" (click)="closeSheet()"></div>
+  <section id="nana-filter-sheet" class="sheet narrow-only" role="dialog" aria-modal="true" [attr.aria-label]="'NANA.FILTER' | translate"
+    (keydown.escape)="closeSheet()">
+    <header class="sheet-head">
+      <h2>{{ 'NANA.FILTER' | translate }}</h2>
+      <button type="button" class="sheet-close" (click)="closeSheet()" [attr.aria-label]="'COMMON.CLOSE' | translate"><app-noli-icon name="close" /></button>
+    </header>
+
+    <div class="sheet-body">
+      <fieldset class="group">
+        <legend>{{ 'NANA.CATEGORIES' | translate }}</legend>
+        <div class="pills">
+          <button type="button" class="control" [class.active]="!activeTypes().length" [attr.aria-pressed]="!activeTypes().length" (click)="showAll()">
+            {{ 'NANA.ALL' | translate }}
+          </button>
+          @for (type of types(); track type) {
+            <button type="button" class="control" [class.active]="isActive(type)" [attr.aria-pressed]="isActive(type)" (click)="toggleType(type)">
+              {{ type | catalogText }}
+            </button>
+          }
+        </div>
+      </fieldset>
+
+      <fieldset class="group">
+        <legend>{{ 'NANA.PRICE' | translate }}</legend>
+        <div class="price">
+          <input #minInput class="control" type="number" min="0" inputmode="decimal" [value]="minPrice()" [placeholder]="'NANA.FROM' | translate"
+            [attr.aria-label]="('NANA.PRICE' | translate) + ' ' + ('NANA.FROM' | translate)" (change)="applyPrice(minInput.value, maxInput.value)" />
+              <input #maxInput class="control" type="number" min="0" inputmode="decimal" [value]="maxPrice()" [placeholder]="'NANA.TO' | translate"
+            [attr.aria-label]="('NANA.PRICE' | translate) + ' ' + ('NANA.TO' | translate)" (change)="applyPrice(minInput.value, maxInput.value)" />
+        </div>
+      </fieldset>
+
+      @if (sortOptions().length) {
+        <fieldset class="group">
+          <legend>{{ 'NANA.SORT' | translate }}</legend>
+          <div class="pills">
+            @for (option of sortOptions(); track option.label; let i = $index) {
+              <button type="button" class="control" [class.active]="i === sortIndex()" [attr.aria-pressed]="i === sortIndex()" (click)="applySort('' + i)">
+                {{ option.label | translate }}
+              </button>
+            }
+          </div>
+        </fieldset>
+      }
+
+      @if (hasActiveDiscounts() || discountedOnly()) {
+        <fieldset class="group">
+          <div class="pills">
+            <button type="button" class="control" [class.active]="discountedOnly()" [attr.aria-pressed]="discountedOnly()" (click)="toggleDiscounted()">
+              {{ 'NANA.ON_SALE' | translate }}
+            </button>
+          </div>
+        </fieldset>
+      }
+    </div>
+
+    <footer class="sheet-foot">
+      <button type="button" class="link" (click)="clearAll()" [disabled]="!activeCount()">{{ 'NANA.CLEAR_ALL' | translate }}</button>
+      <button type="button" class="primary" (click)="closeSheet()">{{ 'NANA.SHOW_RESULTS' | translate }}</button>
+    </footer>
+  </section>
+}

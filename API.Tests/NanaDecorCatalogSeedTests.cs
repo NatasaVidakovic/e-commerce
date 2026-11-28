@@ -1,0 +1,225 @@
+using Core.Entities;
+using Core.Entities.OrderAggregate;
+using API.Controllers;
+using Infrastructure.Data;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Diagnostics;
+using Microsoft.Extensions.Logging.Abstractions;
+using System.Security.Claims;
+
+namespace API.Tests;
+
+public class NanaDecorCatalogSeedTests
+{
+    [Fact]
+    public async Task Seed_adds_the_active_catalogue_once_and_leaves_withdrawn_pieces_out()
+    {
+        await using var context = CreateContext();
+
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        await NanaDecorCatalogSeed.SeedAsync(context);
+
+        var products = await context.Products.Include(p => p.Images).Include(p => p.ProductType).ToListAsync();
+        Assert.Equal(98, products.Count);
+        Assert.Equal(98, products.Select(p => p.Name).Distinct().Count());
+        Assert.DoesNotContain(products, p => p.Name == "Rebrasta klizna kutija");
+        Assert.DoesNotContain(products, p => p.Name is "Orašar" or "Polarni medvjed" or "Flusso skulptura" or "Jelen");
+        Assert.Contains(products, p => p.Name == "Saksije na drvenoj šipki" && p.ProductType.Name == "Zidne saksije");
+        Assert.All(products, p =>
+        {
+            Assert.Equal("Nana", p.Brand);
+            Assert.StartsWith("/brand/nana/products/decor/", p.PictureUrl);
+            Assert.NotEmpty(p.Images);
+            Assert.Equal(p.PictureUrl, p.Images.Single(i => i.IsPrimary).Url);
+            Assert.Equal(["white", "pink", "beige", "olive"], p.GetColorOptions());
+        });
+        Assert.Equal(6, products.Count(p => p.IsPersonalizable));
+    }
+
+    [Fact]
+    public async Task Seed_reuses_existing_type_and_skips_existing_product()
+    {
+        await using var context = CreateContext();
+        var lamps = new ProductType { Name = "Lampe" };
+        context.ProductTypes.Add(lamps);
+        context.Products.Add(new Product
+        {
+            Name = "Cumulis lampa", Description = "Postojeći opis", Price = 1m, PictureUrl = "/x.jpg",
+            ProductType = lamps, Brand = "Nana"
+        });
+        await context.SaveChangesAsync();
+
+        await NanaDecorCatalogSeed.SeedAsync(context);
+
+        Assert.Equal(1, await context.ProductTypes.CountAsync(t => t.Name == "Lampe"));
+        var existing = await context.Products.SingleAsync(p => p.Name == "Cumulis lampa");
+        Assert.Equal("Postojeći opis", existing.Description);
+        Assert.Equal(98, await context.Products.CountAsync());
+    }
+
+    [Fact]
+    public async Task Seed_refreshes_managed_products_and_archives_rejected_designs_without_deleting_them()
+    {
+        await using var context = CreateContext();
+        var type = new ProductType { Name = "Figurice" };
+        var rejected = new Product
+        {
+            Name = "Mačka koja zijeva", Description = "Originalni opis", Price = 19,
+            PictureUrl = "/brand/nana/products/decor/macka-figurica-1.jpg", Brand = "Nana",
+            ProductType = type, QuantityInStock = 12, IsSuggested = true
+        };
+        var retained = new Product
+        {
+            Name = "Saćasta vaza", Description = "Stari opis", Price = 1,
+            PictureUrl = "/brand/nana/products/decor/curved-vaza-studio.png", Brand = "Nana",
+            ProductType = type, QuantityInStock = 7
+        };
+        retained.Images.Add(new ProductImage { Url = retained.PictureUrl, AltText = retained.Name, IsPrimary = true });
+        context.Products.AddRange(rejected, retained);
+        await context.SaveChangesAsync();
+        var retainedId = retained.Id;
+        var rejectedId = rejected.Id;
+
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        await NanaDecorCatalogSeed.SeedAsync(context);
+
+        Assert.Equal(98, await context.Products.CountAsync(p => p.Brand == "Nana"));
+        Assert.Equal(NanaDecorCatalogSeed.ArchivedBrand, (await context.Products.FindAsync(rejectedId))!.Brand);
+        Assert.Equal(0, rejected.QuantityInStock);
+        Assert.False(rejected.IsSuggested);
+        Assert.Equal(retainedId, retained.Id);
+        Assert.Equal(7, retained.QuantityInStock);
+        Assert.Equal("Vaze", retained.ProductType.Name);
+        Assert.True(retained.Price > 1);
+        Assert.Equal(retained.PictureUrl, retained.Images.Single(i => i.IsPrimary).Url);
+        Assert.Equal(retained.Images.Count, retained.Images.Select(i => i.Url).Distinct().Count());
+        Assert.EndsWith("curved-vaza-studio.png", retained.PictureUrl);
+    }
+
+    [Theory]
+    [InlineData("Rebrasta klizna kutija", "rebrasta-klizna-kutija-studio.webp")]
+    [InlineData("Orašar", "orasar-studio.png")]
+    public async Task Seed_keeps_only_the_owner_rejected_product_withdrawn(string name, string image)
+    {
+        await using var context = CreateContext();
+        var product = new Product
+        {
+            Name = name, Description = "Sačuvani opis", Price = 15,
+            PictureUrl = "/brand/nana/products/decor/" + image,
+            Brand = "Nana", ProductType = new ProductType { Name = "Odlaganje" },
+            QuantityInStock = 9, IsSuggested = true, IsBestSelling = true, IsBestReviewed = true
+        };
+        context.Products.Add(product);
+        await context.SaveChangesAsync();
+        var id = product.Id;
+
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        await NanaDecorCatalogSeed.SeedAsync(context);
+
+        Assert.Equal(99, await context.Products.CountAsync());
+        Assert.Equal(id, product.Id);
+        Assert.Equal(Product.ArchivedBrand, product.Brand);
+        Assert.Equal(0, product.QuantityInStock);
+        Assert.False(product.IsSuggested || product.IsBestSelling || product.IsBestReviewed);
+        Assert.Equal("Sačuvani opis", product.Description);
+    }
+
+    [Fact]
+    public async Task Seed_reactivates_original_ids_and_stock_without_resetting_subsequent_stock_changes()
+    {
+        await using var context = CreateContext();
+        var product = new Product
+        {
+            Name = "Cumulis lampa", Description = "Arhiva", Price = 1,
+            PictureUrl = "/brand/nana/products/decor/cumulis-lampa-studio.png",
+            Brand = Product.ArchivedBrand, QuantityInStock = 0,
+            ProductType = new ProductType { Name = "Lampe" }
+        };
+        context.Products.Add(product);
+        await context.SaveChangesAsync();
+        var id = product.Id;
+
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        Assert.Equal(id, product.Id);
+        Assert.Equal("Nana", product.Brand);
+        Assert.Equal(12, product.QuantityInStock);
+
+        product.QuantityInStock = 5;
+        await context.SaveChangesAsync();
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        Assert.Equal(5, product.QuantityInStock);
+        Assert.Equal(98, await context.Products.CountAsync());
+    }
+
+    [Theory]
+    [InlineData(null)]
+    [InlineData("User")]
+    public async Task Archived_details_and_image_gallery_are_not_public(string? role)
+    {
+        await using var context = CreateContext();
+        var product = new Product
+        {
+            Name = "Povučeni proizvod", Description = "Arhiva", Price = 15,
+            PictureUrl = "/archived.webp", Brand = Product.ArchivedBrand,
+            ProductType = new ProductType { Name = "Odlaganje" }
+        };
+        context.Products.Add(product);
+        await context.SaveChangesAsync();
+        var controller = new ProductsController(new UnitOfWork(context), null!, null!, null!, NullLogger<ProductsController>.Instance)
+        {
+            ControllerContext = new ControllerContext { HttpContext = new DefaultHttpContext() }
+        };
+        if (role is not null)
+            controller.HttpContext.User = new ClaimsPrincipal(new ClaimsIdentity([new Claim(ClaimTypes.Role, role)], "Test"));
+
+        Assert.IsType<NotFoundResult>((await controller.GetProduct(product.Id)).Result);
+        Assert.IsType<NotFoundResult>((await controller.GetProductImages(product.Id)).Result);
+    }
+
+    private static StoreContext CreateContext()
+    {
+        var options = new DbContextOptionsBuilder<StoreContext>()
+            .UseInMemoryDatabase(Guid.NewGuid().ToString())
+            .ConfigureWarnings(w => w.Ignore(InMemoryEventId.TransactionIgnoredWarning))
+            .Options;
+
+        var context = new StoreContext(options)
+        {
+            Products = null!,
+            ProductTypes = null!,
+            Addresses = null!,
+            DeliveryMethods = null!,
+            Orders = null!,
+            OrderItems = null!,
+            Reviews = null!,
+            Favourites = null!,
+            Discounts = null!,
+            Vouchers = null!,
+            VoucherStatusHistory = null!,
+            SiteSettings = null!,
+            Refunds = null!,
+            ProductImages = null!,
+            ShopSettings = null!
+        };
+
+        context.Products = context.Set<Product>();
+        context.ProductTypes = context.Set<ProductType>();
+        context.Addresses = context.Set<Address>();
+        context.DeliveryMethods = context.Set<DeliveryMethod>();
+        context.Orders = context.Set<Order>();
+        context.OrderItems = context.Set<OrderItem>();
+        context.Reviews = context.Set<Review>();
+        context.Favourites = context.Set<Favourite>();
+        context.Discounts = context.Set<Discount>();
+        context.Vouchers = context.Set<Voucher>();
+        context.VoucherStatusHistory = context.Set<VoucherStatusHistory>();
+        context.SiteSettings = context.Set<SiteSettings>();
+        context.Refunds = context.Set<Refund>();
+        context.ProductImages = context.Set<ProductImage>();
+        context.ShopSettings = context.Set<ShopSettings>();
+
+        return context;
+    }
+}

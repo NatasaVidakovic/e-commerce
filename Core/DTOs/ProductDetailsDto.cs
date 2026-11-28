@@ -20,6 +20,8 @@ public class ProductDetailsDto
     public int QuantityInStock { get; set; } = 0;
     public int Id { get; set; } = 0;
     public float Rating { get; set; } = 0;
+    public bool IsPersonalizable { get; set; }
+    public IReadOnlyList<string> ColorOptions { get; set; } = [];
 
     public List<ReviewDto> Reviews { get; set; } = [];
     public List<ProductImageDto> Images { get; set; } = [];

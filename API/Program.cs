@@ -15,6 +15,7 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Google;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Antiforgery;
+using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Data.SqlClient;
@@ -98,11 +99,25 @@ builder.Services.AddSwaggerGen(c =>
 });
 
 
-builder.Services.AddDbContext<StoreContext>(opt =>
+// Database:Provider = Postgres runs the same model on PostgreSQL (Supabase) with its own migrations;
+// anything else keeps SQL Server.
+if (PostgresStoreContext.IsSelected(builder.Configuration["Database:Provider"]))
 {
-    opt.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"),
-        b => b.MigrationsAssembly("Infrastructure"));
-});
+    PostgresStoreContext.UseLegacyTimestamps();
+    builder.Services.AddDbContext<StoreContext, PostgresStoreContext>(opt =>
+    {
+        opt.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"),
+            b => b.MigrationsAssembly("Infrastructure"));
+    });
+}
+else
+{
+    builder.Services.AddDbContext<StoreContext>(opt =>
+    {
+        opt.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"),
+            b => b.MigrationsAssembly("Infrastructure"));
+    });
+}
 builder.Services.AddScoped<IProductRepository, ProductRepository>();
 builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
@@ -235,7 +250,7 @@ builder.Services.AddSingleton<IConnectionMultiplexer>(config =>
     var connectionString = builder.Configuration.GetConnectionString("Redis")
         ?? throw new Exception("Cannot get redis connection string");
 
-    var configuration = ConfigurationOptions.Parse(connectionString, true);
+    var configuration = ParseRedisConnection(connectionString);
     configuration.SyncTimeout = 20000;
     configuration.AsyncTimeout = 20000;
     configuration.ConnectTimeout = 20000;
@@ -267,14 +282,19 @@ builder.Services.AddScoped<IResponseCacheService, ResponseCacheService>();
 builder.Services.AddScoped<IJsReportService, JsReportService>();
 builder.Services.AddHttpClient("JsReport");
 
-builder.Services.AddAuthentication()
-    .AddGoogle("Google", options =>
+var authentication = builder.Services.AddAuthentication();
+// Google sign-in only when it is configured: the authentication middleware initialises every remote
+// scheme on every request, so an empty ClientId would fail all requests, not just Google sign-in.
+if (!string.IsNullOrWhiteSpace(builder.Configuration["Google:ClientId"]) &&
+    !string.IsNullOrWhiteSpace(builder.Configuration["Google:ClientSecret"]))
+{
+    authentication.AddGoogle("Google", options =>
     {
-        options.ClientId = builder.Configuration["Google:ClientId"] ?? string.Empty;
-        options.ClientSecret = builder.Configuration["Google:ClientSecret"] ?? string.Empty;
+        options.ClientId = builder.Configuration["Google:ClientId"]!;
+        options.ClientSecret = builder.Configuration["Google:ClientSecret"]!;
         options.SignInScheme = IdentityConstants.ExternalScheme;
-
     });
+}
 
 builder.Services.AddAuthorization();
 builder.Services.AddIdentity<AppUser, IdentityRole>(options =>
@@ -327,12 +347,23 @@ builder.Services.ConfigureApplicationCookie(options =>
 });
 builder.Services.AddSignalR();
 
+// In a container the data protection keys (sign-in and antiforgery cookies, password reset tokens)
+// must survive restarts, otherwise every restart signs all customers out.
+var dataProtectionKeysPath = builder.Configuration["DataProtection:KeysPath"];
+if (!string.IsNullOrWhiteSpace(dataProtectionKeysPath))
+{
+    builder.Services.AddDataProtection()
+        .PersistKeysToFileSystem(new DirectoryInfo(dataProtectionKeysPath))
+        .SetApplicationName("WebShop");
+}
+
 builder.Services.Configure<ForwardedHeadersOptions>(options =>
 {
-    options.ForwardedHeaders =
-        ForwardedHeaders.XForwardedFor |
-        ForwardedHeaders.XForwardedProto |
-        ForwardedHeaders.XForwardedHost;
+    // Hosting proxies (Render, Vercel rewrites, Azure) terminate TLS; without X-Forwarded-Proto the API
+    // would treat requests as plain HTTP and the Secure antiforgery cookie would fail.
+    options.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto;
+    // Behind a frontend rewrite plus the host's own proxy the client address is two hops back.
+    options.ForwardLimit = builder.Configuration.GetValue<int?>("ForwardedHeaders:ForwardLimit") ?? 1;
 
     options.KnownNetworks.Clear();
     options.KnownProxies.Clear();
@@ -341,10 +372,8 @@ builder.Services.Configure<ForwardedHeadersOptions>(options =>
 
 var app = builder.Build();
 
-app.UseForwardedHeaders(new ForwardedHeadersOptions
-{
-    ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto
-});
+// Uses the options configured above; passing new options here would drop the cleared proxy lists.
+app.UseForwardedHeaders();
 
 if (!app.Environment.IsDevelopment())
 {
@@ -495,13 +524,26 @@ try
     var context = services.GetRequiredService<StoreContext>();
     var userManager = services.GetRequiredService<UserManager<AppUser>>();
 
-    // Only apply migrations in development environment
-    if (app.Environment.IsDevelopment())
+    // Migrations and seeding run in development, and in a hosted test environment that opts in with
+    // Database:MigrateOnStartup (for example a free Supabase database with no separate migration step).
+    if (app.Environment.IsDevelopment() || builder.Configuration.GetValue<bool>("Database:MigrateOnStartup"))
     {
         try
         {
             await ApplyMigrationsWithRetryAsync(context, logger);
             await context.SeedDataAsync(services);
+            // The 3D printed Nana catalog goes first: the Noli demo seed only fills an empty store.
+            // The seed resets prices and texts of its products, so a live shop sets
+            // NanaDemo:OnlyIntoEmptyStore and keeps the administrator's later changes.
+            if (builder.Configuration.GetValue<bool>("NanaDemo:SeedCatalog") &&
+                (!builder.Configuration.GetValue<bool>("NanaDemo:OnlyIntoEmptyStore") || !await context.Products.AnyAsync()))
+            {
+                await NanaDecorCatalogSeed.SeedAsync(context);
+            }
+            if (builder.Configuration.GetValue<bool>("NoliDemo:SeedCatalog"))
+            {
+                await NoliCatalogSeed.SeedAsync(context);
+            }
             logger.LogInformation("Database setup completed successfully.");
         }
         catch (SqlException ex) when (ex.Number == 1801) // Database already exists
@@ -580,4 +622,38 @@ static SameSiteMode GetProductionCookieSameSite(IConfiguration configuration)
     return string.Equals(frontendUri.Host, apiUri.Host, StringComparison.OrdinalIgnoreCase)
         ? SameSiteMode.Strict
         : SameSiteMode.None;
+}
+
+// Hosted Redis services (Render Key Value, Upstash) hand out redis:// or rediss:// URLs, while
+// StackExchange.Redis parses "host:port,option=value". Accept both.
+static ConfigurationOptions ParseRedisConnection(string connectionString)
+{
+    // "redis:6379,password=..." also parses as a URI (scheme "redis", no host), so require "://".
+    if (!connectionString.Contains("://", StringComparison.Ordinal) ||
+        !Uri.TryCreate(connectionString, UriKind.Absolute, out var uri) ||
+        (uri.Scheme != "redis" && uri.Scheme != "rediss"))
+    {
+        return ConfigurationOptions.Parse(connectionString, true);
+    }
+
+    var options = new ConfigurationOptions { Ssl = uri.Scheme == "rediss" };
+    options.EndPoints.Add(uri.Host, uri.Port > 0 ? uri.Port : 6379);
+    if (options.Ssl)
+    {
+        options.SslHost = uri.Host;
+    }
+    if (!string.IsNullOrEmpty(uri.UserInfo))
+    {
+        var parts = uri.UserInfo.Split(':', 2);
+        if (parts.Length == 2)
+        {
+            options.User = Uri.UnescapeDataString(parts[0]);
+            options.Password = Uri.UnescapeDataString(parts[1]);
+        }
+        else
+        {
+            options.Password = Uri.UnescapeDataString(parts[0]);
+        }
+    }
+    return options;
 }

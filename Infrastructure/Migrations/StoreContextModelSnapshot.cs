@@ -560,6 +560,10 @@ namespace Infrastructure.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(450)");
 
+                    b.Property<string>("ColorOptions")
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
                     b.Property<string>("Description")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -568,6 +572,9 @@ namespace Infrastructure.Migrations
                         .HasColumnType("bit");
 
                     b.Property<bool>("IsBestSelling")
+                        .HasColumnType("bit");
+
+                    b.Property<bool>("IsPersonalizable")
                         .HasColumnType("bit");
 
                     b.Property<bool>("IsSuggested")
@@ -1209,6 +1216,14 @@ namespace Infrastructure.Migrations
                         {
                             b1.Property<int>("OrderItemId")
                                 .HasColumnType("int");
+
+                            b1.Property<string>("Color")
+                                .HasMaxLength(20)
+                                .HasColumnType("nvarchar(20)");
+
+                            b1.Property<string>("Personalization")
+                                .HasMaxLength(40)
+                                .HasColumnType("nvarchar(40)");
 
                             b1.Property<string>("PictureUrl")
                                 .IsRequired()

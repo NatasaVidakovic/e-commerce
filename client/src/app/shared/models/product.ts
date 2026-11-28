@@ -30,7 +30,22 @@ export type Product = {
   reviews?: ProductReview[];
   images?: ProductImage[];
   reviewsCount?: number;
+  /** The customer enters a name or short text that is printed on the piece. */
+  isPersonalizable?: boolean;
+  /** Colour keys the piece can be printed in; the first is the default. */
+  colorOptions?: string[];
 }
+
+/** Swatch colours for the colour keys; labels come from the COLORS translations. */
+export const PRODUCT_COLOR_SWATCHES: Readonly<Record<string, string>> = {
+  white: '#f7f5f1',
+  pink: '#e8b7bc',
+  beige: '#d9c4a6',
+  olive: '#7c7f57',
+};
+
+/** Same limit as ProductItemOrdered.PersonalizationMaxLength on the server. */
+export const PERSONALIZATION_MAX_LENGTH = 40;
 
 export type CreateProductRequest = {
   name: string;

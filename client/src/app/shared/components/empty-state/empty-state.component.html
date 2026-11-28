@@ -1,14 +1,12 @@
 @if (busyService.busyRequestCount === 0) {
-<div class="max-w-screen-xl mx-auto mt-32 px-10 py-4 rounded-lg shadow-md w-full" style="background-color: var(--color-surface);">
-    <div class="flex flex-col items-center justify-center py-12 w-full">
-        <mat-icon class="icon-display mb-8">{{ icon() }}</mat-icon>
+<div class="empty-state max-w-screen-xl mx-auto mt-32 px-10 py-4 w-full">
+    <div class="flex flex-col items-center justify-center py-12 w-full text-center">
+        <span class="empty-state__icon" aria-hidden="true"><mat-icon>{{ icon() }}</mat-icon></span>
 
-        <p class="text-lg font-semibold mb-4" style="color: var(--color-text-secondary);">
-            {{ message() }}
-        </p>
+        <p class="empty-state__message">{{ message() }}</p>
 
         @if (actionText()) {
-            <button mat-flat-button (click)="onAction()">
+            <button mat-flat-button class="empty-state__action" (click)="onAction()">
                 {{ actionText() }}
             </button>
         }

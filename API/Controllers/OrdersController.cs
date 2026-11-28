@@ -20,7 +20,7 @@ public class OrdersController(ICartService cartService, IUnitOfWork unit, StoreC
     [HttpPost]
     [AllowAnonymous]
     [EnableRateLimiting("order-create")]
-    public async Task<ActionResult<Order>> CreateOrder(CreateOrderDto orderDto)
+    public async Task<ActionResult<OrderDto>> CreateOrder(CreateOrderDto orderDto)
     {
         var isAuthenticated = User?.Identity?.IsAuthenticated == true;
         var email = isAuthenticated ? User!.GetEmail() : null;
@@ -123,11 +123,29 @@ public class OrdersController(ICartService cartService, IUnitOfWork unit, StoreC
                 }
             }
 
+            var personalization = string.IsNullOrWhiteSpace(item.Personalization) ? null : item.Personalization.Trim();
+            if (productItem.IsPersonalizable && personalization == null)
+                return BadRequest($"Enter a name for {productItem.Name}");
+            if (!productItem.IsPersonalizable) personalization = null;
+            if (personalization?.Length > ProductItemOrdered.PersonalizationMaxLength)
+                return BadRequest($"Name for {productItem.Name} is too long");
+
+            var colorOptions = productItem.GetColorOptions();
+            string? color = null;
+            if (colorOptions.Count > 0)
+            {
+                color = string.IsNullOrWhiteSpace(item.Color) ? colorOptions[0] : item.Color.Trim();
+                if (!colorOptions.Contains(color))
+                    return BadRequest($"Colour {color} is not available for {productItem.Name}");
+            }
+
             var itemOrdered = new ProductItemOrdered
             {
                 ProductId = item.ProductId,
                 ProductName = item.ProductName,
-                PictureUrl = item.PictureUrl
+                PictureUrl = item.PictureUrl,
+                Personalization = personalization,
+                Color = color
             };
 
             var orderItem = new OrderItem
@@ -192,7 +210,8 @@ public class OrdersController(ICartService cartService, IUnitOfWork unit, StoreC
         if (await context.SaveChangesAsync() > 0)
         {
             await transaction.CommitAsync();
-            return order;
+            // Return the same shape the client models (shippingPrice, string statuses) instead of the raw entity.
+            return order.ToDto();
         }
 
         return BadRequest("Problem creating order");

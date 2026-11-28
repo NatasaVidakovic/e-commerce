@@ -16,6 +16,10 @@
 @use 'swiper/css' as *;
 @use 'swiper/css/navigation' as *;
 @use 'swiper/css/pagination' as *;
+@use 'styles/noli';
+@use 'styles/lumen';
+@use 'styles/nana';
+@use 'styles/ui';
 
 // ============================================
 // GLOBAL RESPONSIVE FOUNDATION
@@ -57,6 +61,8 @@ body {
   color: var(--color-text-primary);
   transition: background-color 0.3s ease, color 0.3s ease;
   overflow-x: hidden;
+  // clip trims sideways overflow without turning body into a scroll container, so sticky bars work.
+  overflow-x: clip;
   margin: 0;
   padding: 0;
   font-size: $font-size-base;
@@ -1069,67 +1075,55 @@ table.mat-table {
     cursor: not-allowed !important;
   }
 
-  // Dark theme scrollbar styling
-  ::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
-  }
-
-  ::-webkit-scrollbar-track {
-    background: var(--color-bg-secondary);
-    border-radius: 4px;
+  // Dark theme scrollbars: same quiet design, a light thumb on no track.
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner {
+    background: transparent;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: var(--color-border-primary);
-    border-radius: 4px;
-    border: 1px solid var(--color-bg-secondary);
+    background: color-mix(in srgb, var(--color-text-primary) 20%, transparent);
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-clip: padding-box;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: var(--color-text-tertiary);
+    background-color: color-mix(in srgb, var(--color-text-primary) 36%, transparent);
   }
 
-  ::-webkit-scrollbar-corner {
-    background: var(--color-bg-secondary);
-  }
-
-  // Firefox scrollbar styling
   * {
     scrollbar-width: thin;
-    scrollbar-color: var(--color-border-primary) var(--color-bg-secondary);
+    scrollbar-color: color-mix(in srgb, var(--color-text-primary) 22%, transparent) transparent;
   }
 }
 
-// Light theme scrollbar styling (global - applies when not in dark theme)
+// Scrollbars (light): no track, just a thin soft thumb in the text colour that darkens on hover.
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
-::-webkit-scrollbar-track {
-  background: #f1f5f9;
-  border-radius: 4px;
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 4px;
-  border: 1px solid #f1f5f9;
+  background: color-mix(in srgb, var(--color-text-primary, #1f2937) 16%, transparent);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background-color: color-mix(in srgb, var(--color-text-primary, #1f2937) 32%, transparent);
 }
 
-::-webkit-scrollbar-corner {
-  background: #f1f5f9;
-}
-
-// Firefox scrollbar styling for light theme
+// Standard properties (Firefox, current Chromium)
 * {
   scrollbar-width: thin;
-  scrollbar-color: #cbd5e1 #f1f5f9;
+  scrollbar-color: color-mix(in srgb, var(--color-text-primary, #1f2937) 18%, transparent) transparent;
 }
 
 // Light theme number input scrollbar styling

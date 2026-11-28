@@ -32,7 +32,7 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
     public async Task<IActionResult> GetBestSellingProducts()
     {
         var bestSellingProducts = await productService.GetBestSellingProductsListAsync();
-        var dtos = bestSellingProducts.Select(p => p.ToDto()).ToList();
+        var dtos = bestSellingProducts.Where(p => p.Brand != Product.ArchivedBrand).Select(p => p.ToDto()).ToList();
         return Ok(dtos);
     }
 
@@ -42,7 +42,7 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
         try
         {
             var bestSellingProducts = await productService.GetBestSellingProductsListAsync();
-            var productIds = bestSellingProducts.Select(p => p.Id).ToList();
+            var productIds = bestSellingProducts.Where(p => p.Brand != Product.ArchivedBrand).Select(p => p.Id).ToList();
 
             model.InitialQuery = unit.Repository<Product>()
                 .ListAllQueryiableAsync()
@@ -90,7 +90,6 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
 
     #endregion
 
-    [Cached(1)]
     [HttpGet("{id}")]
     public async Task<ActionResult<ProductDetailsDto>> GetProduct(int id)
     {
@@ -101,7 +100,9 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
             .Include(p => p.Discounts)
             .FirstOrDefaultAsync(p => p.Id == id);
 
-        if (productEntity == null) return NotFound();
+        if (productEntity == null ||
+            (string.Equals(productEntity.Brand, Product.ArchivedBrand, StringComparison.OrdinalIgnoreCase) && !User.IsInRole("Admin")))
+            return NotFound();
 
         var reviews = await reviewService.GetReviewsForProductId(id);
         var reviewsDto = reviews.Select(review => review.ToDto()).ToList();
@@ -244,6 +245,8 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
             .Include(p => p.ProductType)
             .Include(p => p.Images);
 
+        if (!User.IsInRole("Admin")) query = query.Where(p => p.Brand != Product.ArchivedBrand);
+
         if (discountId.HasValue)
         {
             var discountedProductIds = await unit.Repository<Discount>()
@@ -290,7 +293,7 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
     public async Task<IActionResult> GetBestReviewedProducts()
     {
         var bestReviewed = await productService.GetProductsByRatingAsync();
-        var list = bestReviewed.Select(p => new ProductRatingDto
+        var list = bestReviewed.Where(p => p.Item1.Brand != Product.ArchivedBrand).Select(p => new ProductRatingDto
         {
             Product = p.Item1.ToDto(),
             Rating = p.Item2,
@@ -305,7 +308,7 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
         try
         {
             var bestReviewed = await productService.GetProductsByRatingAsync();
-            var productsWithRating = bestReviewed.Select(p => new
+            var productsWithRating = bestReviewed.Where(p => p.Item1.Brand != Product.ArchivedBrand).Select(p => new
             {
                 Product = p.Item1,
                 Rating = p.Item2,
@@ -373,7 +376,7 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
     public async Task<IActionResult> GetSuggestedProducts()
     {
         var suggestedProducts = await productService.GetSuggestedProductsListAsync();
-        var dtos = suggestedProducts.Select(p => p.ToDto()).ToList();
+        var dtos = suggestedProducts.Where(p => p.Brand != Product.ArchivedBrand).Select(p => p.ToDto()).ToList();
         return Ok(dtos);
     }
 
@@ -383,7 +386,7 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
         try
         {
             var suggestedProducts = await productService.GetSuggestedProductsListAsync();
-            var productIds = suggestedProducts.Select(p => p.Id).ToList();
+            var productIds = suggestedProducts.Where(p => p.Brand != Product.ArchivedBrand).Select(p => p.Id).ToList();
 
             model.InitialQuery = unit.Repository<Product>()
                 .ListAllQueryiableAsync()
@@ -441,7 +444,9 @@ public class ProductsController(IUnitOfWork unit, IReviewService reviewService, 
             .Include(p => p.Images)
             .FirstOrDefaultAsync(p => p.Id == productId);
 
-        if (product == null) return NotFound();
+        if (product == null ||
+            (string.Equals(product.Brand, Product.ArchivedBrand, StringComparison.OrdinalIgnoreCase) && !User.IsInRole("Admin")))
+            return NotFound();
 
         return Ok(product.Images.OrderBy(i => i.DisplayOrder)
             .Select(i => MapImageDto(i)).ToList());
