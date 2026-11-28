@@ -428,30 +428,39 @@ app-noli-icon {
   .nana-hero {
     margin-top: calc(var(--nana-header-height) + 4px);
   }
-  // Phones: the shelf photo on top, clear and unveiled; the words below on cream.
+  // Phones: the upright shelf photo fills the entrance; the leaf, the words and the button sit on its
+  // empty cream wall above the pieces, with no veil, so the photo stays clear.
   .nana-hero {
-    display: flex;
-    flex-direction: column;
-    background: var(--nana-card);
+    aspect-ratio: 10 / 17;
+    max-height: 780px;
   }
+  .hero-copy,
+  .hero-logo {
+    flex: none;
+  }
+  .hero-copy h1 {
+    font-size: 34px;
+  }
+  .hero-logo ::ng-deep .wordmark { font-size: 52px; }
+  .hero-logo ::ng-deep .emblem { width: 34px; height: 44px; }
   .hero-photos {
-    position: relative;
-    inset: auto;
-    z-index: 0;
     display: block;
-    aspect-ratio: 6 / 5;
   }
   .hero-photos img {
     display: none;
   }
   .hero-photos .hero-shelf {
     display: block;
+    object-position: center bottom;
     mix-blend-mode: normal;
   }
   .hero-veil {
+    height: 100%;
     min-height: 0;
-    padding: 24px 24px 36px;
-    gap: 18px;
+    // The column is reversed (leaf first), so flex-end puts the group at the top of the wall.
+    justify-content: flex-end;
+    padding: 28px 20px 0;
+    gap: 14px;
     background: none;
   }
   .hero-copy {
