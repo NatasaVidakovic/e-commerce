@@ -1,20 +1,30 @@
+<!--
+  Entrance: large photographs of printed pieces fill the band, a white veil lies over them,
+  the words sit on the left and the Nana leaf on the right.
+-->
 <section class="nana-hero" [class.text-only]="!showHeroImage()">
-  <div class="hero-copy">
-    @if (heroTitle()) {
-      <h1>{{ heroTitle() }}</h1>
-    } @else {
-      <h1>{{ 'NANA.HERO_TITLE_1' | translate }}<br />{{ 'NANA.HERO_TITLE_2' | translate }}</h1>
-    }
-    @if (heroSubtitle()) {
-      <p>{{ heroSubtitle() }}</p>
-    }
-    <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
-  </div>
   @if (showHeroImage()) {
-    <div class="hero-media">
-      <img [src]="heroImage()" [alt]="'NANA.HERO_ALT' | translate" fetchpriority="high" />
+    <div class="hero-photos" aria-hidden="true">
+      @for (photo of heroPhotos(); track photo) {
+        <img [src]="photo" alt="" fetchpriority="high" />
+      }
     </div>
   }
+  <div class="hero-veil">
+    <div class="hero-copy">
+      @if (heroTitle()) {
+        <h1>{{ heroTitle() }}</h1>
+      } @else {
+        <h1>{{ 'NANA.HERO_TITLE_1' | translate }} <em>{{ 'NANA.HERO_TITLE_2' | translate }}</em></h1>
+      }
+      <p>{{ heroSubtitle() || ('NANA.HERO_TEXT' | translate) }}</p>
+      <div class="hero-actions">
+        <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
+        <a routerLink="/about" class="hero-link">{{ 'NANA.STORY' | translate }}</a>
+      </div>
+    </div>
+    <app-nana-logo class="hero-logo" />
+  </div>
 </section>
 @if (collectionCategories.length) {
   <nav class="collection-categories" [attr.aria-label]="'NANA.CATEGORIES' | translate">
@@ -47,8 +57,13 @@
 }
 
 @if (collectionLoading && !collectionProducts.length) {
-  <div class="gallery" aria-hidden="true">
-    @for (i of [1, 2, 3, 4]; track i) { <div class="piece placeholder"></div> }
+  <!-- Loading: the category chips and the gallery, in the same places and sizes as the real ones. -->
+  <div class="collection-categories skeleton-chips" aria-hidden="true">
+    @for (w of [96, 64, 56, 68, 104, 92, 84]; track $index) { <span class="chip-placeholder" [style.width.px]="w"></span> }
+  </div>
+  <div class="gallery skeleton-gallery" role="status" aria-busy="true">
+    <span class="sr-only">{{ 'COMMON.LOADING' | translate }}</span>
+    @for (i of [0, 1, 2, 3, 4, 5, 6, 7]; track i) { <div class="piece placeholder" aria-hidden="true" [style.--i]="i"></div> }
   </div>
 }
 
@@ -59,20 +74,22 @@
   </div>
 }
 
-<section class="benefits" [attr.aria-label]="'NANA.BENEFITS' | translate">
-  @for (benefit of benefits; track benefit.icon) {
-    <div class="benefit">
-      <app-noli-icon [name]="benefit.icon" />
-      <div>
-        <h2>{{ benefit.title | translate }}</h2>
-        <p>{{ benefit.text | translate }}</p>
-      </div>
-    </div>
+<section class="packaging" [attr.aria-label]="'NANA.STORY_IN_HOME' | translate">
+  <h2 class="section-title">{{ 'NANA.STORY_IN_HOME' | translate }}</h2>
+  @for (item of packaging; track item.image) {
+    <img [src]="item.image" [alt]="item.alt | translate" loading="lazy" />
   }
 </section>
 
-<section class="packaging" [attr.aria-label]="'NANA.STORY_IN_HOME' | translate">
-  @for (item of packaging; track item.image) {
-    <img [src]="item.image" [alt]="item.alt | translate" loading="lazy" />
+<!-- How it reaches you closes the page, after every piece and the photos at home. -->
+<section class="benefits" [attr.aria-label]="'NANA.BENEFITS' | translate">
+  @for (benefit of benefits; track benefit.icon) {
+    <div class="benefit">
+      <span class="benefit-icon"><app-noli-icon [name]="benefit.icon" /></span>
+      <div>
+        <h3>{{ benefit.title | translate }}</h3>
+        <p>{{ benefit.text | translate }}</p>
+      </div>
+    </div>
   }
 </section>

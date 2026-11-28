@@ -23,7 +23,7 @@ public static class NanaDecorCatalogSeed
     private static readonly string[] Categories =
     [
         "Lampe", "Vaze", "Saksije", "Zidne saksije", "Svijećnjaci", "Odlaganje", "Organizacija", "Kuhinja i kupatilo",
-        "Podmetači", "Okviri za slike", "Novogodišnji ukrasi", "Straničnici", "S imenom"
+        "Podmetači", "Okviri za slike", "Novogodišnji ukrasi", "Straničnici"
     ];
 
     private static Piece[] ReadCollection()

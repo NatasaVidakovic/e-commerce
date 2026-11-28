@@ -962,7 +962,7 @@
     "personalizable": true,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -976,7 +976,7 @@
     "personalizable": true,
     "suggested": false,
     "bestSelling": true,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -990,14 +990,14 @@
     "personalizable": true,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
     "name": "Ukras s imenom",
     "description": "Okrugli novogodišnji ukras s imenom koje upisuješ, iz jednog komada.",
     "price": 12,
-    "category": "S imenom",
+    "category": "Novogodišnji ukrasi",
     "slug": "ukras-s-imenom",
     "imageCount": 2,
     "primaryImage": "ukras-s-imenom-studio.png",
@@ -1018,7 +1018,7 @@
     "personalizable": true,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -1032,7 +1032,7 @@
     "personalizable": true,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {

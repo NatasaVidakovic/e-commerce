@@ -8,6 +8,10 @@
   align-items: center;
   gap: calc(10px * var(--nana-logo-scale, 1));
 }
+// The print layers are lighter than the outline, so the leaf reads first and the layers as its texture.
+.layers {
+  opacity: 0.55;
+}
 // Hosts can scale the whole mark with --nana-logo-scale.
 .emblem {
   width: calc(26px * var(--nana-logo-scale, 1));

@@ -7,7 +7,7 @@
     <button type="button" [class.active]="!activeTypes().length" [attr.aria-pressed]="!activeTypes().length" (click)="showAll()">
       {{ 'NANA.ALL' | translate }}
     </button>
-    @for (type of types(); track type) {
+    @for (type of orderedTypes(); track type) {
       <button type="button" [class.active]="isActive(type)" [attr.aria-pressed]="isActive(type)" (click)="toggleType(type)">
         {{ type | catalogText }}
       </button>
@@ -85,7 +85,7 @@
           <button type="button" class="control" [class.active]="!activeTypes().length" [attr.aria-pressed]="!activeTypes().length" (click)="showAll()">
             {{ 'NANA.ALL' | translate }}
           </button>
-          @for (type of types(); track type) {
+          @for (type of orderedTypes(); track type) {
             <button type="button" class="control" [class.active]="isActive(type)" [attr.aria-pressed]="isActive(type)" (click)="toggleType(type)">
               {{ type | catalogText }}
             </button>

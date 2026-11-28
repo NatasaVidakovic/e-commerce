@@ -1130,10 +1130,40 @@ html[data-brand="nana"] {
       color: var(--nana-ink) !important;
     }
   }
-  .form-header .account-nana {
+  // Sign in and register: one leaf, one title, then the fields at an even rhythm.
+  :is(app-login .form-header .account-nana, app-register .register-nana) {
     display: block;
     width: fit-content;
-    margin: 0 auto 24px;
+    margin: 0 auto 14px;
+    --nana-logo-scale: 1.25;
+  }
+  app-login .form-header {
+    margin-bottom: 20px;
+  }
+  @layer utilities {
+    app-register mat-card {
+      margin-top: clamp(16px, 5vw, 64px) !important;
+    }
+  }
+  app-login .form-header h1,
+  app-register h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--nana-text-title2, 28px) !important;
+    font-weight: var(--nana-display-weight) !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.01em;
+    color: var(--nana-ink) !important;
+  }
+  // Material keeps room under each field for an error line; that room is the gap between fields.
+  app-login .login-form {
+    gap: 4px;
+  }
+  app-login .forgot-password-row {
+    margin: -6px 0 12px;
+  }
+  app-login .divider {
+    margin-block: 8px;
   }
   .signup-note {
     text-align: center;
@@ -1155,6 +1185,25 @@ html[data-brand="nana"] {
     }
     .pd-name {
       font-size: var(--nana-text-title1);
+    }
+    // The main photo takes the full width; the other photos follow as one row of small thumbnails.
+    .gallery-layout {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .gallery-main {
+      width: 100%;
+    }
+    .gallery-thumbs-col {
+      order: 2;
+      flex-direction: row;
+      max-height: none;
+      overflow-x: auto;
+      padding: 0;
+    }
+    .gallery-thumb {
+      width: 56px;
+      height: 56px;
     }
     // On phones the purchase controls ride in a translucent bar at the bottom, always within reach.
     .pd-actions-row {

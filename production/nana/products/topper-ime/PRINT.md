@@ -1,6 +1,6 @@
 # Topper za tortu s imenom
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.
 
 Dizajn: 3 Line Cake Topper Generator – Number/Name/Text — OS3D_Official
 Izvor: https://makerworld.com/en/models/2641013-3-line-cake-topper-generator-number-name-text

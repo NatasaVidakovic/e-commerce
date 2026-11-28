@@ -1,36 +1,46 @@
 <article class="nana-about">
   <section class="about-intro">
-    <img class="about-image" src="/brand/nana/story/story-home.jpg" [alt]="'NANA.STORY_HOME_ALT' | translate" />
-    <div class="about-copy">
-      <h1>{{ 'NANA.ABOUT_TITLE' | translate }}</h1>
-      <p>{{ 'NANA.ABOUT_TEXT_1' | translate }}</p>
-      <p>{{ 'NANA.ABOUT_TEXT_2' | translate }}</p>
-      <div class="about-actions">
-        <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
-        @if (config().contactEmail) {
-          <a class="about-contact" [href]="'mailto:' + config().contactEmail">{{ config().contactEmail }}</a>
-        }
-      </div>
-      @if (config().socialMediaLinks.length) {
-        <div class="about-social">
-          @for (link of config().socialMediaLinks; track link.platform) {
-            <a [href]="link.url" target="_blank" rel="noopener noreferrer">{{ link.platform }}</a>
-          }
-        </div>
-      }
-    </div>
+    <app-nana-logo class="about-logo" [iconOnly]="true" />
+    <h1>{{ 'NANA.ABOUT_TITLE' | translate }}</h1>
+    <p>{{ 'NANA.ABOUT_TEXT_1' | translate }}</p>
   </section>
 
-  <!-- Real photographs of printed pieces: how they are made and where they end up. -->
-  <section class="about-steps" [attr.aria-label]="'NANA.STORY_STEPS' | translate">
-    @for (step of steps; track step.image) {
-      <figure class="about-step">
-        <img [src]="step.image" [alt]="step.alt | translate" loading="lazy" />
-        <figcaption>
-          <h2>{{ step.title | translate }}</h2>
-          <p>{{ step.text | translate }}</p>
-        </figcaption>
+  <!-- Real photographs of printed pieces on white, scattered like polaroids on a table. -->
+  <div class="polaroids" role="list" [attr.aria-label]="'NANA.ABOUT_PHOTOS' | translate">
+    @for (photo of polaroids; track photo.image; let i = $index) {
+      <figure class="polaroid" role="listitem" [attr.data-shape]="photo.shape" [style.--i]="i">
+        <img [src]="photo.image" [alt]="photo.name" loading="lazy" />
+        <figcaption>{{ photo.caption }}</figcaption>
       </figure>
     }
+  </div>
+
+  <!-- How an order travels: four plain steps with a thin arrow between them. -->
+  <section class="process" [attr.aria-label]="'NANA.STORY_STEPS' | translate">
+    <h2>{{ 'NANA.STORY_STEPS' | translate }}</h2>
+    <ol class="about-steps">
+      @for (step of steps; track step.icon; let i = $index; let last = $last) {
+        <li class="about-step">
+          <app-noli-icon class="step-icon" [name]="step.icon" />
+          <span class="step-number">0{{ i + 1 }}</span>
+          <h3>{{ step.label | translate }}</h3>
+          <p>{{ step.text | translate }}</p>
+        </li>
+        @if (!last) {
+          <li class="step-arrow" aria-hidden="true"><app-noli-icon name="arrow" /></li>
+        }
+      }
+    </ol>
   </section>
+
+  <div class="about-actions">
+    <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
+    @if (config().socialMediaLinks.length) {
+      <div class="about-social">
+        @for (link of config().socialMediaLinks; track link.platform) {
+          <a [href]="link.url" target="_blank" rel="noopener noreferrer">{{ link.platform }}</a>
+        }
+      </div>
+    }
+  </div>
 </article>

@@ -611,36 +611,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeOrder": 78,
     "homeSize": "small"
   },
-  "Slovo s imenom": {
-    "sourceUrl": "https://makerworld.com/en/models/1423975-customizable-parametric-name-letter-model",
-    "originalDesign": "Customizable parametric Name + Letter",
-    "designer": "stampa3dAVstudi",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "original-photo",
-    "homeOrder": 33,
-    "homeSize": "medium"
-  },
-  "Ime u pisanim slovima": {
-    "sourceUrl": "https://makerworld.com/en/models/1377642-custom-decorative-names",
-    "originalDesign": "Custom decorative names",
-    "designer": "3d.house.pt",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 62,
-    "homeSize": "small"
-  },
-  "Ime za policu": {
-    "sourceUrl": "https://makerworld.com/en/models/3148171-customizable-3d-name",
-    "originalDesign": "Nom 3D personnalisable",
-    "designer": "kikinou",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 61,
-    "homeSize": "small"
-  },
   "Ukras s imenom": {
     "sourceUrl": "https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name",
     "originalDesign": "Enfeite de Natal Personalizável com Nome",
@@ -649,26 +619,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 75,
-    "homeSize": "small"
-  },
-  "Držač za olovke s imenom": {
-    "sourceUrl": "https://makerworld.com/en/models/3381601-custom-name-pen-holder-desk-organizer-with-heart",
-    "originalDesign": "Custom Name Pen Holder Desk Organizer with Heart",
-    "designer": "GreedyDog",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "original-photo",
-    "homeOrder": 34,
-    "homeSize": "medium"
-  },
-  "Topper za tortu s imenom": {
-    "sourceUrl": "https://makerworld.com/en/models/2641013-3-line-cake-topper-generator-number-name-text",
-    "originalDesign": "3 Line Cake Topper Generator – Number/Name/Text",
-    "designer": "OS3D_Official",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 76,
     "homeSize": "small"
   },
   "Ovalna tacna": {

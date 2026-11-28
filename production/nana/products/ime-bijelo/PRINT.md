@@ -1,6 +1,6 @@
 # Ime za policu
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik je 28.11.2026. uklonio predmete s imenom; ostao je samo ukras s imenom među novogodišnjim ukrasima.
 
 Dizajn: Nom 3D personnalisable — kikinou
 Izvor: https://makerworld.com/en/models/3148171-customizable-3d-name

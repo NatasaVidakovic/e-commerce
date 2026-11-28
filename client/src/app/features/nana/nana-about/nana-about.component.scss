@@ -1,126 +1,233 @@
 :host {
   display: block;
 }
+// One centred column: the leaf, the title, one sentence, the four steps and the shop button.
 .nana-about {
   display: flex;
   flex-direction: column;
-  gap: clamp(48px, 8vw, 112px);
-  max-width: 1120px;
+  align-items: center;
+  gap: clamp(40px, 6vw, 72px);
+  max-width: 960px;
   margin: 0 auto;
-  padding: clamp(8px, 3vw, 40px) 0 clamp(24px, 4vw, 56px);
+  padding: clamp(24px, 5vw, 72px) 0 clamp(24px, 4vw, 56px);
+  text-align: center;
 }
 .about-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(28px, 6vw, 96px);
-}
-.about-image {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: var(--nana-radius-lg);
-  background: var(--nana-card);
-}
-.about-copy {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 18px;
+  align-items: center;
+  gap: 16px;
+}
+.about-logo {
+  --nana-logo-scale: 1.6;
+  margin-bottom: 4px;
 }
 h1 {
-  margin: 0 0 4px;
+  margin: 0;
   font-family: var(--font-display);
-  font-style: normal;
   font-weight: var(--nana-display-weight);
   font-size: var(--nana-text-title1);
   line-height: 1.08;
   letter-spacing: -0.01em;
   color: var(--nana-ink);
 }
-p {
-  max-width: 440px;
+.about-intro p {
+  max-width: 46ch;
   margin: 0;
   font-size: var(--nana-text-body);
   line-height: 1.65;
   color: var(--color-text-secondary);
 }
-.about-actions {
+
+// Polaroids scattered on a table: white frames, a deeper bottom edge for the name, each turned a little.
+.polaroids {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: 12px 24px;
-  margin-top: 12px;
+  // Wider than the text column, so all six fit on one scattered row on desktop.
+  width: min(1180px, calc(100vw - 2 * var(--nana-gutter)));
+  padding: 8px 0 16px;
 }
-.about-contact,
-.about-social a {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--nana-target);
-  font-size: var(--nana-text-subhead);
+.polaroid {
+  --tilt: 0deg;
+  --lift: 0px;
+  position: relative;
+  margin: 0 -14px;
+  padding: 10px 10px 0;
+  background: #fff;
+  border-radius: 3px;
+  box-shadow: 0 1px 2px #3d332c14, 0 14px 30px #3d332c1f;
+  transform: translateY(var(--lift)) rotate(var(--tilt));
+  transition: transform 0.4s var(--nana-ease-out), box-shadow 0.4s var(--nana-ease-out);
+  animation: drop 0.8s var(--nana-ease-out) both;
+  animation-delay: calc(var(--i, 0) * 80ms + 0.15s);
+}
+.polaroid img {
+  display: block;
+  object-fit: cover;
+  background: #f4f2ef;
+}
+.polaroid figcaption {
+  padding: 10px 4px 14px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  text-align: center;
   color: var(--color-text-secondary);
-  text-decoration: none;
-  overflow-wrap: anywhere;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
-.about-contact:hover,
-.about-social a:hover {
+.polaroid[data-shape="square"] img { width: 170px; height: 170px; }
+.polaroid[data-shape="tall"] img { width: 150px; height: 196px; }
+.polaroid[data-shape="wide"] img { width: 208px; height: 156px; }
+.polaroid[data-shape="square"] figcaption { max-width: 170px; }
+.polaroid[data-shape="tall"] figcaption { max-width: 150px; }
+.polaroid[data-shape="wide"] figcaption { max-width: 208px; }
+// Hand-placed angles and heights, so the row looks scattered rather than lined up.
+.polaroid:nth-child(1) { --tilt: -7deg; --lift: 18px; z-index: 1; }
+.polaroid:nth-child(2) { --tilt: 4deg; --lift: -14px; z-index: 3; }
+.polaroid:nth-child(3) { --tilt: -3deg; --lift: 22px; z-index: 2; }
+.polaroid:nth-child(4) { --tilt: 6deg; --lift: -10px; z-index: 4; }
+.polaroid:nth-child(5) { --tilt: -5deg; --lift: 16px; z-index: 2; }
+.polaroid:nth-child(6) { --tilt: 3deg; --lift: -18px; z-index: 1; }
+.polaroid:hover {
+  z-index: 10;
+  transform: translateY(calc(var(--lift) - 6px)) rotate(0deg) scale(1.04);
+  box-shadow: 0 2px 4px #3d332c14, 0 22px 44px #3d332c29;
+}
+@keyframes drop {
+  from { opacity: 0; transform: translateY(calc(var(--lift) - 24px)) rotate(0deg); }
+}
+
+// Order → make → pack → at your door: plain line icons, a number, a title and one sentence,
+// with a thin arrow between the steps. No card, no rings, no connecting line.
+.process {
+  width: 100%;
+}
+.process h2 {
+  margin: 0 0 clamp(28px, 4vw, 44px);
+  font-family: var(--font-display);
+  font-weight: var(--nana-display-weight);
+  font-size: var(--nana-text-title3, 22px);
   color: var(--nana-ink);
 }
-.about-social {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-app-noli-icon {
-  width: 16px;
-  height: 16px;
-}
 .about-steps {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(16px, 2.4vw, 32px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(8px, 2vw, 28px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 .about-step {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  margin: 0;
+  align-items: center;
+  flex: 0 1 180px;
+  min-width: 0;
 }
-.about-step img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: var(--nana-radius-lg);
-  background: var(--nana-card);
+.step-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--nana-brown);
 }
-.about-step h2 {
-  margin: 0 0 4px;
-  font-size: var(--nana-text-headline, 17px);
+.step-number {
+  margin-top: 18px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--color-text-tertiary);
+}
+.about-step h3 {
+  margin: 4px 0 6px;
+  font-family: var(--font-body);
+  font-size: var(--nana-text-callout);
   font-weight: 500;
   color: var(--nana-ink);
 }
 .about-step p {
+  max-width: 20ch;
+  margin: 0;
   font-size: var(--nana-text-subhead);
-  line-height: 1.55;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
 }
-@media (max-width: 899px) {
-  .about-intro {
-    grid-template-columns: 1fr;
-  }
-  .about-image {
-    aspect-ratio: 4 / 3;
+.step-arrow {
+  display: grid;
+  place-items: center;
+  height: 40px;
+  color: color-mix(in srgb, var(--nana-brown) 45%, transparent);
+}
+.step-arrow app-noli-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.about-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.about-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 18px;
+  a {
+    font-size: var(--nana-text-subhead);
+    color: var(--color-text-secondary);
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
 }
-@media (max-width: 767px) {
-  .nana-about {
-    padding-top: 8px;
-  }
+
+// Tablets: two loose rows of three.
+@media (max-width: 1023px) {
+  .polaroids { max-width: 640px; row-gap: 28px; }
+  .polaroid { margin: 0 -10px; }
+}
+// Phones: the steps run top to bottom, arrows pointing down; polaroids get smaller.
+@media (max-width: 639px) {
+  .polaroids { max-width: 360px; row-gap: 18px; }
+  .polaroid { margin: 0 -8px; padding: 6px 6px 0; }
+  .polaroid figcaption { padding: 6px 2px 9px; font-size: 11px; }
+  .polaroid[data-shape="square"] img { width: 112px; height: 112px; }
+  .polaroid[data-shape="tall"] img { width: 100px; height: 132px; }
+  .polaroid[data-shape="wide"] img { width: 136px; height: 102px; }
+  .polaroid[data-shape="square"] figcaption { max-width: 112px; }
+  .polaroid[data-shape="tall"] figcaption { max-width: 100px; }
+  .polaroid[data-shape="wide"] figcaption { max-width: 136px; }
+  // Steps run top to bottom, arrows pointing down.
   .about-steps {
-    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
   }
-  .about-step img {
-    aspect-ratio: 4 / 3;
+  .about-step {
+    flex: none;
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    column-gap: 18px;
+    align-items: center;
+    width: min(280px, 100%);
+    text-align: left;
   }
+  .step-icon { grid-row: 1 / 4; }
+  .step-number { margin: 0; }
+  .about-step h3 { margin: 0; }
+  .about-step p { max-width: none; }
+  .step-arrow {
+    width: min(280px, 100%);
+    height: 24px;
+    justify-items: start;
+    padding-left: 10px;
+  }
+  .step-arrow app-noli-icon { transform: rotate(90deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .polaroid { animation: none; transition: none; }
 }

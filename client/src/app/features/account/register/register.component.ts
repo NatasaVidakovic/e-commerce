@@ -10,6 +10,8 @@ import { SnackbarService } from '../../../core/services/snackbar.service';
 import { JsonPipe } from '@angular/common';
 import { TextInputComponent } from "../../../shared/components/text-input/text-input.component";
 import { TranslatePipe } from '@ngx-translate/core';
+import { BrandingService } from '../../../core/services/branding.service';
+import { NanaLogoComponent } from '../../../shared/components/nana-logo/nana-logo.component';
 
 @Component({
   selector: 'app-register',
@@ -18,7 +20,8 @@ import { TranslatePipe } from '@ngx-translate/core';
     ReactiveFormsModule,
     MatButton,
     TextInputComponent,
-    TranslatePipe
+    TranslatePipe,
+    NanaLogoComponent
 ],
   templateUrl: './register.component.html',
   styleUrl: './register.component.scss'
@@ -28,6 +31,7 @@ export class RegisterComponent {
   private accountService = inject(AccountService);
   private router = inject(Router);
   private snack = inject(SnackbarService);
+  readonly branding = inject(BrandingService);
   validationErrors: any[] = [];
 
   registerForm = this.fb.group({

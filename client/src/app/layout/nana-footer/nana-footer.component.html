@@ -1,13 +1,12 @@
+<!-- Shop, story, favourites and orders already live in the header and its menu; the footer only signs the page. -->
 <footer class="nana-footer">
   <a routerLink="/" class="footer-brand" [attr.aria-label]="'NANA.HOME' | translate"><app-nana-logo /></a>
-  <nav class="footer-links" [attr.aria-label]="'NOLI.NAV' | translate">
-    <a routerLink="/shop">{{ 'NANA.SHOP' | translate }}</a>
-    <a routerLink="/about">{{ 'NANA.STORY' | translate }}</a>
-    <a routerLink="/favourites">{{ 'NAVIGATION.FAVOURITES' | translate }}</a>
-    <a routerLink="/orders">{{ 'NAVIGATION.ORDERS' | translate }}</a>
-    @for (link of config().socialMediaLinks; track link.platform) {
-      <a [href]="link.url" target="_blank" rel="noopener noreferrer">{{ link.platform }}</a>
-    }
-  </nav>
+  @if (config().socialMediaLinks.length) {
+    <nav class="footer-links" aria-label="Social">
+      @for (link of config().socialMediaLinks; track link.platform) {
+        <a [href]="link.url" target="_blank" rel="noopener noreferrer">{{ link.platform }}</a>
+      }
+    </nav>
+  }
   <span class="copyright">© {{ currentYear }} Nana</span>
 </footer>

@@ -1079,3 +1079,42 @@
   a { text-decoration: underline; text-underline-offset: 3px; }
   .image-note { max-width: 42ch; }
 }
+
+// Loading skeleton for the studio product page: same two columns as the page itself.
+.pd-skeleton {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 72px);
+  align-items: start;
+  padding: clamp(16px, 3vw, 40px) 0;
+}
+.sk {
+  background: color-mix(in srgb, var(--nana-brown, #6b5a4e) 9%, transparent);
+  border-radius: 999px;
+  animation: sk-breathe 1.6s ease-in-out infinite;
+}
+.sk-photo {
+  aspect-ratio: 1;
+  border-radius: var(--nana-radius-lg, 18px);
+}
+.sk-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: clamp(0px, 3vw, 48px);
+}
+.sk-line { height: 14px; }
+.sk-title { height: 40px; width: 64%; border-radius: 12px; }
+.sk-swatches { display: flex; gap: 12px; margin-top: 8px; }
+.sk-swatch { width: 40px; height: 40px; border-radius: 50%; }
+.sk-button { height: 48px; margin-top: 8px; }
+@keyframes sk-breathe {
+  50% { opacity: 0.5; }
+}
+@media (max-width: 767px) {
+  .pd-skeleton { grid-template-columns: 1fr; }
+  .sk-info { padding-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sk { animation: none; }
+}

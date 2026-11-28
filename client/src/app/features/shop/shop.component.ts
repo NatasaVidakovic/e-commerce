@@ -81,7 +81,8 @@ export class ShopComponent implements OnInit, OnDestroy {
   hasActiveDiscounts = false;
 
   filterDefinitions: DynamicFilterDefinition[] = [];
-  readonly skeletonCards = Array.from({ length: 8 }, (_, i) => i);
+  // Ten cards fill two full rows of the five-column grid and whole rows at four and two columns too.
+  readonly skeletonCards = Array.from({ length: 10 }, (_, i) => i);
   sortOptions: DynamicSortOption[] = [
     { label: 'SHOP.SORT_OPTIONS.name', column: 'Name', ascending: true, descending: false },
     { label: 'SHOP.SORT_OPTIONS.priceAsc', column: 'Price', ascending: true, descending: false },
