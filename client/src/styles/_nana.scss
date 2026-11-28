@@ -1,30 +1,28 @@
 // Nana: white, quiet and sculptural. Soft washes, rounded corners and translucent materials,
 // arranged with Apple Human Interface principles: clarity, deference to the objects, and depth.
 html[data-brand="nana"] {
-  --nana-white: #ffffff;
-  --nana-ivory: #f8f6f3;
+  // Palette: white, cream and pearl for surfaces, dune sand for buttons and darker accents. No greys.
+  --nana-pearl: #f6f0e8;
+  --nana-sand: #dfcdb8;
+  --nana-sand-strong: #d2bca3;
   --nana-cream: #f5ece2;
-  --nana-stone: #ece8e4;
-  --nana-taupe: #ddd2ca;
-  --nana-mist: #e4e4e4;
   --nana-brown: #6b5a4e;
   --nana-ink: #4a4541;
-  --nana-line: #ece8e4;
+  --nana-line: #efe7dd;
   // Soft card surface from the Nana card system: a warm off-white wash.
   // Cards are a translucent wash with a hairline edge, so the page shows softly through them.
-  --nana-card: color-mix(in srgb, #f4f1ed 58%, transparent);
+  --nana-card: #f8f2ea;
   --nana-hairline: color-mix(in srgb, var(--nana-ink) 7%, transparent);
-  --nana-line-strong: #d9d2cc;
+  --nana-line-strong: #e2d5c6;
   --nana-radius: 12px;
   --nana-radius-lg: 18px;
-  --nana-soft: color-mix(in srgb, var(--nana-ink) 5%, transparent);
-  --nana-soft-strong: color-mix(in srgb, var(--nana-ink) 9%, transparent);
+  --nana-soft: var(--nana-pearl);
+  --nana-soft-strong: #eee3d6;
   --nana-paper: #ffffff;
   --nana-header-height: 64px;
   // Apple-style system: one page gutter, an 8pt rhythm, a clear type scale, 40/44px targets,
   // translucent materials and calm spring-like easing.
   --nana-gutter: clamp(20px, 5vw, 88px);
-  --nana-max: 1440px;
   --nana-target: 40px;
   --nana-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
   --nana-ease-out: cubic-bezier(0.32, 0.72, 0, 1);
@@ -54,40 +52,40 @@ html[data-brand="nana"] {
   --color-primary: #6b5a4e;
   --color-primary-hover: #57493f;
   --color-primary-active: #3d332c;
-  --color-primary-light: #f1ebe5;
-  --color-primary-lighter: #f8f6f3;
+  --color-primary-light: #f5ede3;
+  --color-primary-lighter: #fbf7f1;
   --color-secondary: #8a7b70;
   --color-secondary-hover: #6b5a4e;
   --color-secondary-active: #57493f;
-  --color-secondary-light: #f2eeea;
+  --color-secondary-light: #f5ede3;
   --color-accent: #6b5a4e;
   --color-accent-hover: #3d332c;
   --color-text-primary: #4a4541;
-  --color-text-secondary: #5f5953;
-  --color-text-tertiary: #746d67;
-  --color-text-disabled: #b1a9a3;
+  --color-text-secondary: #6b5d52;
+  --color-text-tertiary: #8a7a6d;
+  --color-text-disabled: #c4b6a8;
   --color-text-inverse: #ffffff;
   --color-bg-primary: #ffffff;
-  --color-bg-secondary: #f8f6f3;
-  --color-bg-tertiary: #f2eeea;
-  --color-bg-hover: #f5f1ed;
-  --color-bg-active: #ece5df;
-  --color-bg-disabled: #f4f2f0;
+  --color-bg-secondary: #fbf7f1;
+  --color-bg-tertiary: #f5ede3;
+  --color-bg-hover: #f7f0e7;
+  --color-bg-active: #efe4d6;
+  --color-bg-disabled: #f6f0e8;
   --color-surface: #ffffff;
-  --color-surface-hover: #faf8f6;
+  --color-surface-hover: #fcf8f2;
   --color-surface-raised: #ffffff;
-  --color-surface-variant: #f8f6f3;
-  --color-border-primary: #efebe7;
-  --color-border-secondary: #ddd6d0;
+  --color-surface-variant: #fbf7f1;
+  --color-border-primary: #f0e7dc;
+  --color-border-secondary: #e3d6c6;
   --color-border-focus: #6b5a4e;
   --color-input-bg: transparent;
-  --color-input-border: #d6ccc4;
+  --color-input-border: #dccdbb;
   --color-input-border-focus: #6b5a4e;
   --color-input-text: #3d332c;
-  --color-input-placeholder: #8f857e;
+  --color-input-placeholder: #9a8b7e;
   --color-btn-primary-text: #ffffff;
   --color-product-card: transparent;
-  --color-filter-active-bg: #f1ebe5;
+  --color-filter-active-bg: #f5ede3;
   --color-filter-active-text: #3d332c;
   --color-filter-inactive-chip: transparent;
   --color-success: #5f6f55;
@@ -103,9 +101,9 @@ html[data-brand="nana"] {
   --color-warning-light: #f6efe3;
   --color-warning-dark: #6b5130;
   --color-warning-hover: #6b5130;
-  --color-info: #64707a;
-  --color-info-light: #eff1f3;
-  --color-info-dark: #47525b;
+  --color-info: #7a6a5e;
+  --color-info-light: #f6efe7;
+  --color-info-dark: #5a4c42;
   --color-star: #a08670;
   --color-favorite: #6b5a4e;
   --color-snackbar-error-bg: #f6ebe7;
@@ -114,10 +112,10 @@ html[data-brand="nana"] {
   --color-snackbar-success-text: #3f4d37;
   --color-snackbar-warning-bg: #f6efe3;
   --color-snackbar-warning-text: #6b5130;
-  --color-snackbar-info-bg: #eff1f3;
-  --color-snackbar-info-text: #47525b;
-  --color-badge-draft-bg: #f2eeea;
-  --color-badge-draft-text: #6b6159;
+  --color-snackbar-info-bg: #f6efe7;
+  --color-snackbar-info-text: #5a4c42;
+  --color-badge-draft-bg: #f5ede3;
+  --color-badge-draft-text: #6b5d52;
   --color-badge-active-bg: #eef1ea;
   --color-badge-active-text: #3f4d37;
   --color-badge-expired-bg: #f6ebe7;
@@ -181,10 +179,7 @@ html[data-brand="nana"] {
     --nana-card: color-mix(in srgb, #2a2522 62%, transparent);
     --nana-hairline: color-mix(in srgb, #f3ede7 8%, transparent);
     --nana-line-strong: #4f4640;
-    --nana-ivory: #24201d;
     --nana-cream: #2c2622;
-    --nana-stone: #302a26;
-    --nana-taupe: #4a413a;
     --nana-brown: #d9c8bb;
     --nana-ink: #f3ede7;
     --nana-paper: #1b1816;
@@ -362,7 +357,7 @@ html[data-brand="nana"] {
     padding: 10px 24px;
     border: 0;
     border-radius: 999px;
-    background: var(--nana-soft);
+    background: var(--nana-sand);
     color: var(--nana-ink);
     font-family: var(--font-body);
     font-size: var(--nana-text-callout);
@@ -373,7 +368,7 @@ html[data-brand="nana"] {
     transition: background 0.25s var(--nana-ease), transform 0.2s var(--nana-ease-out);
   }
   .nana-button:hover {
-    background: var(--nana-soft-strong);
+    background: var(--nana-sand-strong);
     text-decoration: none;
   }
   .nana-page-title {
@@ -525,17 +520,17 @@ html[data-brand="nana"] {
     }
     .mat-mdc-form-field-subscript-wrapper {
       font-family: var(--font-body);
-      font-size: 12px;
+      font-size: var(--nana-text-caption);
       letter-spacing: 0.01em;
     }
     .mat-mdc-form-field-error {
       color: var(--color-error);
     }
   }
-  // Buttons are soft translucent pills: no borders, no solid fills.
+  // Buttons are solid pills: dune sand for the main actions, pearl for the others. No borders, no transparency.
   :is(.mat-mdc-unelevated-button, .mat-mdc-raised-button, .mat-mdc-outlined-button, .add-to-cart-btn, .list-cart-btn,
     .pd-add-cart-btn, .pd-buy-now-btn, .submit-btn, .google-btn, .filter-apply-btn) {
-    background: var(--nana-soft) !important;
+    background: var(--nana-sand) !important;
     color: var(--nana-ink) !important;
     border: 0 !important;
     border-radius: 999px !important;
@@ -551,6 +546,12 @@ html[data-brand="nana"] {
   }
   :is(.mat-mdc-unelevated-button, .mat-mdc-raised-button, .mat-mdc-outlined-button, .add-to-cart-btn, .list-cart-btn,
     .pd-add-cart-btn, .pd-buy-now-btn, .submit-btn, .google-btn, .filter-apply-btn):hover:not(:disabled) {
+    background: var(--nana-sand-strong) !important;
+  }
+  :is(.mat-mdc-outlined-button, .google-btn, .pd-buy-now-btn) {
+    background: var(--nana-pearl) !important;
+  }
+  :is(.mat-mdc-outlined-button, .google-btn, .pd-buy-now-btn):hover:not(:disabled) {
     background: var(--nana-soft-strong) !important;
   }
   :is(.mat-mdc-unelevated-button, .mat-mdc-raised-button, .mat-mdc-outlined-button, .add-to-cart-btn, .list-cart-btn,
@@ -578,8 +579,8 @@ html[data-brand="nana"] {
     background: transparent;
   }
   .mat-badge-content {
-    background: var(--nana-ink);
-    color: var(--color-bg-primary);
+    background: var(--nana-sand);
+    color: var(--nana-ink);
     font-family: var(--font-body);
     font-weight: 500;
   }
@@ -792,7 +793,7 @@ html[data-brand="nana"] {
   }
   .pd-in-stock,
   .pd-out-of-stock {
-    font-size: 12px;
+    font-size: var(--nana-text-caption);
     color: var(--color-text-tertiary);
   }
   :is(.pd-price-current, .pd-price-discounted) {
@@ -1113,32 +1114,6 @@ html[data-brand="nana"] {
     border-radius: var(--nana-radius-lg);
   }
 
-  // Shop cards: the favourite heart sits in the corner of the photo, the same as on the home page.
-  app-product-item .product-card {
-    position: relative;
-  }
-  app-product-item .product-fav.product-fav {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    z-index: 2;
-    width: 38px;
-    height: 38px;
-    padding: 0;
-    border-radius: 50%;
-    background: var(--nana-material);
-    backdrop-filter: var(--nana-blur);
-    -webkit-backdrop-filter: var(--nana-blur);
-    color: var(--nana-ink);
-  }
-  app-product-item .product-fav app-noli-icon {
-    width: 18px;
-    height: 18px;
-  }
-  app-product-item .product-fav.text-favorite {
-    color: var(--nana-brown) !important;
-  }
-
   // Login
   .login-art,
   .login-art img {
@@ -1204,7 +1179,7 @@ html[data-brand="nana"] {
   }
   .signup-note {
     text-align: center;
-    font-size: 13px;
+    font-size: var(--nana-text-footnote);
     margin-top: 24px;
     color: var(--color-text-tertiary);
   }
@@ -1242,17 +1217,16 @@ html[data-brand="nana"] {
       width: 56px;
       height: 56px;
     }
-    // On phones the purchase controls ride in a translucent bar at the bottom, always within reach.
+    // On phones the purchase controls ride in a solid bar at the bottom, always within reach.
     .pd-actions-row {
       position: fixed;
       inset: auto 0 0;
       z-index: 90;
       margin: 0;
       padding: 10px var(--nana-gutter) max(10px, env(safe-area-inset-bottom));
-      background: var(--nana-material-thick);
-      backdrop-filter: var(--nana-blur);
-      -webkit-backdrop-filter: var(--nana-blur);
-      box-shadow: 0 -0.5px 0 color-mix(in srgb, var(--nana-ink) 10%, transparent);
+      // Solid white bar, no see-through.
+      background: var(--color-bg-primary);
+      box-shadow: 0 -1px 0 var(--nana-line);
     }
     app-product-details {
       display: block;
@@ -1268,7 +1242,8 @@ html[data-brand="nana"] {
     input,
     textarea,
     select {
-      font-size: 16px;
+      // 16px keeps iOS from zooming into fields.
+      font-size: var(--nana-text-body);
     }
   }
   // Small phones: button labels stay on one line. Paired actions stack (primary on top) instead of

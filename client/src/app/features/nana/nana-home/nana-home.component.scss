@@ -63,13 +63,16 @@ app-noli-icon {
   z-index: -1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  background: #e6dfd8;
+  background: #f1e7db;
 }
 .hero-photos img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   mix-blend-mode: multiply;
+}
+.hero-photos .hero-shelf {
+  display: none;
 }
 // The veil is strongest behind the words and thins out towards the right, so the pieces still show.
 .hero-veil {
@@ -117,9 +120,7 @@ app-noli-icon {
   align-items: center;
   gap: 12px 24px;
 }
-.hero-actions .nana-button {
-  background: var(--color-bg-primary);
-}
+
 // The leaf and wordmark, large, spread across the two photographs on the right.
 .hero-logo {
   flex: 1;
@@ -169,7 +170,7 @@ app-noli-icon {
   margin: 0;
   padding-inline: var(--nana-gutter);
   font-family: var(--font-display);
-  font-size: clamp(22px, 2vw, 28px);
+  font-size: var(--nana-text-title2);
   font-weight: var(--nana-display-weight);
   line-height: 1.3;
   color: var(--nana-ink);
@@ -183,7 +184,7 @@ app-noli-icon {
   aspect-ratio: 1 / 1;
   overflow: hidden;
   border-radius: var(--nana-radius-lg);
-  background: #e0d8d0;
+  background: #f1e7db;
   animation: rise 0.8s var(--nana-ease-out) both;
   animation-delay: calc(min(var(--i, 0), 11) * 55ms + 0.15s);
   isolation: isolate;
@@ -221,31 +222,31 @@ app-noli-icon {
   outline-offset: -3px;
   border-radius: inherit;
 }
-// Favourite: a small round heart in the corner of every photo, always visible.
+// Favourite: just the heart, in the top-right corner of the photo. A soft light halo keeps it readable
+// on any photo without a circle around it.
 .piece-fav {
   position: absolute;
-  top: 10px;
-  right: 10px;
+  top: 12px;
+  right: 12px;
   z-index: 2;
   display: grid;
   place-items: center;
-  width: 38px;
-  height: 38px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
   border: 0;
-  border-radius: 50%;
-  background: var(--nana-material);
-  backdrop-filter: var(--nana-blur);
-  -webkit-backdrop-filter: var(--nana-blur);
+  background: none;
   color: var(--nana-ink);
   cursor: pointer;
-  transition: background 0.2s, transform 0.2s var(--nana-ease-out);
+  filter: drop-shadow(0 0 3px #ffffffcc);
+  transition: transform 0.2s var(--nana-ease-out), color 0.2s;
 }
 .piece-fav app-noli-icon {
-  width: 18px;
-  height: 18px;
+  width: 22px;
+  height: 22px;
 }
 .piece-fav:hover:not(:disabled) {
-  background: var(--nana-material-thick);
+  transform: scale(1.08);
 }
 .piece-fav:active:not(:disabled) {
   transform: scale(0.92);
@@ -264,9 +265,7 @@ app-noli-icon {
   padding: 0 18px;
   border: 0;
   border-radius: 999px;
-  background: var(--nana-material);
-  backdrop-filter: var(--nana-blur);
-  -webkit-backdrop-filter: var(--nana-blur);
+  background: var(--nana-sand);
   box-shadow: 0 4px 16px #3d332c14;
   color: var(--nana-ink);
   font-family: var(--font-body);
@@ -288,7 +287,7 @@ app-noli-icon {
   transform: translate(-50%, 0);
 }
 .piece-add:hover:not(:disabled) {
-  background: var(--nana-material-thick);
+  background: var(--nana-sand-strong);
 }
 .piece-add:disabled {
   cursor: default;
@@ -356,7 +355,7 @@ app-noli-icon {
   grid-column: 1 / -1;
   margin: 0 0 clamp(4px, 1vw, 12px);
   font-family: var(--font-display);
-  font-size: clamp(22px, 2vw, 28px);
+  font-size: var(--nana-text-title2);
   font-weight: var(--nana-display-weight);
   line-height: 1.3;
   color: var(--nana-ink);
@@ -429,17 +428,31 @@ app-noli-icon {
   .nana-hero {
     margin-top: calc(var(--nana-header-height) + 4px);
   }
-  // Phones: one photograph behind the veil is enough.
-  .hero-photos {
-    grid-template-columns: 1fr;
+  // Phones: the shelf photo on top, clear and unveiled; the words below on cream.
+  .nana-hero {
+    display: flex;
+    flex-direction: column;
+    background: var(--nana-card);
   }
-  .hero-photos img:not(:first-child) {
+  .hero-photos {
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    display: block;
+    aspect-ratio: 6 / 5;
+  }
+  .hero-photos img {
     display: none;
+  }
+  .hero-photos .hero-shelf {
+    display: block;
+    mix-blend-mode: normal;
   }
   .hero-veil {
     min-height: 0;
-    padding: 40px 24px 44px;
-    gap: 22px;
+    padding: 24px 24px 36px;
+    gap: 18px;
+    background: none;
   }
   .hero-copy {
     gap: 22px;

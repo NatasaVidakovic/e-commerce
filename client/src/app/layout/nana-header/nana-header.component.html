@@ -50,24 +50,35 @@
   </mat-menu>
 </header>
 @if (mobileMenuOpen) {
+  <!-- Phone and tablet menu: the two main pages first, then the account, then the language. -->
   <div class="mobile-overlay">
     <nav id="nana-navigation" [attr.aria-label]="'NOLI.NAV' | translate">
-      <a routerLink="/shop" (click)="closeMobileMenu()">{{ 'NANA.SHOP' | translate }}</a>
-      <a routerLink="/about" (click)="closeMobileMenu()">{{ 'NANA.STORY' | translate }}</a>
-      <span class="menu-rule" aria-hidden="true"></span>
-      @if (accountService.currentUser()) {
-        @if (accountService.isAdmin()) {
-          <a class="small" routerLink="/admin" (click)="closeMobileMenu()">{{ 'NAVIGATION.ADMIN' | translate }}</a>
+      <div class="menu-group primary">
+        <a routerLink="/shop" routerLinkActive="active" (click)="closeMobileMenu()"><app-noli-icon name="store" />{{ 'NANA.SHOP' | translate }}</a>
+        <a routerLink="/about" routerLinkActive="active" (click)="closeMobileMenu()"><app-noli-icon name="leaf" />{{ 'NANA.STORY' | translate }}</a>
+      </div>
+
+      <p class="menu-label">{{ 'NANA.ACCOUNT' | translate }}</p>
+      <div class="menu-group">
+        @if (accountService.currentUser()) {
+          @if (accountService.isAdmin()) {
+            <a routerLink="/admin" (click)="closeMobileMenu()"><app-noli-icon name="grid" />{{ 'NAVIGATION.ADMIN' | translate }}</a>
+          } @else {
+            <a routerLink="/favourites" (click)="closeMobileMenu()"><app-noli-icon name="heart" />{{ 'NAVIGATION.FAVOURITES' | translate }}</a>
+            <a routerLink="/orders" (click)="closeMobileMenu()"><app-noli-icon name="orders" />{{ 'NAVIGATION.ORDERS' | translate }}</a>
+          }
+          <button type="button" (click)="logout(); closeMobileMenu()"><app-noli-icon name="logout" />{{ 'NAVIGATION.LOG_OUT' | translate }}</button>
         } @else {
-          <a class="small" routerLink="/favourites" (click)="closeMobileMenu()">{{ 'NAVIGATION.FAVOURITES' | translate }}</a>
-          <a class="small" routerLink="/orders" (click)="closeMobileMenu()">{{ 'NAVIGATION.ORDERS' | translate }}</a>
+          <a routerLink="/account/login" (click)="closeMobileMenu()"><app-noli-icon name="login" />{{ 'NAVIGATION.LOG_IN' | translate }}</a>
+          <a routerLink="/account/register" (click)="closeMobileMenu()"><app-noli-icon name="user-plus" />{{ 'NAVIGATION.REGISTER' | translate }}</a>
         }
-        <button class="small" (click)="logout(); closeMobileMenu()">{{ 'NAVIGATION.LOG_OUT' | translate }}</button>
-      } @else {
-        <a class="small" routerLink="/account/login" (click)="closeMobileMenu()">{{ 'NAVIGATION.LOG_IN' | translate }}</a>
-        <a class="small" routerLink="/account/register" (click)="closeMobileMenu()">{{ 'NAVIGATION.REGISTER' | translate }}</a>
-      }
-      <button class="small" (click)="switchLanguage(currentLang === 'sr' ? 'en' : 'sr')">{{ currentLang === 'sr' ? 'English' : 'Srpski' }}</button>
+      </div>
+
+      <p class="menu-label" id="nana-language-label">{{ 'NANA.LANGUAGE' | translate }}</p>
+      <div class="language-switch" role="group" aria-labelledby="nana-language-label">
+        <button type="button" [class.active]="currentLang === 'sr'" [attr.aria-pressed]="currentLang === 'sr'" (click)="switchLanguage('sr')">Srpski</button>
+        <button type="button" [class.active]="currentLang === 'en'" [attr.aria-pressed]="currentLang === 'en'" (click)="switchLanguage('en')">English</button>
+      </div>
     </nav>
   </div>
 }

@@ -399,3 +399,13 @@
   margin-right: 10px;
   vertical-align: -3px;
 }
+
+// Nana: links and buttons on the type scale.
+:host-context(html[data-brand="nana"]) {
+  :is(.forgot-password-link, .signup-note, .signup-note a) {
+    font-size: var(--nana-text-footnote) !important;
+  }
+  ::ng-deep .mdc-button__label {
+    font-size: var(--nana-text-callout) !important;
+  }
+}

@@ -2037,6 +2037,7 @@
     "STEP_ORDER_TEXT": "You pick a piece in the shop.",
     "STEP_MAKE_TEXT": "We print it on our 3D printer.",
     "STEP_PACK_TEXT": "We clean it and put it in a box.",
-    "STEP_DOOR_TEXT": "A courier brings it to your address."
+    "STEP_DOOR_TEXT": "A courier brings it to your address.",
+    "LANGUAGE": "Language"
   }
 }
