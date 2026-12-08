@@ -1,6 +1,6 @@
 # ZARA vaza
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Naslovna slika odsijeca donji dio vaze; proizvod nije prikazan u cjelini.
 
 Dizajn: Japandi Vase ZARA – Minimalist Wavy Design — slimprint
 Izvor: https://makerworld.com/en/models/1906003-japandi-vase-zara-minimalist-wavy-design

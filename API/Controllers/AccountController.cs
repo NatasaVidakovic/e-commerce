@@ -162,7 +162,7 @@ public class AccountController(
             user.LastName,
             user.Email,
             Address = user.Address?.ToDto(),
-            Roles = User.FindFirstValue(ClaimTypes.Role)
+            Roles = User.FindAll(ClaimTypes.Role).Select(c => c.Value).Distinct().ToArray()
         });
     }
 

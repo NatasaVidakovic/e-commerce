@@ -2019,6 +2019,8 @@
     "ABOUT_TEXT_1": "Kreativni svijet je mjesto za hobije, kreativne ideje i sitnice koje uljepšavaju svakodnevicu.",
     "ABOUT_TEXT_2": "Svaki predmet pažljivo pripremamo i pakujemo prije slanja.",
     "MATERIAL_AND_DESIGN": "Materijal i dizajn",
+    "PRINT_MODEL": "Model za štampu",
+    "PRINT_MODEL_UNAVAILABLE": "Link za model trenutno nije dostupan. Pokušaj ponovo.",
     "DIMENSIONS": {
       "TITLE": "Dimenzije",
       "SCALE": "Mjere originalnog modela pri 100% veličine.",

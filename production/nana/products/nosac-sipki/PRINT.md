@@ -1,6 +1,6 @@
 # Zidni nosač za drvene šipke
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Sistem zidnih nosača zahtijeva dodatne drvene šipke i montažu; izvan jednostavnije kolekcije sitnih predmeta.
 
 Dizajn: Dowel hanger and storage — Phillip_VSA
 Izvor: https://makerworld.com/en/models/3191009-dowel-hanger-and-storage

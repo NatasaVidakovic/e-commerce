@@ -73,4 +73,6 @@ The API caps catalog pages at 100. `loadNanaCatalog` follows all pages before de
 
 ## Owner withdrawals · 8 December 2026
 
-The 18 products in `production/nana/withdrawn-2026-12-08.json` are archived. Their product IDs, images and historical order references stay intact. The guarded SQL in `production/nana/sql/2026-12-08-withdraw-selected.sql` applies the same change to an existing SQL Server store. The catalog has 86 active products after eleven additions and eighteen withdrawals. `loadNanaCatalog` follows all API pages so a future collection above 100 items remains complete.
+The 18 products in `production/nana/withdrawn-2026-12-08.json` are archived. A later quality and production review archives another seven in `production/nana/reviewed-withdrawals-2026-12-08.json`. Their product IDs, images and historical order references stay intact. Apply both guarded SQL scripts to an existing store: `2026-12-08-withdraw-selected.sql` and `2026-12-08-reviewed-withdrawals.sql`. The catalog now has 79 active products. `loadNanaCatalog` follows all API pages so a future collection above 100 items remains complete.
+
+Print model URLs are embedded only in the API's private `nana-print-models.json` resource. `GET /api/admin/products/{id}/print-model` requires Admin and disables caching. Public metadata retains textual credits and dimensions without model URLs. The same protected reference component is available on the storefront and in administrator product details.

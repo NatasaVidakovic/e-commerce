@@ -2,6 +2,7 @@ import { HttpClient, HttpParams } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { Pagination } from '../../shared/models/pagination';
 import { Product, CreateProductRequest, ProductImage } from '../../shared/models/product';
+import { ProductPrintModel } from '../../shared/models/product-print-model';
 import { environment } from '../../../environments/environment';
 import { Observable, of } from 'rxjs';
 import { tap } from 'rxjs/operators';
@@ -39,6 +40,10 @@ export class ShopService {
 
   getProduct(id: number) {
     return this.http.get<Product>(this.baseUrl + 'products/' + id);
+  }
+
+  getProductPrintModel(id: number) {
+    return this.http.get<ProductPrintModel>(this.baseUrl + 'admin/products/' + id + '/print-model');
   }
 
   createProduct(product: any) {

@@ -22,7 +22,10 @@ for row in rows:
 seed_keys = ['name', 'description', 'price', 'category', 'slug', 'imageCount', 'primaryImage', 'personalizable', 'suggested', 'bestSelling', 'isActive', 'restoreQuantityInStock']
 (ROOT / 'Infrastructure/Data/SeedData/nana-catalog.json').write_text(json.dumps([{k:r[k] for k in seed_keys} for r in rows], ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 assert sorted(r['homeOrder'] for r in rows) == list(range(len(rows)))
-public_keys = ['sourceUrl', 'originalDesign', 'designer', 'license', 'material', 'imageKind', 'homeOrder', 'homeSize', 'homeGallery']
+private_keys = ['sourceUrl', 'originalDesign', 'designer', 'license', 'material']
+(ROOT / 'Infrastructure/Data/SeedData/nana-print-models.json').write_text(
+    json.dumps({r['name']:{k:r[k] for k in private_keys} for r in rows}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+public_keys = ['originalDesign', 'designer', 'license', 'material', 'imageKind', 'homeOrder', 'homeSize', 'homeGallery']
 public = {r['name']:{k:r[k] for k in public_keys} for r in active}
 dimension_labels = json.loads((ROOT / 'client/src/assets/i18n/sr.json').read_text(encoding='utf-8'))['NANA']['DIMENSIONS']
 dimension_kinds = {'width', 'depth', 'height', 'diameter', 'baseDiameter', 'shadeDiameter', 'shadeHeight', 'shadeWidth', 'openingDiameter', 'openingDepth'}
@@ -38,7 +41,7 @@ for row in active:
     public[row['name']]['dimensions'] = {k:v for k,v in dimensions.items() if k != 'evidence'}
 (ROOT / 'client/src/app/features/nana/nana-product-data.ts').write_text(
     "export interface NanaProductDimensions { status: 'complete' | 'partial'; scalePercent: number; measurements: readonly { kind: string; millimetres: number }[]; noteKey?: string; }\n\n"
-    + "export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; homeGallery: boolean; dimensions?: NanaProductDimensions; }\n\n"
+    + "export interface NanaProductData { originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; homeGallery: boolean; dimensions?: NanaProductDimensions; }\n\n"
     + 'export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = '
     + json.dumps(public, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
 
@@ -154,6 +157,8 @@ if withdrawn:
     for r in sorted(withdrawn, key=lambda r: r['withdrawnStorefrontId']):
         doc.append(f"| {r['withdrawnStorefrontId']} | {r['name']} |")
     doc += ['', 'Izvorni odabir: [withdrawn-2026-12-08.json](../production/nana/withdrawn-2026-12-08.json). Za postojeću SQL Server prodavnicu primijeniti [2026-12-08-withdraw-selected.sql](../production/nana/sql/2026-12-08-withdraw-selected.sql), koji provjerava ID, naziv i putanju slike iz Nana kataloga prije arhiviranja.']
+    if (HERE / 'reviewed-withdrawals-2026-12-08.json').exists():
+        doc += ['', 'Dodatnih sedam proizvoda povučeno je nakon odobrenog pregleda slika i složenosti: [odabir i razlozi](../production/nana/reviewed-withdrawals-2026-12-08.json). Za njih koristiti zaseban [SQL skript pregleda](../production/nana/sql/2026-12-08-reviewed-withdrawals.sql).']
 (ROOT / 'docs/nana-decor-katalog.md').write_text('\n'.join(doc) + '\n', encoding='utf-8')
 dimension_report = ['# Dimenzije proizvoda', '',
     'Provjereno 08.12.2026. Vlasnik je potvrdio štampu u originalnoj veličini autora, pri 100% skale. Jedinica je milimetar (mm). STL granice opisuju geometriju modela, a ne mjerenje gotovog fizičkog otiska.', '',

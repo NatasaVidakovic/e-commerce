@@ -52,7 +52,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -120,9 +120,9 @@
     "imageCount": 1,
     "primaryImage": "zara-vaza-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -192,7 +192,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -246,9 +246,9 @@
     "imageCount": 2,
     "primaryImage": "rebrasta-zdjela-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -1142,9 +1142,9 @@
     "imageCount": 2,
     "primaryImage": "saksija-na-sipki-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": null
   },
   {
@@ -1172,7 +1172,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null
   },
   {
@@ -1200,7 +1200,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null
   },
   {

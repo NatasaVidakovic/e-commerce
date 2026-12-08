@@ -2019,6 +2019,8 @@
     "ABOUT_TEXT_1": "Kreativni svijet is a place for hobbies, creative ideas and little things that brighten everyday life.",
     "ABOUT_TEXT_2": "We carefully prepare and package every item before shipping.",
     "MATERIAL_AND_DESIGN": "Material and design",
+    "PRINT_MODEL": "Print model",
+    "PRINT_MODEL_UNAVAILABLE": "The model link is currently unavailable. Please try again.",
     "DIMENSIONS": {
       "TITLE": "Dimensions",
       "SCALE": "Original model dimensions at 100% scale.",

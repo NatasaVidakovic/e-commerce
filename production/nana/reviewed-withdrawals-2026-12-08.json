@@ -1,0 +1,51 @@
+[
+  {
+    "id": 82,
+    "name": "Lampa od listića",
+    "slug": "lisnata-lampa",
+    "reason": "Složenija višedijelna viseća lampa: prstenovi, noseće šipke i više redova listića; potreban E27 sklop.",
+    "cover": "lisnata-lampa-cover.jpg"
+  },
+  {
+    "id": 87,
+    "name": "ZARA vaza",
+    "slug": "zara-vaza",
+    "reason": "Naslovna slika odsijeca donji dio vaze; proizvod nije prikazan u cjelini.",
+    "cover": "zara-vaza-cover.jpg"
+  },
+  {
+    "id": 92,
+    "name": "Duga rebrasta saksija",
+    "slug": "duga-saksija",
+    "reason": "Originalne spoljašnje mjere 290 × 150 × 90 mm; pri 100% veličine prelazi ploču 220 × 220 mm.",
+    "cover": "duga-saksija-cover.jpg"
+  },
+  {
+    "id": 96,
+    "name": "Rebrasta zdjela",
+    "slug": "rebrasta-zdjela",
+    "reason": "Originalni spoljašnji prečnik 250 mm prelazi ploču 220 × 220 mm pri potvrđenoj veličini 100%.",
+    "cover": "rebrasta-zdjela-cover.jpg"
+  },
+  {
+    "id": 163,
+    "name": "Saksije na drvenoj šipki",
+    "slug": "saksija-na-sipki",
+    "reason": "Sistem s drvenom šipkom od 32 mm i montažom; nije samostalan mali štampani predmet.",
+    "cover": "saksija-na-sipki-cover.jpg"
+  },
+  {
+    "id": 165,
+    "name": "Zidni nosač za drvene šipke",
+    "slug": "nosac-sipki",
+    "reason": "Sistem zidnih nosača zahtijeva dodatne drvene šipke i montažu; izvan jednostavnije kolekcije sitnih predmeta.",
+    "cover": "nosac-sipki-cover.jpg"
+  },
+  {
+    "id": 167,
+    "name": "Saksija od užeta",
+    "slug": "saksija-uze",
+    "reason": "Na naslovnoj slici dominira biljka, a donji dio saksije izlazi iz kadra; oblik proizvoda nije jasno prikazan.",
+    "cover": "saksija-uze-cover.jpg"
+  }
+]

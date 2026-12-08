@@ -1,6 +1,6 @@
 # Saksije na drvenoj šipki
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Sistem s drvenom šipkom od 32 mm i montažom; nije samostalan mali štampani predmet.
 
 Dizajn: Vertical Pot Planter — The_Print
 Izvor: https://makerworld.com/en/models/2782588-vertical-pot-planter

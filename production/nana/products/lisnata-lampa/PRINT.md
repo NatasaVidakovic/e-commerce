@@ -1,6 +1,6 @@
 # Lampa od listića
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Složenija višedijelna viseća lampa: prstenovi, noseće šipke i više redova listića; potreban E27 sklop.
 
 Dizajn: Leaf lamp — Ymmit
 Izvor: https://makerworld.com/en/models/1141880-leaf-lamp

@@ -1,6 +1,6 @@
 # Nana katalog
 
-Ažurirano 08.12.2026. Aktivnih proizvoda: 86. Povučenih zapisa iz prethodne kolekcije: 31.
+Ažurirano 08.12.2026. Aktivnih proizvoda: 79. Povučenih zapisa iz prethodne kolekcije: 38.
 
 Po ispravci vlasnika vraćena je prethodna kolekcija, fotografije i cijene. Povučen je proizvod 158 — Rebrasta klizna kutija. Vlasnik je 27.11.2026. uklonio i figurice bez funkcije (Polarni medvjed, Mali meda, Flusso skulptura, Jelen, Orašar, Meda s kapom, Anđeo svijećnjak); one su arhivirane, ne obrisane. ID-jevi i istorijske reference su sačuvani.
 
@@ -27,21 +27,21 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Cumulis lampa | Aktivan | Lampe | 69 | 188 / 8 | [DryftHome](https://makerworld.com/en/models/2012709-cumulis-table-lamp) | Nije preuzet |
 | Lampa na tronošcu | Aktivan | Lampe | 68 | 286 / 13 | [janberrydesign](https://makerworld.com/en/models/1532481-table-lamp-with-tripod) | Nije preuzet |
 | Rebrasta LED lampa | Aktivan | Lampe | 60 | 269 / 9 | [Andy94](https://makerworld.com/en/models/1299361-led-lamp-kit-001) | Nije preuzet |
-| Lampa od listića | Aktivan | Lampe | 79 | 290 / 18 | [Ymmit](https://makerworld.com/en/models/1141880-leaf-lamp) | Nije preuzet |
+| Lampa od listića | Povučen | Lampe | 79 | 290 / 18 | [Ymmit](https://makerworld.com/en/models/1141880-leaf-lamp) | Nije preuzet |
 | Valovita lampa | Aktivan | Lampe | 72 | 325 / 14 | [NEILIME](https://makerworld.com/en/models/2837108-lampe-wavy-design-moderne-ambiance-cosy) | Nije preuzet |
 | Origami lampica | Aktivan | Svijećnjaci | 25 | 32 / 3 | [3D_Fun_Factory](https://makerworld.com/en/models/1871775-table-tealight-lamp-set-2) | Nije preuzet |
 | Saćasta vaza | Povučen | Vaze | 35 | 120 / 6 | [eggnot](https://www.thingiverse.com/thing:2376777) | Da |
 | Zephyr vaza | Aktivan | Vaze | 22 | 85 / 5 | [Clockspring](https://www.myminifactory.com/object/3d-print-zephyr-vase-81577) | Nije preuzet |
-| ZARA vaza | Aktivan | Vaze | 32 | 139 / 9 | [slimprint](https://makerworld.com/en/models/1906003-japandi-vase-zara-minimalist-wavy-design) | Nije preuzet |
+| ZARA vaza | Povučen | Vaze | 32 | 139 / 9 | [slimprint](https://makerworld.com/en/models/1906003-japandi-vase-zara-minimalist-wavy-design) | Nije preuzet |
 | Aurelia vaze | Aktivan | Vaze | 45 | 263 / 20 | [RetronPrint](https://makerworld.com/en/models/2075596-aurelia-minimalist-scandinavian-vases) | Nije preuzet |
 | Rebrasta vaza | Aktivan | Vaze | 29 | 128 / 11 | [namu3d](https://makerworld.com/en/models/1655543-vase) | Nije preuzet |
 | Japandi set | Aktivan | Vaze | 35 | 221 / 13 | [pascobeck](https://makerworld.com/en/models/3496927-japandi-decor-set-small-flower) | Nije preuzet |
 | Geometrijske saksije | Aktivan | Saksije | 35 | 210 / 12 | [SchulteGeileTechnik](https://www.thingiverse.com/thing:4591435) | Nije preuzet |
-| Duga rebrasta saksija | Aktivan | Saksije | 60 | 434 / 22 | [3dagon](https://makerworld.com/en/models/2128161-stackable-long-modern-planter-organizer-with-lid) | Nije preuzet |
+| Duga rebrasta saksija | Povučen | Saksije | 60 | 434 / 22 | [3dagon](https://makerworld.com/en/models/2128161-stackable-long-modern-planter-organizer-with-lid) | Nije preuzet |
 | Mačka saksija | Aktivan | Saksije | 25 | 145 / 8 | [Sevro](https://makerworld.com/en/models/1904396-planter-cat) | Nije preuzet |
 | Zidna saksija | Aktivan | Zidne saksije | 31 | 221 / 10 | [nordicreativa](https://makerworld.com/en/models/1266126-arc-textured-wall-planter-art-deco) | Nije preuzet |
 | Jastučasta saksija | Aktivan | Saksije | 19 | 85 / 5 | [Karlj00](https://makerworld.com/en/models/1972600-planter) | Nije preuzet |
-| Rebrasta zdjela | Aktivan | Posudice i pladnjevi | 40 | 284 / 13 | [3dagon](https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things) | Nije preuzet |
+| Rebrasta zdjela | Povučen | Posudice i pladnjevi | 40 | 284 / 13 | [3dagon](https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things) | Nije preuzet |
 | Mrežasta zdjela | Povučen | Posudice i pladnjevi | 29 | 107 / 16 | [janberrydesign](https://makerworld.com/en/models/1761983-mesh-bowl-2-0) | Nije preuzet |
 | Okrugla posudica | Aktivan | Posudice i pladnjevi | 15 | 45 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
 | Posudica srce | Povučen | Posudice i pladnjevi | 15 | 50 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
@@ -105,11 +105,11 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Rebrasta okrugla posudica | Aktivan | Posudice i pladnjevi | 15 | 39 / 3 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7333543) | Da |
 | Rebrasta cvjetna posudica | Aktivan | Posudice i pladnjevi | 15 | 64 / 5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334154) | Da |
 | Zidna saksija s pliticom | Povučen | Zidne saksije | 29 | 197 / 6.3 | [nordicreativa](https://makerworld.com/en/models/1690677-wall-mounted-plant-pot-with-removable-drip-tray) | Nije preuzet |
-| Saksije na drvenoj šipki | Aktivan | Zidne saksije | 25 | 409 / 15.2 | [The_Print](https://makerworld.com/en/models/2782588-vertical-pot-planter) | Nije preuzet |
+| Saksije na drvenoj šipki | Povučen | Zidne saksije | 25 | 409 / 15.2 | [The_Print](https://makerworld.com/en/models/2782588-vertical-pot-planter) | Nije preuzet |
 | Japandi zidna vaza | Povučen | Zidne saksije | 22 | 118 / 6.5 | [zidri](https://makerworld.com/en/models/2068891-japandi-vase-for-an-acoustic-wall) | Nije preuzet |
-| Zidni nosač za drvene šipke | Aktivan | Zidni nosači | 19 | 544 / 13.4 | [Phillip_VSA](https://makerworld.com/en/models/3191009-dowel-hanger-and-storage) | Nije preuzet |
+| Zidni nosač za drvene šipke | Povučen | Zidni nosači | 19 | 544 / 13.4 | [Phillip_VSA](https://makerworld.com/en/models/3191009-dowel-hanger-and-storage) | Nije preuzet |
 | Zidna stanica za reznice | Aktivan | Zidne saksije | 15 | 61 / 2.4 | [anielores](https://makerworld.com/en/models/3543909-propagation-station-the-block) | Nije preuzet |
-| Saksija od užeta | Aktivan | Saksije | 22 | 99 / 5.7 | [PrintMa](https://makerworld.com/en/models/1719881-rope-planter) | Nije preuzet |
+| Saksija od užeta | Povučen | Saksije | 22 | 99 / 5.7 | [PrintMa](https://makerworld.com/en/models/1719881-rope-planter) | Nije preuzet |
 | Postolje za biljke | Aktivan | Saksije | 35 | 499 / 16.7 | [Fodelec](https://makerworld.com/en/models/2066232-plant-stand) | Nije preuzet |
 | Lučni držač za salvete | Aktivan | Kuhinja i kupatilo | 19 | 110 / 6.3 | [BedriddenDesign](https://makerworld.com/en/models/1941708-arch-napkin-holder) | Nije preuzet |
 | Monstera držač za salvete | Aktivan | Kuhinja i kupatilo | 22 | 67 / 2.9 | [dastoole](https://makerworld.com/en/models/1995317-monstera-napkin-holder) | Nije preuzet |
@@ -171,11 +171,15 @@ Svi direktni linkovi za besplatnu štampu, licence i planovi po komadu: [Slatke-
 
 ## Povučeno po odabiru vlasnika · 08.12.2026.
 
-Povučeno je 18 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
+Povučeno je 25 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
 
 | ID na sajtu | Proizvod |
 |---|---|
+| 82 | Lampa od listića |
 | 85 | Saćasta vaza |
+| 87 | ZARA vaza |
+| 92 | Duga rebrasta saksija |
+| 96 | Rebrasta zdjela |
 | 97 | Mrežasta zdjela |
 | 99 | Posudica srce |
 | 116 | Kutija s ladicama |
@@ -189,9 +193,14 @@ Povučeno je 18 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 156 | Ovalna tacna |
 | 157 | Mjesečeva posudica |
 | 162 | Zidna saksija s pliticom |
+| 163 | Saksije na drvenoj šipki |
 | 164 | Japandi zidna vaza |
+| 165 | Zidni nosač za drvene šipke |
+| 167 | Saksija od užeta |
 | 172 | Samoocjedna posudica za sapun |
 | 173 | Mačka posudica za sapun |
 | 175 | Mjehurasti pladanj |
 
 Izvorni odabir: [withdrawn-2026-12-08.json](../production/nana/withdrawn-2026-12-08.json). Za postojeću SQL Server prodavnicu primijeniti [2026-12-08-withdraw-selected.sql](../production/nana/sql/2026-12-08-withdraw-selected.sql), koji provjerava ID, naziv i putanju slike iz Nana kataloga prije arhiviranja.
+
+Dodatnih sedam proizvoda povučeno je nakon odobrenog pregleda slika i složenosti: [odabir i razlozi](../production/nana/reviewed-withdrawals-2026-12-08.json). Za njih koristiti zaseban [SQL skript pregleda](../production/nana/sql/2026-12-08-reviewed-withdrawals.sql).

@@ -142,10 +142,8 @@
               <details class="nana-product-provenance">
                 <summary>{{ 'NANA.MATERIAL_AND_DESIGN' | translate }}</summary>
                 <p>{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>
-                <p>{{ 'NANA.DESIGN_BY' | translate }} <a [href]="data.sourceUrl" target="_blank" rel="noopener noreferrer">{{ data.designer }}</a></p>
-                @if (data.license.startsWith('https://creativecommons.org/')) {
-                  <a [href]="data.license" target="_blank" rel="noopener noreferrer">Creative Commons</a>
-                }
+                <p>{{ 'NANA.DESIGN_BY' | translate }} {{ data.designer }}</p>
+                <app-product-print-model [productId]="product.id" />
               </details>
             }
 

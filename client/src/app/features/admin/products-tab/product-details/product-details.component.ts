@@ -14,6 +14,7 @@ import { ShopService } from '../../../../core/services/shop.service';
 import { SnackbarService } from '../../../../core/services/snackbar.service';
 import { ReportingService } from '../../../../core/services/reporting.service';
 import { DeleteProductDialogComponent } from '../product-delete/product-delete-dialog.component';
+import { ProductPrintModelComponent } from '../../../../shared/components/product-print-model/product-print-model.component';
 
 @Component({
   selector: 'app-admin-product-details',
@@ -27,7 +28,8 @@ import { DeleteProductDialogComponent } from '../product-delete/product-delete-d
     MatChipsModule,
     MatDialogModule,
     TranslatePipe,
-    CurrencyPipe
+    CurrencyPipe,
+    ProductPrintModelComponent
   ],
   templateUrl: './product-details.component.html'
 })

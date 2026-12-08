@@ -301,12 +301,14 @@
     "imageKind": "edited-photo",
     "primaryImage": "lisnata-lampa-cover.jpg",
     "homeOrder": 0,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Složenija višedijelna viseća lampa: prstenovi, noseće šipke i više redova listića; potreban E27 sklop.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": false,
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 82
   },
   {
     "name": "Valovita lampa",
@@ -567,7 +569,7 @@
     "slug": "zara-vaza",
     "imageCount": 1,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 139.0,
     "hours": 9.0,
@@ -616,12 +618,12 @@
     "imageKind": "edited-photo",
     "primaryImage": "zara-vaza-cover.jpg",
     "homeOrder": 7,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Naslovna slika odsijeca donji dio vaze; proizvod nije prikazan u cjelini.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "dimensions": {
       "status": "complete",
       "scalePercent": 100,
@@ -641,7 +643,9 @@
         "quote": "Dimensions: D7.5 x H20 cm",
         "checkedOn": "2026-12-08"
       }
-    }
+    },
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 87
   },
   {
     "name": "Aurelia vaze",
@@ -954,12 +958,12 @@
     "imageKind": "edited-photo",
     "primaryImage": "duga-saksija-cover.jpg",
     "homeOrder": 11,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Originalne spoljašnje mjere 290 × 150 × 90 mm; pri 100% veličine prelazi ploču 220 × 220 mm.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "dimensions": {
       "status": "complete",
       "scalePercent": 100,
@@ -983,7 +987,9 @@
         "quote": "Dimensions: Inner: 260 × 120 × 88 mm. Outer: 290 × 150 × 90 mm",
         "checkedOn": "2026-12-08"
       }
-    }
+    },
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 92
   },
   {
     "name": "Mačka saksija",
@@ -1202,7 +1208,7 @@
     "slug": "rebrasta-zdjela",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 284.0,
     "hours": 13.0,
@@ -1251,9 +1257,9 @@
     "imageKind": "edited-photo",
     "primaryImage": "rebrasta-zdjela-cover.jpg",
     "homeOrder": 12,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Originalni spoljašnji prečnik 250 mm prelazi ploču 220 × 220 mm pri potvrđenoj veličini 100%.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
     "homeGallery": false,
@@ -1276,7 +1282,9 @@
         "quote": "250 mm outer diameter. 72 mm height",
         "checkedOn": "2026-12-08"
       }
-    }
+    },
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 96
   },
   {
     "name": "Mrežasta zdjela",
@@ -5422,8 +5430,8 @@
     "slug": "saksija-na-sipki",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
+    "suggested": false,
+    "bestSelling": false,
     "grams": 409.0,
     "hours": 15.2,
     "material": "PLA",
@@ -5469,12 +5477,14 @@
     "imageKind": "edited-photo",
     "primaryImage": "saksija-na-sipki-cover.jpg",
     "homeOrder": 81,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Sistem s drvenom šipkom od 32 mm i montažom; nije samostalan mali štampani predmet.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
-    "homeGallery": false
+    "homeGallery": false,
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 163
   },
   {
     "name": "Japandi zidna vaza",
@@ -5595,12 +5605,14 @@
     "imageKind": "edited-photo",
     "primaryImage": "nosac-sipki-cover.jpg",
     "homeOrder": 83,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Sistem zidnih nosača zahtijeva dodatne drvene šipke i montažu; izvan jednostavnije kolekcije sitnih predmeta.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
-    "homeGallery": false
+    "homeGallery": false,
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 165
   },
   {
     "name": "Zidna stanica za reznice",
@@ -5719,12 +5731,14 @@
     "imageKind": "edited-photo",
     "primaryImage": "saksija-uze-cover.jpg",
     "homeOrder": 85,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Na naslovnoj slici dominira biljka, a donji dio saksije izlazi iz kadra; oblik proizvoda nije jasno prikazan.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
-    "homeGallery": true
+    "homeGallery": false,
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 167
   },
   {
     "name": "Postolje za biljke",

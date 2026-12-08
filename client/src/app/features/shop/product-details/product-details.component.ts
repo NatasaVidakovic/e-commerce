@@ -1,5 +1,6 @@
 import { BrandingService } from '../../../core/services/branding.service';
 import { NANA_PRODUCT_DATA } from '../../nana/nana-product-data';
+import { ProductPrintModelComponent } from '../../../shared/components/product-print-model/product-print-model.component';
 import { CatalogTextPipe } from '../../../shared/pipes/catalog-text-pipe';
 import { Component, inject, OnInit, OnDestroy, HostListener, signal } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
@@ -26,6 +27,7 @@ import { NoliReactionService } from '../../../core/services/noli-reaction.servic
   selector: 'app-product-details',
   imports: [CatalogTextPipe,
     NoliIconComponent,
+    ProductPrintModelComponent,
     MatIcon,
     CurrencyPipe,
     CommonModule,
@@ -199,6 +201,7 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
       error: error => { console.error('Failed to load product:', error); this.snackbar.errorFrom(error, 'ERROR_MESSAGES.FAILED_LOAD_PRODUCT'); }
     });
   }
+
 
   loadSuggestedProducts(product: Product) {
     const request: BaseDataViewModelRequest = {

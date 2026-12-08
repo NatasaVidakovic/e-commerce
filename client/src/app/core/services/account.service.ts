@@ -23,11 +23,7 @@ export class AccountService {
   isLoggedIn = computed(() => this.currentUser() !== null); 
   
   login(values: { email: string; password: string }) {
-    return this.http.post<User>(this.baseUrl + 'account/login-with-feedback', values).pipe(
-      tap(user => {
-        if (user) this.signalrService.createHubConnection()
-      })
-    )
+    return this.http.post<User>(this.baseUrl + 'account/login-with-feedback', values);
   }
 
   googleLogin(returnUrl: string = '/') {
@@ -43,6 +39,8 @@ export class AccountService {
     return this.http.get<User>(this.baseUrl + 'account/user-info').pipe(
       map(user => {
         this.currentUser.set(user);
+        // This GET refreshes the identity-bound XSRF cookie before SignalR negotiates.
+        if (user?.email) this.signalrService.createHubConnection();
         return user;
       })
     );
@@ -50,7 +48,10 @@ export class AccountService {
 
   logout() {
     return this.http.post(this.baseUrl + 'account/logout', {}).pipe(
-      tap(() => this.signalrService.stopHubConnection())
+      tap(() => {
+        this.currentUser.set(null);
+        this.signalrService.stopHubConnection();
+      })
     )
   }
 
@@ -66,9 +67,7 @@ export class AccountService {
   }
 
   loginWithFeedback(values: { email: string; password: string }) {
-    return this.http.post<any>(this.baseUrl + 'account/login-with-feedback', values).pipe(
-      tap(() => this.signalrService.createHubConnection())
-    );
+    return this.http.post<any>(this.baseUrl + 'account/login-with-feedback', values);
   }
 
   forgotPassword(email: string) {

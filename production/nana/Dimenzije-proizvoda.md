@@ -8,10 +8,7 @@ Unose se samo potvrđene mjere. Prečnik magneta i format kompatibilne fotografi
 |---|---|---|---|
 | Cumulis lampa | Širina sjenila: 160 mm; Visina sjenila: 200 mm. Navedene su mjere sjenila. Ukupna visina zavisi od odabrane osnove lampe. | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/2012709-cumulis-table-lamp) |
 | Lampa na tronošcu | Visina: 230 mm; Prečnik osnove: 140 mm; Prečnik sjenila: 130 mm; Visina sjenila: 150 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/1532481-table-lamp-with-tripod) |
-| ZARA vaza | Visina: 200 mm; Spoljašnji prečnik: 75 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/1906003-japandi-vase-zara-minimalist-wavy-design) |
-| Duga rebrasta saksija | Širina: 290 mm; Dubina: 150 mm; Visina: 90 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/2128161-stackable-long-modern-planter-organizer-with-lid) |
 | Mačka saksija | Prečnik otvora za biljku: 55 mm; Dubina otvora za biljku: 50 mm. Navedene su unutrašnje mjere otvora, a ne spoljašnje mjere saksije. | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/1904396-planter-cat) |
-| Rebrasta zdjela | Spoljašnji prečnik: 250 mm; Visina: 72 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things) |
 | Japandi jelka | Visina: 150 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3454676-japandi-christmas-tree) |
 | Rebrasti organizer za četkice | Širina: 168 mm; Dubina: 93 mm; Visina: 105 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle) |
 | Rebrasta kvadratna posudica | Širina: 101.98 mm; Dubina: 101.98 mm; Visina: 31.93 mm.  | Spoljašnje mjere | [STL geometrija](https://www.thingiverse.com/thing:7334153) |
@@ -20,12 +17,11 @@ Unose se samo potvrđene mjere. Prečnik magneta i format kompatibilne fotografi
 | Mašna spajalica | Širina: 29 mm; Visina: 51 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345) |
 | Kafa spajalica | Širina: 19 mm; Visina: 61 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380) |
 
-Bez potvrđenih mjera: 73 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
+Bez potvrđenih mjera: 69 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
 
 | Proizvod | Original za provjeru |
 |---|---|
 | Rebrasta LED lampa | [rebrasta-led-lampa](https://makerworld.com/en/models/1299361-led-lamp-kit-001) |
-| Lampa od listića | [lisnata-lampa](https://makerworld.com/en/models/1141880-leaf-lamp) |
 | Valovita lampa | [valovita-lampa](https://makerworld.com/en/models/2837108-lampe-wavy-design-moderne-ambiance-cosy) |
 | Origami lampica | [origami-lampica](https://makerworld.com/en/models/1871775-table-tealight-lamp-set-2) |
 | Zephyr vaza | [zephyr-vaza](https://www.myminifactory.com/object/3d-print-zephyr-vase-81577) |
@@ -67,10 +63,7 @@ Bez potvrđenih mjera: 73 proizvoda. Za njih su potrebni originalni STL/3MF fajl
 | Cvjetni podmetač | [cvjetni-podmetac](https://makerworld.com/en/models/137264-flower-coaster) |
 | Cvjetni straničnici | [cvjetni-stranicnici](https://makerworld.com/en/models/2823261-floral-paperclip-bookmarks-cute-flower-set) |
 | Ukras s imenom | [ukras-s-imenom](https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name) |
-| Saksije na drvenoj šipki | [saksija-na-sipki](https://makerworld.com/en/models/2782588-vertical-pot-planter) |
-| Zidni nosač za drvene šipke | [nosac-sipki](https://makerworld.com/en/models/3191009-dowel-hanger-and-storage) |
 | Zidna stanica za reznice | [stanica-reznice](https://makerworld.com/en/models/3543909-propagation-station-the-block) |
-| Saksija od užeta | [saksija-uze](https://makerworld.com/en/models/1719881-rope-planter) |
 | Postolje za biljke | [postolje-biljke](https://makerworld.com/en/models/2066232-plant-stand) |
 | Lučni držač za salvete | [lucni-salvete](https://makerworld.com/en/models/1941708-arch-napkin-holder) |
 | Monstera držač za salvete | [monstera-salvete](https://makerworld.com/en/models/1995317-monstera-napkin-holder) |

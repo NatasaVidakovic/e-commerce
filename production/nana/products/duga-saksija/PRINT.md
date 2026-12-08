@@ -1,6 +1,6 @@
 # Duga rebrasta saksija
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Originalne spoljašnje mjere 290 × 150 × 90 mm; pri 100% veličine prelazi ploču 220 × 220 mm.
 
 Dizajn: Stackable Long Modern Planter / Organizer with Lid — 3dagon
 Izvor: https://makerworld.com/en/models/2128161-stackable-long-modern-planter-organizer-with-lid

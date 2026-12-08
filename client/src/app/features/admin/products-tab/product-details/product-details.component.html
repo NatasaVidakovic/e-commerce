@@ -5,9 +5,9 @@
       {{ 'COMMON.BACK' | translate }}
     </button>
 
-    <div class="flex justify-between items-center">
+    <div class="flex flex-wrap justify-between items-center gap-4">
       <h1 class="text-3xl font-bold">{{ 'PRODUCT.DETAILS' | translate }}</h1>
-      <div class="flex gap-2">
+      <div class="flex flex-wrap gap-2 max-w-full">
         <button mat-raised-button color="primary" (click)="editProduct()" [disabled]="!product">
           <mat-icon>edit</mat-icon>
           {{ 'COMMON.EDIT' | translate }}
@@ -90,6 +90,13 @@
     <h2 class="text-xl font-semibold mb-4">{{ 'PRODUCT.DESCRIPTION' | translate }}</h2>
     <p class="whitespace-pre-wrap" style="color: var(--color-text-secondary);">{{ (product?.description) | catalogText }}</p>
   </mat-card>
+
+  @if (product && (product.brand === 'Nana' || product.brand === 'Nana arhiva')) {
+    <mat-card class="p-6 mt-6">
+      <h2 class="text-xl font-semibold mb-4">{{ 'NANA.PRINT_MODEL' | translate }}</h2>
+      <app-product-print-model [productId]="product.id" />
+    </mat-card>
+  }
 
   <ng-template #loadingTemplate>
     <mat-card class="p-6">
