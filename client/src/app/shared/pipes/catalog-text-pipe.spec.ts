@@ -8,6 +8,7 @@ describe('Bilingual Noli catalog labels', () => {
   let lang: 'sr' | 'en';
   let noli: boolean;
   let lumen: boolean;
+  let nana: boolean;
   const labels: Record<string, {sr: string, en: string}> = {
     'NOLI.CANDLES': {sr:'Mirisne svijeće', en:'Scented candles'},
     'LUMEN.CANDLES': {sr:'Svijeće', en:'Candles'},
@@ -18,8 +19,9 @@ describe('Bilingual Noli catalog labels', () => {
     lang = 'sr';
     noli = true;
     lumen = false;
+    nana = false;
     TestBed.configureTestingModule({providers:[
-      {provide: BrandingService, useValue: {isNoli: () => noli, isLumen: () => lumen}},
+      {provide: BrandingService, useValue: {isNoli: () => noli, isLumen: () => lumen, isNana: () => nana}},
       {provide:TranslateService,useValue:{instant:(key: string)=>labels[key]?.[lang] || key}}
     ]});
     pipe = TestBed.runInInjectionContext(() => new CatalogTextPipe());
@@ -31,6 +33,14 @@ describe('Bilingual Noli catalog labels', () => {
   });
   it('localizes filter labels without changing the underlying enum value', () => {
     expect(pipe.transform('CashOnDelivery','option')).toBe('Plaćanje pouzećem');
+  });
+  it('shows the new storefront name for legacy catalog brand labels', () => {
+    noli = false;
+    nana = true;
+    expect(pipe.transform('Nana')).toBe('Kreativni svijet');
+    expect(pipe.transform('Vaza Nana')).toBe('Vaza Nana');
+    nana = false;
+    expect(pipe.transform('Nana')).toBe('Nana');
   });
   it('preserves merchant-entered names', () => {
     expect(pipe.transform('My new collection')).toBe('My new collection');

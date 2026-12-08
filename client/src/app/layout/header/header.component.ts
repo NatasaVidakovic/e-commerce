@@ -43,7 +43,7 @@ export class HeaderComponent implements OnInit {
 
   logoSrc = computed(() => {
     const config = this.themeService.themeConfig();
-    return config.logoUrl || (this.branding.isNana() ? '/brand/nana/favicon.svg' : this.branding.isLumen() ? '/brand/lumen/favicon.svg' : this.branding.isNoli() ? '/brand/noli-mascot.png' : '/images/logo.png');
+    return config.logoUrl || (this.branding.isNana() ? '/brand/kreativni-svijet/KS_znak.png' : this.branding.isLumen() ? '/brand/lumen/favicon.svg' : this.branding.isNoli() ? '/brand/noli-mascot.png' : '/images/logo.png');
   });
 
   private router = inject(Router);

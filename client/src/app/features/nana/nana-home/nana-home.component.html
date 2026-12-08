@@ -1,30 +1,15 @@
-<!--
-  Entrance: large photographs of printed pieces fill the band, a white veil lies over them,
-  the words sit on the left and the Nana leaf on the right.
--->
+<!-- The supplied illustration is the homepage entrance on every screen size. -->
 <section class="nana-hero" [class.text-only]="!showHeroImage()">
   @if (showHeroImage()) {
-    <div class="hero-photos" aria-hidden="true">
-      @for (photo of heroPhotos(); track photo) {
-        <img [src]="photo" alt="" fetchpriority="high" />
-      }
-      <!-- Phones: one shelf with several pieces side by side. -->
-      <img class="hero-shelf" src="/brand/nana/hero-japandi.jpg" alt="" />
-    </div>
+    <img class="hero-illustration" src="/brand/kreativni-svijet/homepage.png" alt="" width="1920" height="800" fetchpriority="high" />
   }
   <div class="hero-veil">
     <div class="hero-copy">
-      @if (heroTitle()) {
-        <h1>{{ heroTitle() }}</h1>
-      } @else {
-        <h1>{{ 'NANA.HERO_TITLE_1' | translate }} <em>{{ 'NANA.HERO_TITLE_2' | translate }}</em></h1>
-      }
-      <p>{{ heroSubtitle() || ('NANA.HERO_TEXT' | translate) }}</p>
+      <h1>{{ 'NANA.HERO_TITLE' | translate }}</h1>
       <div class="hero-actions">
         <a routerLink="/shop" class="nana-button">{{ 'NANA.SHOP_NOW' | translate }} <app-noli-icon name="arrow" /></a>
       </div>
     </div>
-    <app-nana-logo class="hero-logo" />
   </div>
 </section>
 @if (collectionCategories.length) {

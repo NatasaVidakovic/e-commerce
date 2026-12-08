@@ -1,25 +1,24 @@
-// Nana: white, quiet and sculptural. Soft washes, rounded corners and translucent materials,
-// arranged with Apple Human Interface principles: clarity, deference to the objects, and depth.
+// Kreativni svijet: the supplied olive artwork, warm paper and hand-drawn lettering.
 html[data-brand="nana"] {
-  // Palette: white, cream and pearl for surfaces, dune sand for buttons and darker accents. No greys.
+  // Palette sampled from the supplied logo and homepage illustration: olive, cream and warm paper.
   --nana-pearl: #f6f0e8;
-  --nana-sand: #dfcdb8;
-  --nana-sand-strong: #d2bca3;
-  --nana-cream: #f5ece2;
-  --nana-brown: #6b5a4e;
-  --nana-ink: #4a4541;
-  --nana-line: #efe7dd;
+  --nana-sand: #e1dcc0;
+  --nana-sand-strong: #d3cca9;
+  --nana-cream: #f1e8dc;
+  --nana-brown: #4f4617;
+  --nana-ink: #3e391f;
+  --nana-line: #e8dfcf;
   // Soft card surface from the Nana card system: a warm off-white wash.
   // Cards are a translucent wash with a hairline edge, so the page shows softly through them.
-  --nana-card: #f8f2ea;
+  --nana-card: #f6f0e8;
   --nana-hairline: color-mix(in srgb, var(--nana-ink) 7%, transparent);
-  --nana-line-strong: #e2d5c6;
+  --nana-line-strong: #d9ceb5;
   --nana-radius: 12px;
   --nana-radius-lg: 18px;
   --nana-soft: var(--nana-pearl);
-  --nana-soft-strong: #eee3d6;
-  --nana-paper: #ffffff;
-  --nana-header-height: 64px;
+  --nana-soft-strong: #e9e4d3;
+  --nana-paper: #fdfbf7;
+  --nana-header-height: 76px;
   // Apple-style system: one page gutter, an 8pt rhythm, a clear type scale, 40/44px targets,
   // translucent materials and calm spring-like easing.
   --nana-gutter: clamp(20px, 5vw, 88px);
@@ -40,53 +39,53 @@ html[data-brand="nana"] {
   --nana-text-title2: clamp(24px, 2.4vw, 28px);
   --nana-text-title1: clamp(30px, 3.2vw, 40px);
   --nana-text-large: clamp(38px, 4.8vw, 64px);
-  --nana-display-weight: 500;
+  --nana-display-weight: 400;
   // Icon font drawn at the same light weight as the 1.4px line icons.
   // Material symbols as thin as the Nana line icons (1.4px stroke), so both read as one family.
   --ui-icon-weight: 250;
   --nana-space-section: clamp(64px, 9vw, 128px);
   --noli-header-height: var(--nana-header-height);
-  // A single, highly legible sans for text and headings; the serif stays only in the logo.
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-display: var(--font-body);
-  --color-primary: #6b5a4e;
-  --color-primary-hover: #57493f;
-  --color-primary-active: #3d332c;
-  --color-primary-light: #f5ede3;
-  --color-primary-lighter: #fbf7f1;
-  --color-secondary: #8a7b70;
-  --color-secondary-hover: #6b5a4e;
-  --color-secondary-active: #57493f;
-  --color-secondary-light: #f5ede3;
-  --color-accent: #6b5a4e;
-  --color-accent-hover: #3d332c;
-  --color-text-primary: #4a4541;
-  --color-text-secondary: #6b5d52;
-  --color-text-tertiary: #8a7a6d;
-  --color-text-disabled: #c4b6a8;
-  --color-text-inverse: #ffffff;
-  --color-bg-primary: #ffffff;
-  --color-bg-secondary: #fbf7f1;
-  --color-bg-tertiary: #f5ede3;
-  --color-bg-hover: #f7f0e7;
-  --color-bg-active: #efe4d6;
+  // Hand-drawn headings echo the logo; rounded body text stays readable in the shop.
+  --font-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Delius", "Trebuchet MS", sans-serif;
+  --color-primary: #4f4617;
+  --color-primary-hover: #3e3711;
+  --color-primary-active: #342e13;
+  --color-primary-light: #f1e8dc;
+  --color-primary-lighter: #faf6ee;
+  --color-secondary: #7b7353;
+  --color-secondary-hover: #4f4617;
+  --color-secondary-active: #3e3711;
+  --color-secondary-light: #f1e8dc;
+  --color-accent: #4f4617;
+  --color-accent-hover: #342e13;
+  --color-text-primary: #3e391f;
+  --color-text-secondary: #6c6447;
+  --color-text-tertiary: #7d755d;
+  --color-text-disabled: #b5ac91;
+  --color-text-inverse: #fdfbf7;
+  --color-bg-primary: #fdfbf7;
+  --color-bg-secondary: #faf6ee;
+  --color-bg-tertiary: #f1e8dc;
+  --color-bg-hover: #f1ebde;
+  --color-bg-active: #e9e4d3;
   --color-bg-disabled: #f6f0e8;
-  --color-surface: #ffffff;
-  --color-surface-hover: #fcf8f2;
-  --color-surface-raised: #ffffff;
-  --color-surface-variant: #fbf7f1;
-  --color-border-primary: #f0e7dc;
-  --color-border-secondary: #e3d6c6;
-  --color-border-focus: #6b5a4e;
+  --color-surface: #fdfbf7;
+  --color-surface-hover: #faf6ee;
+  --color-surface-raised: #fdfbf7;
+  --color-surface-variant: #faf6ee;
+  --color-border-primary: #e8dfcf;
+  --color-border-secondary: #d9ceb5;
+  --color-border-focus: #4f4617;
   --color-input-bg: transparent;
-  --color-input-border: #dccdbb;
-  --color-input-border-focus: #6b5a4e;
-  --color-input-text: #3d332c;
-  --color-input-placeholder: #9a8b7e;
-  --color-btn-primary-text: #ffffff;
+  --color-input-border: #d5caae;
+  --color-input-border-focus: #4f4617;
+  --color-input-text: #342e13;
+  --color-input-placeholder: #8a8165;
+  --color-btn-primary-text: #fdfbf7;
   --color-product-card: transparent;
-  --color-filter-active-bg: #f5ede3;
-  --color-filter-active-text: #3d332c;
+  --color-filter-active-bg: #f1e8dc;
+  --color-filter-active-text: #342e13;
   --color-filter-inactive-chip: transparent;
   --color-success: #5f6f55;
   --color-success-light: #eef1ea;
@@ -104,8 +103,8 @@ html[data-brand="nana"] {
   --color-info: #7a6a5e;
   --color-info-light: #f6efe7;
   --color-info-dark: #5a4c42;
-  --color-star: #a08670;
-  --color-favorite: #6b5a4e;
+  --color-star: #8a7841;
+  --color-favorite: #4f4617;
   --color-snackbar-error-bg: #f6ebe7;
   --color-snackbar-error-text: #74392c;
   --color-snackbar-success-bg: #eef1ea;
@@ -114,24 +113,24 @@ html[data-brand="nana"] {
   --color-snackbar-warning-text: #6b5130;
   --color-snackbar-info-bg: #f6efe7;
   --color-snackbar-info-text: #5a4c42;
-  --color-badge-draft-bg: #f5ede3;
-  --color-badge-draft-text: #6b5d52;
+  --color-badge-draft-bg: #f1e8dc;
+  --color-badge-draft-text: #6c6447;
   --color-badge-active-bg: #eef1ea;
   --color-badge-active-text: #3f4d37;
   --color-badge-expired-bg: #f6ebe7;
   --color-badge-expired-text: #74392c;
   --color-badge-disabled-bg: #f4f2f0;
   --color-badge-disabled-text: #7d726b;
-  --color-discount-text: #6b5a4e;
-  --color-discount-count-bg: #f5ece2;
-  --color-discount-count-text: #57493f;
-  --gradient-primary: linear-gradient(135deg, #6b5a4e, #57493f);
-  --gradient-secondary: linear-gradient(135deg, #ddd2ca, #8a7b70);
-  --gradient-accent: linear-gradient(135deg, #f5ece2, #ddd2ca);
-  --gradient-surface: linear-gradient(135deg, #ffffff, #f8f6f3);
+  --color-discount-text: #4f4617;
+  --color-discount-count-bg: #f1e8dc;
+  --color-discount-count-text: #3e3711;
+  --gradient-primary: linear-gradient(135deg, #4f4617, #3e3711);
+  --gradient-secondary: linear-gradient(135deg, #ddd2ca, #7b7353);
+  --gradient-accent: linear-gradient(135deg, #f1e8dc, #ddd2ca);
+  --gradient-surface: linear-gradient(135deg, #fdfbf7, #f8f6f3);
   --shadow-sm: none;
-  --shadow-md: 0 12px 32px #3d332c0d;
-  --shadow-lg: 0 20px 48px #3d332c14;
+  --shadow-md: 0 12px 32px #342e130d;
+  --shadow-lg: 0 20px 48px #342e1314;
   --md-sys-primary: var(--color-primary);
   --md-sys-primary-container: var(--color-primary-light);
   --md-sys-success: var(--color-success);
@@ -155,7 +154,7 @@ html[data-brand="nana"] {
   --mat-sys-outline: var(--color-border-secondary);
   --mat-sys-outline-variant: var(--color-border-primary);
   --mat-sys-error: var(--color-error);
-  --mat-sys-on-error: #ffffff;
+  --mat-sys-on-error: #fdfbf7;
   --mat-sys-error-container: var(--color-error-light);
   --mat-sys-on-error-container: var(--color-error-dark);
   --mat-sys-body-large-font: var(--font-body);

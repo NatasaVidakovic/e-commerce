@@ -7,7 +7,6 @@ import { CartService } from '../../../core/services/cart.service';
 import { AccountService } from '../../../core/services/account.service';
 import { SnackbarService } from '../../../core/services/snackbar.service';
 import { NoliIconComponent } from '../../../shared/components/noli-icon/noli-icon.component';
-import { NanaLogoComponent } from '../../../shared/components/nana-logo/nana-logo.component';
 import { Product } from '../../../shared/models/product';
 import { ShopService } from '../../../core/services/shop.service';
 import { FavouritesService } from '../../../core/services/favourites.service';
@@ -17,7 +16,7 @@ import { NANA_PRODUCT_DATA } from '../nana-product-data';
 // The Nana homepage is a quiet gallery: every product as an image with one add-to-bag button.
 @Component({
   selector: 'app-nana-home',
-  imports: [RouterLink, TranslatePipe, NoliIconComponent, NanaLogoComponent],
+  imports: [RouterLink, TranslatePipe, NoliIconComponent],
   templateUrl: './nana-home.component.html',
   styleUrl: './nana-home.component.scss',
 })
@@ -34,18 +33,6 @@ export class NanaHomeComponent extends HomeComponent {
   private readonly savingFavourites = signal<ReadonlySet<number>>(new Set());
 
   readonly showHeroImage = computed(() => this.nanaTheme.themeConfig().showWelcomeImage !== false);
-  // Three real photos of printed pieces, in the same cream tone as the covers, fill the entrance;
-  // an administrator's welcome image takes the first place.
-  readonly heroPhotos = computed(() => {
-    const configured = this.nanaTheme.themeConfig().welcomeImageUrl;
-    const first = configured && configured !== '/brand/nana/hero.jpg'
-      ? configured : '/brand/nana/products/decor/cumulis-lampa-cover.jpg';
-    return [
-      first,
-      '/brand/nana/products/decor/japandi-set-cover.jpg',
-      '/brand/nana/products/decor/geometrijska-saksija-cover.jpg',
-    ];
-  });
   // Real photographs of printed pieces at home.
   readonly packaging = [
     { image: '/brand/nana/story/story-kitchen.jpg', alt: 'NANA.STORY_KITCHEN_ALT' },

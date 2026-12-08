@@ -1,39 +1,31 @@
 :host {
   display: inline-block;
   line-height: 1;
-  color: var(--nana-brown, #6b5a4e);
 }
 .nana-logo {
   display: inline-flex;
   align-items: center;
-  gap: calc(10px * var(--nana-logo-scale, 1));
+  gap: calc(12px * var(--nana-logo-scale, 1));
 }
-// The print layers are lighter than the outline, so the leaf reads first and the layers as its texture.
-.layers {
-  opacity: 0.55;
-}
-// Hosts can scale the whole mark with --nana-logo-scale.
 .emblem {
-  width: calc(26px * var(--nana-logo-scale, 1));
-  height: calc(33px * var(--nana-logo-scale, 1));
+  display: block;
+  width: calc(58px * var(--nana-logo-scale, 1));
+  height: auto;
   flex-shrink: 0;
 }
 .wordmark {
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: calc(32px * var(--nana-logo-scale, 1));
-  font-weight: 400;
-  letter-spacing: 0.005em;
-  transform: translateY(2px);
+  display: block;
+  width: calc(220px * var(--nana-logo-scale, 1));
+  height: auto;
+  overflow: hidden;
 }
-:host(.stacked) .nana-logo {
-  flex-direction: column;
-  gap: 2px;
+.full-logo {
+  display: block;
+  width: calc(240px * var(--nana-logo-scale, 1));
+  height: auto;
 }
-:host(.stacked) .emblem {
-  width: 20px;
-  height: 26px;
-}
-:host(.stacked) .wordmark {
-  font-size: 24px;
-  transform: none;
+:host-context([data-theme="dark"]) .nana-logo {
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: #f6f0e8;
 }

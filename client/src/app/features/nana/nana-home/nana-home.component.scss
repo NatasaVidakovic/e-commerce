@@ -47,112 +47,83 @@ app-noli-icon {
   height: 16px;
 }
 
-// Hero: one wide band. Large photographs underneath, a white veil over them,
-// the words on the left and the Nana leaf on the right.
+// The open left half of the original illustration carries the introduction.
 .nana-hero {
   position: relative;
-  margin: calc(var(--nana-header-height) + 8px) var(--nana-gutter) 0;
-  border-radius: var(--nana-radius-lg);
+  margin: var(--nana-header-height) 0 0;
+  min-height: clamp(440px, 41.67vw, 720px);
   overflow: hidden;
   isolation: isolate;
-  animation: fade 1.2s var(--nana-ease) both;
+  background: #f6f0e8;
+  color: #4f4617;
+  animation: fade 0.8s var(--nana-ease) both;
 }
-.hero-photos {
+.hero-illustration {
   position: absolute;
   inset: 0;
-  z-index: -1;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  background: #f1e7db;
-}
-.hero-photos img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  mix-blend-mode: multiply;
+  object-position: center right;
+  z-index: -1;
 }
-.hero-photos .hero-shelf {
-  display: none;
-}
-// The words and the leaf lie over the photographs under one milky white veil, a little denser behind
-// the words, so the name and the text read clearly while the pieces show softly through everywhere.
 .hero-veil {
   display: flex;
   align-items: center;
-  gap: 32px;
-  min-height: min(68svh, 620px);
-  padding: clamp(40px, 6vw, 88px) clamp(28px, 5vw, 80px);
-  background: linear-gradient(90deg,
-    color-mix(in srgb, var(--color-bg-primary) 72%, transparent) 0%,
-    color-mix(in srgb, var(--color-bg-primary) 64%, transparent) 40%,
-    color-mix(in srgb, var(--color-bg-primary) 56%, transparent) 100%);
+  min-height: inherit;
+  padding: clamp(40px, 5vw, 80px) var(--nana-gutter);
 }
 .hero-copy {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 28px;
-  flex: 0 0 min(34%, 460px);
-  min-width: 0;
+  gap: 24px;
+  width: 44%;
+  max-width: 600px;
+}
+.hero-copy .hero-brand {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(16px, 1.6vw, 22px);
+  letter-spacing: 0.12em;
+  color: #4f4617;
 }
 .hero-copy h1 {
-  font-size: var(--nana-text-large);
-  line-height: 1.04;
-  letter-spacing: -0.035em;
+  font-size: clamp(36px, 4.2vw, 64px);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  color: #4f4617;
   text-wrap: balance;
 }
 .hero-copy h1 em {
   display: block;
   font-style: normal;
-  color: var(--nana-brown);
 }
 .hero-copy p {
-  max-width: 420px;
-  margin: -8px 0 0;
+  max-width: 36ch;
+  margin: 0;
   font-size: var(--nana-text-body);
-  line-height: 1.6;
-  color: var(--nana-ink);
+  line-height: 1.65;
+  color: #655d38;
 }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 24px;
+  gap: 12px;
 }
-
-// The leaf and wordmark, large, spread across the two photographs on the right.
-.hero-logo {
-  flex: 1;
-  display: flex;
-  justify-content: center;
-  min-width: 0;
+.hero-actions .nana-button {
+  background: #4f4617;
+  color: #fffdf7;
 }
-.hero-logo ::ng-deep .nana-logo {
-  gap: clamp(12px, 2vw, 32px);
+.hero-actions .nana-button:hover {
+  background: #3e3711;
 }
-.hero-logo ::ng-deep .emblem {
-  width: clamp(64px, 9vw, 132px);
-  height: clamp(82px, 11.5vw, 168px);
-}
-.hero-logo ::ng-deep .wordmark {
-  font-size: clamp(96px, 15vw, 232px);
-  line-height: 1;
-  transform: translateY(0.06em);
-}
-.hero-copy > *,
-.hero-logo {
-  animation: rise 0.9s var(--nana-ease-out) both;
-}
-@for $i from 2 through 3 {
-  .hero-copy > :nth-child(#{$i}) {
-    animation-delay: #{($i - 1) * 0.08}s;
-  }
-}
-.hero-logo {
-  animation-delay: 0.3s;
-}
-.nana-hero.text-only .hero-veil {
+.nana-hero.text-only {
   background: var(--nana-card);
+}
+.nana-hero.text-only .hero-copy {
+  width: 100%;
 }
 
 // Gallery: image first, nothing else but a soft add-to-bag button.
@@ -401,69 +372,44 @@ app-noli-icon {
     margin-inline: auto;
   }
 }
-// Tablets and phones: the photographs above, the words below, both centred.
-// Tablets: the leaf moves above the words, everything centred over one photograph row.
+// Preserve the complete shelf illustration below the copy on narrower screens.
 @media (max-width: 899px) {
+  .nana-hero {
+    min-height: 0;
+    padding-bottom: clamp(250px, 43vw, 390px);
+  }
+  .hero-illustration {
+    inset: auto 0 0 auto;
+    width: 100%;
+    height: clamp(250px, 43vw, 390px);
+    object-fit: cover;
+    object-position: right bottom;
+  }
   .hero-veil {
-    flex-direction: column-reverse;
+    min-height: 0;
+    padding-block: 40px 24px;
     justify-content: center;
-    gap: 28px;
     text-align: center;
-    background: color-mix(in srgb, var(--color-bg-primary) 68%, transparent);
   }
   .hero-copy {
+    width: 100%;
     align-items: center;
+    gap: 20px;
+  }
+  .hero-copy h1 {
+    font-size: clamp(36px, 7vw, 52px);
+  }
+  .hero-copy p {
+    max-width: 36ch;
   }
   .hero-actions {
     justify-content: center;
   }
-  .hero-copy {
-    flex: none;
+  .nana-hero.text-only {
+    padding-bottom: 24px;
   }
-  .hero-logo ::ng-deep .wordmark { font-size: clamp(64px, 16vw, 120px); }
-  .hero-logo ::ng-deep .emblem { width: clamp(44px, 9vw, 70px); height: clamp(56px, 11.5vw, 90px); }
 }
 @media (max-width: 767px) {
-  .nana-hero {
-    margin-top: calc(var(--nana-header-height) + 4px);
-  }
-  // Phones: the upright photo, close around the pieces, fills the entrance; the leaf, the words and
-  // the button sit over the pieces in the middle, under an even milky white veil.
-  .nana-hero {
-    aspect-ratio: 3 / 4;
-    max-height: 640px;
-  }
-  .hero-copy,
-  .hero-logo {
-    flex: none;
-  }
-  .hero-copy h1 {
-    font-size: 34px;
-  }
-  .hero-logo ::ng-deep .wordmark { font-size: 52px; }
-  .hero-logo ::ng-deep .emblem { width: 34px; height: 44px; }
-  .hero-photos {
-    display: block;
-  }
-  .hero-photos img {
-    display: none;
-  }
-  .hero-photos .hero-shelf {
-    display: block;
-    mix-blend-mode: normal;
-  }
-  .hero-veil {
-    height: 100%;
-    min-height: 0;
-    justify-content: center;
-    padding: 24px 20px;
-    gap: 14px;
-    background: color-mix(in srgb, var(--color-bg-primary) 60%, transparent);
-  }
-  .hero-copy {
-    gap: 22px;
-  }
-
   .gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -485,8 +431,7 @@ app-noli-icon {
 @media (prefers-reduced-motion: reduce) {
   .piece,
   .nana-hero,
-  .hero-copy > *,
-  .hero-logo {
+  .hero-copy > * {
     animation: none;
   }
 }
