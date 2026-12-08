@@ -76,6 +76,114 @@ docker exec webshop-prod-nginx-1 wget -q -T 25 -O - \
 
 Proveri očekivani katalog, javni HTTPS, prijavu, Google login ako je podešen i generisanje PDF-a sa testnim podacima. `/health/ready` je interna nginx provera. Potvrdi da nema host portova, da su stari servisi dostupni i da nema novih restartova.
 
+## Objava na postojećem Hostinger VPS-u u pet koraka
+
+### 1. Provjerite aktivnu verziju
+
+Ovaj blok samo čita stanje i šalje dva javna GET zahtjeva. Pokrenite ga na VPS-u.
+
+```bash
+cd /srv/webshop
+hostname -s
+grep -E '^WEBSHOP_(HOSTNAME|API_IMAGE|FRONTEND_IMAGE)=' compose.env
+docker ps -a --filter label=com.docker.compose.project=webshop-prod \
+  --format 'table {{.Names}}\t{{.Image}}\t{{.Status}}'
+docker ps -q --filter label=com.docker.compose.project=webshop-prod |
+  xargs -r docker inspect --format '{{.Name}} tag={{.Config.Image}} image_id={{.Image}} started={{.State.StartedAt}} restarts={{.RestartCount}}'
+for path in / /api/products; do
+  curl -fsS -o /dev/null -w "$path HTTP %{http_code}\n" "https://shop.thesmartflow.net$path"
+done
+```
+
+Na provjeri 8. decembra 2026. aktivni su bili `webshop-api:hostinger-20261128.8` i `webshop-frontend:hostinger-20261129.1`. Oba URL-a vratila su HTTP 200. Za svaku objavu ponovite provjeru i zabilježite tagove za povratak. Tag i ID image-a identifikuju artefakt. Git commit možete očitati iz oznake `org.opencontainers.image.revision` ako je prisutna.
+
+### 2. Izgradite i prenesite image
+
+Za izmjenu samo frontenda, poput brenda Kreativni svijet u `cab7a56`, koristite sljedeći primjer za PowerShell 7.4 ili noviji iz korijena repozitorijuma. Postavite željeni commit i SSH adresu. Za objavu koja uključuje API ili deploy konfiguraciju koristite postupak iz odjeljka **Izgradi i prenesi**, uz odgovarajući tag.
+
+```powershell
+$ErrorActionPreference = 'Stop'
+$PSNativeCommandUseErrorActionPreference = $true
+$commit = git rev-parse --verify 'cab7a56^{commit}'
+$tag = "hostinger-$($commit.Substring(0, 7))"
+$target = 'root@srv2138321.hstgr.cloud'
+$stage = Join-Path $env:TEMP "webshop-$([guid]::NewGuid())"
+$src = Join-Path $stage 'src'
+New-Item -ItemType Directory -Path $src | Out-Null
+git archive --format=tar -o "$stage/source.tar" $commit
+tar -xf "$stage/source.tar" -C $src
+docker build --platform linux/amd64 --label "org.opencontainers.image.revision=$commit" -f "$src/dockerfile.frontend" -t "webshop-frontend:$tag" $src
+docker save -o "$stage/webshop-frontend.tar" "webshop-frontend:$tag"
+$hash = (Get-FileHash "$stage/webshop-frontend.tar" -Algorithm SHA256).Hash.ToLowerInvariant()
+[IO.File]::WriteAllText("$stage/SHA256SUMS", "$hash  webshop-frontend.tar" + [char]10)
+ssh $target "umask 077 && mkdir -p /srv/webshop/releases/$tag"
+scp "$stage/webshop-frontend.tar" "$stage/SHA256SUMS" "${target}:/srv/webshop/releases/$tag/"
+```
+
+### 3. Provjerite i učitajte paket na VPS
+
+Nastavite u istoj Bash sesiji kroz korake 3–5. Za objavu oba image-a koristite `webshop-images.tar` iz paketa. Ako paket sadrži konfiguraciju, raspakujte je odvojeno i pregledajte razlike prije zamjene fajlova. Sačuvajte postojeće tajne i kopije svih konfiguracionih fajlova koje mijenjate.
+
+```bash
+set -euo pipefail
+umask 077
+test "$(hostname -s)" = srv2138321
+cd /srv/webshop
+tag=hostinger-cab7a56
+release="/srv/webshop/releases/$tag"
+d() { docker --host unix:///var/run/docker.sock "$@"; }
+c() {
+  d compose -p webshop-prod --project-directory /srv/webshop \
+    --env-file /srv/webshop/compose.env -f /srv/webshop/compose.hostinger.yml "$@"
+}
+ws() { bash /srv/webshop/webshop-compose.sh "$@"; }
+df -h "$(d info --format '{{.DockerRootDir}}')"
+(cd "$release" && sha256sum -c SHA256SUMS)
+d load -i "$release/webshop-frontend.tar"
+```
+
+### 4. Aktivirajte izdanje
+
+Za objavu samo frontenda promijenite njegov tag i pokrenite samo servis `frontend`.
+
+```bash
+backup="$(mktemp -d "$release/before.XXXXXX")"
+cp -p compose.env "$backup/"
+printf 'Kopija prethodne konfiguracije: %s\n' "$backup"
+test "$(grep -c '^WEBSHOP_FRONTEND_IMAGE=' compose.env)" -eq 1
+sed -i "s|^WEBSHOP_FRONTEND_IMAGE=.*|WEBSHOP_FRONTEND_IMAGE=webshop-frontend:$tag|" compose.env
+chmod 600 compose.env
+ws check
+c up -d --no-deps --pull never frontend
+```
+
+Za objavu API-ja i frontenda ažurirajte odgovarajuće tagove. Ako provjera verzija potvrdi da su sve migracije već primijenjene, pokrenite `ws check` i `ws app`. Ako izdanje uvodi migracije ili zateknete starije izdanje poput `:first`, prvo napravite provjeren SQL backup, zatim pokrenite `ws unpublish`, `c stop api`, `ws check`, `ws migrate` i `ws app`. Za nove zavisnosti prethodno pokrenite `ws prepare`, a za inicijalni start SQL-a i Redisa `ws data`. Vratite tunel pomoću `ws publish` nakon interne provjere aplikacije i kataloga.
+
+### 5. Potvrdite objavu ili vratite prethodnu verziju
+
+```bash
+ws status
+container="$(c ps -q frontend)"
+test -n "$container"
+d image inspect "$(d inspect --format '{{.Image}}' "$container")" \
+  --format '{{.Id}} commit={{index .Config.Labels "org.opencontainers.image.revision"}}'
+for path in / /api/products; do
+  curl -fsS -o /dev/null -w "$path HTTP %{http_code}\n" "https://shop.thesmartflow.net$path"
+done
+```
+
+Za izdanje koje mijenja API provjerite i image servisa `api` istim postupkom. Otvorite naslovnu i provjerite očekivani izgled i slike proizvoda.
+
+Ako objava samo frontenda ne prođe, u istoj sesiji vratite konfiguraciju iz koraka 4 i ponovo pokrenite frontend.
+
+```bash
+cp -p "$backup/compose.env" /srv/webshop/compose.env
+ws check
+c up -d --no-deps --pull never frontend
+```
+
+Za povratak cijelog izdanja vrijede uslovi kompatibilnosti baze iz narednog odjeljka.
+
 ## Nadogradnja, rollback i podaci
 
 - Sačuvaj prethodne tagove, konfiguraciju i SQL backup van VPS-a. Ako se šema menja, prvo ugasi webshop tunel i API upise. Učitaj nove image-e, promeni dva taga, izvrši `ws check`, `ws migrate`, `ws app` i provere. Vrati tunel tek posle prolaza.
