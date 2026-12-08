@@ -2019,6 +2019,24 @@
     "ABOUT_TEXT_1": "Kreativni svijet je mjesto za hobije, kreativne ideje i sitnice koje uljepšavaju svakodnevicu.",
     "ABOUT_TEXT_2": "Svaki predmet pažljivo pripremamo i pakujemo prije slanja.",
     "MATERIAL_AND_DESIGN": "Materijal i dizajn",
+    "DIMENSIONS": {
+      "TITLE": "Dimenzije",
+      "SCALE": "Mjere originalnog modela pri 100% veličine.",
+      "width": "Širina",
+      "depth": "Dubina",
+      "height": "Visina",
+      "diameter": "Spoljašnji prečnik",
+      "baseDiameter": "Prečnik osnove",
+      "shadeDiameter": "Prečnik sjenila",
+      "shadeWidth": "Širina sjenila",
+      "shadeHeight": "Visina sjenila",
+      "openingDiameter": "Prečnik otvora za biljku",
+      "openingDepth": "Dubina otvora za biljku",
+      "OPENING_ONLY": "Navedene su unutrašnje mjere otvora, a ne spoljašnje mjere saksije.",
+      "SHADE_ONLY": "Navedene su mjere sjenila. Ukupna visina zavisi od odabrane osnove lampe.",
+      "PARTIAL": "Preostale mjere još nisu potvrđene.",
+      "UNVERIFIED": "Tačne mjere ovog proizvoda još nisu potvrđene."
+    },
     "PRINTED_COLOUR": "Boja po tvom izboru",
     "DESIGN_BY": "Dizajn:",
     "EDITED_PHOTO_NOTE": "Naslovni prikaz ima obrađenu boju i pozadinu. Originalne fotografije su u galeriji; nijansa i tekstura zavise od materijala.",
@@ -2036,7 +2054,7 @@
     "ABOUT_PHOTOS": "Naši predmeti",
     "STEP_ORDER_TEXT": "Izabereš predmet u prodavnici.",
     "STEP_MAKE_TEXT": "Pažljivo pripremamo tvoj predmet.",
-    "STEP_PACK_TEXT": "Očistimo ga i stavimo u kutiju.",
+    "STEP_PACK_TEXT": "Spakujemo ga u kutiju.",
     "STEP_DOOR_TEXT": "Kurir ga donosi na tvoju adresu.",
     "LANGUAGE": "Jezik"
   }

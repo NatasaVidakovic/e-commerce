@@ -68,7 +68,28 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "shadeWidth",
+          "millimetres": 160
+        },
+        {
+          "kind": "shadeHeight",
+          "millimetres": 200
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/2012709-cumulis-table-lamp",
+        "quote": "Lampshade. Size: 160mm wide by 200mm tall. Peak Base Size: 130mm wide by 100mm tall. Ridge Base Size: 190mm wide by 195mm tall.",
+        "checkedOn": "2026-12-08"
+      },
+      "noteKey": "SHADE_ONLY"
+    }
   },
   {
     "name": "Lampa na tronošcu",
@@ -130,7 +151,35 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "height",
+          "millimetres": 230
+        },
+        {
+          "kind": "baseDiameter",
+          "millimetres": 140
+        },
+        {
+          "kind": "shadeDiameter",
+          "millimetres": 130
+        },
+        {
+          "kind": "shadeHeight",
+          "millimetres": 150
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/1532481-table-lamp-with-tripod",
+        "quote": "Lampshade: 130 mm (diameter) × 150 mm (height). Tripod Base: 140 mm (diameter) × 70 mm (height). Assembled Height: 230 mm.",
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Rebrasta LED lampa",
@@ -572,7 +621,27 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "height",
+          "millimetres": 200
+        },
+        {
+          "kind": "diameter",
+          "millimetres": 75
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/1906003-japandi-vase-zara-minimalist-wavy-design",
+        "quote": "Dimensions: D7.5 x H20 cm",
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Aurelia vaze",
@@ -890,7 +959,31 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 290
+        },
+        {
+          "kind": "depth",
+          "millimetres": 150
+        },
+        {
+          "kind": "height",
+          "millimetres": 90
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/2128161-stackable-long-modern-planter-organizer-with-lid",
+        "quote": "Dimensions: Inner: 260 × 120 × 88 mm. Outer: 290 × 150 × 90 mm",
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Mačka saksija",
@@ -952,7 +1045,28 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "openingDiameter",
+          "millimetres": 55
+        },
+        {
+          "kind": "openingDepth",
+          "millimetres": 50
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/1904396-planter-cat",
+        "quote": "The cactus opening is 55 mm in diameter and 50 mm deep.",
+        "checkedOn": "2026-12-08"
+      },
+      "noteKey": "OPENING_ONLY"
+    }
   },
   {
     "name": "Zidna saksija",
@@ -1142,7 +1256,27 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": false
+    "homeGallery": false,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "diameter",
+          "millimetres": 250
+        },
+        {
+          "kind": "height",
+          "millimetres": 72
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things",
+        "quote": "250 mm outer diameter. 72 mm height",
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Mrežasta zdjela",
@@ -1281,7 +1415,7 @@
     "imageCount": 1,
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
+    "bestSelling": false,
     "grams": 50.0,
     "hours": 3.0,
     "material": "PLA",
@@ -1329,12 +1463,14 @@
     "imageKind": "edited-photo",
     "primaryImage": "posudica-srce-cover.jpg",
     "homeOrder": 53,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/99",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true
+    "homeGallery": false,
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 99
   },
   {
     "name": "Japandi svijećnjaci",
@@ -1588,7 +1724,23 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "height",
+          "millimetres": 150
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/3454676-japandi-christmas-tree",
+        "quote": "Height: 150 mm / 15 cm",
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Spiralna jelka",
@@ -2934,7 +3086,31 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 168
+        },
+        {
+          "kind": "depth",
+          "millimetres": 93
+        },
+        {
+          "kind": "height",
+          "millimetres": 105
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle",
+        "quote": "Dimensions: 6.6 inches x 3.7 inches x 4.1 inches tall (168mm x 93mm x 105mm outer, 148mm x 74mm inner)",
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Balerina za gumice",
@@ -4133,12 +4309,14 @@
     "imageKind": "edited-photo",
     "primaryImage": "podmetaci-set-cover.jpg",
     "homeOrder": 56,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/146",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": false,
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 146
   },
   {
     "name": "Cvjetni podmetač",
@@ -4319,12 +4497,14 @@
     "imageKind": "edited-photo",
     "primaryImage": "cipkasti-stranicnik-cover.jpg",
     "homeOrder": 78,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/149",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": false,
+    "withdrawnOn": "2026-12-08",
+    "withdrawnStorefrontId": 149
   },
   {
     "name": "Slovo s imenom",
@@ -4954,7 +5134,37 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 101.98
+        },
+        {
+          "kind": "depth",
+          "millimetres": 101.98
+        },
+        {
+          "kind": "height",
+          "millimetres": 31.93
+        }
+      ],
+      "evidence": {
+        "method": "mesh-bounds",
+        "sourceUrl": "https://www.thingiverse.com/thing:7334153",
+        "file": "models/thingiverse-7334153/İstiflenebilir_tabak_-_Kare__0.15_mm.STL",
+        "sha256": "a0b65c4103567d9ae0d94c2443506f1ad867162079d1cde1444c33a440dac15c",
+        "boundsMm": [
+          101.98,
+          101.98,
+          31.93
+        ],
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Rebrasta okrugla posudica",
@@ -5018,7 +5228,33 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "diameter",
+          "millimetres": 101.92
+        },
+        {
+          "kind": "height",
+          "millimetres": 31.9
+        }
+      ],
+      "evidence": {
+        "method": "mesh-bounds",
+        "sourceUrl": "https://www.thingiverse.com/thing:7333543",
+        "file": "models/thingiverse-7333543/İstiflenebilir_tabak_0.15_mm.STL",
+        "sha256": "e7e85301e7ea9f114e9b3e2fb4c02e6aa97f6be692de8252ad4b893a2216f700",
+        "boundsMm": [
+          101.92,
+          101.92,
+          31.9
+        ],
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Rebrasta cvjetna posudica",
@@ -5082,7 +5318,37 @@
     "archivalReason": "",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 148.06
+        },
+        {
+          "kind": "depth",
+          "millimetres": 144.34
+        },
+        {
+          "kind": "height",
+          "millimetres": 31.8
+        }
+      ],
+      "evidence": {
+        "method": "mesh-bounds",
+        "sourceUrl": "https://www.thingiverse.com/thing:7334154",
+        "file": "models/thingiverse-7334154/İstiflenebilir_tabak_-_5_Yapraklı_Çiçek_0.15_mm.STL",
+        "sha256": "3497664d3a76336b3556208223a915557b45b8688e9d769c7b23c908f498d40d",
+        "boundsMm": [
+          148.06,
+          144.34,
+          31.8
+        ],
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Zidna saksija s pliticom",
@@ -7398,7 +7664,27 @@
     "restoreQuantityInStock": 12,
     "homeSize": "small",
     "homeGallery": true,
-    "imageSourceUrl": "https://makerworld.bblmw.com/makerworld/model/US8713f083bc03cf/design/998ccec73f82a5cd.jpg?x-oss-process=image/resize,w_1000/format,webp"
+    "imageSourceUrl": "https://makerworld.bblmw.com/makerworld/model/US8713f083bc03cf/design/998ccec73f82a5cd.jpg?x-oss-process=image/resize,w_1000/format,webp",
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 29
+        },
+        {
+          "kind": "height",
+          "millimetres": 51
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345",
+        "quote": "Size. Bow clip: 29 x 51 mm. Coffee cup clip: 19 x 61 mm",
+        "checkedOn": "2026-12-08"
+      }
+    }
   },
   {
     "name": "Kafa spajalica",
@@ -7470,6 +7756,26 @@
     "restoreQuantityInStock": 12,
     "homeSize": "small",
     "homeGallery": true,
-    "imageSourceUrl": "https://makerworld.bblmw.com/makerworld/model/US8713f083bc03cf/design/61d219a74ec0021f.jpg?x-oss-process=image/resize,w_1000/format,webp"
+    "imageSourceUrl": "https://makerworld.bblmw.com/makerworld/model/US8713f083bc03cf/design/61d219a74ec0021f.jpg?x-oss-process=image/resize,w_1000/format,webp",
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 19
+        },
+        {
+          "kind": "height",
+          "millimetres": 61
+        }
+      ],
+      "evidence": {
+        "method": "author-specification",
+        "sourceUrl": "https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380",
+        "quote": "Size. Bow clip: 29 x 51 mm. Coffee cup clip: 19 x 61 mm",
+        "checkedOn": "2026-12-08"
+      }
+    }
   }
 ]

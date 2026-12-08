@@ -117,6 +117,28 @@
               <p class="nana-pd-desc">{{ product.description | catalogText }}</p>
             }
             @if (nanaProductData; as data) {
+              <section class="nana-product-dimensions" aria-labelledby="product-dimensions-heading">
+                <h2 id="product-dimensions-heading">{{ 'NANA.DIMENSIONS.TITLE' | translate }}</h2>
+                @if (data.dimensions; as dimensions) {
+                  <p>{{ 'NANA.DIMENSIONS.SCALE' | translate }}</p>
+                  <dl>
+                    @for (measurement of dimensions.measurements; track measurement.kind) {
+                      <div>
+                        <dt>{{ ('NANA.DIMENSIONS.' + measurement.kind) | translate }}</dt>
+                        <dd>{{ formatDimension(measurement.millimetres) }} mm</dd>
+                      </div>
+                    }
+                  </dl>
+                  @if (dimensions.noteKey) {
+                    <p>{{ ('NANA.DIMENSIONS.' + dimensions.noteKey) | translate }}</p>
+                  }
+                  @if (dimensions.status === 'partial') {
+                    <p>{{ 'NANA.DIMENSIONS.PARTIAL' | translate }}</p>
+                  }
+                } @else {
+                  <p>{{ 'NANA.DIMENSIONS.UNVERIFIED' | translate }}</p>
+                }
+              </section>
               <details class="nana-product-provenance">
                 <summary>{{ 'NANA.MATERIAL_AND_DESIGN' | translate }}</summary>
                 <p>{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>

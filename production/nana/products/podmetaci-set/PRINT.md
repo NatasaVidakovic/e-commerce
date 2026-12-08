@@ -1,6 +1,6 @@
 # Podmetači s držačem
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/146
 
 Dizajn: Minimalist Coaster Set with Matching Holder — AVERO685
 Izvor: https://makerworld.com/en/models/3646164-minimalist-coaster-set-with-matching-holder

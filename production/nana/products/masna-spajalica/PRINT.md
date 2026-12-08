@@ -26,6 +26,16 @@ Odabran je profil Bow Paper Clip - 8 pcs, 4101345: 13 g / 4100 s za osam mašni 
 Besplatno za ličnu štampu. Komercijalna dozvola za ovaj novi model nije potvrđena; za prodaju otisaka pribaviti dozvolu autora. Ranija potvrda vlasnika za stare modele ne odnosi se na ovaj dodatak.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
 
+## Potvrđene dimenzije pri 100% veličine
+
+- Širina: 29 mm.
+- Visina: 51 mm.
+
+Preostale mjere još nisu potvrđene.
+
+Provjera: author-specification, 2026-12-08.
+Izvor mjera: https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345
+
 Datoteka za štampu: besplatna. Izvor i profil provjereni 2026-12-08. Preuzimanje zahtijeva prijavljen MakerWorld račun.
 Profil: https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345
 

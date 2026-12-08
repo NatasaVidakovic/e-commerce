@@ -103,5 +103,26 @@
     "pictureUrl": "/brand/nana/products/decor/zidna-saksija-plitica-cover.jpg",
     "slug": "zidna-saksija-plitica",
     "sourceUrl": "https://shop.thesmartflow.net/shop/162"
+  },
+  {
+    "id": 146,
+    "name": "Podmetači s držačem",
+    "pictureUrl": "/brand/nana/products/decor/podmetaci-set-cover.jpg",
+    "slug": "podmetaci-set",
+    "sourceUrl": "https://shop.thesmartflow.net/shop/146"
+  },
+  {
+    "id": 149,
+    "name": "Čipkasti straničnik",
+    "pictureUrl": "/brand/nana/products/decor/cipkasti-stranicnik-cover.jpg",
+    "slug": "cipkasti-stranicnik",
+    "sourceUrl": "https://shop.thesmartflow.net/shop/149"
+  },
+  {
+    "id": 99,
+    "name": "Posudica srce",
+    "pictureUrl": "/brand/nana/products/decor/posudica-srce-cover.jpg",
+    "slug": "posudica-srce",
+    "sourceUrl": "https://shop.thesmartflow.net/shop/99"
   }
 ]

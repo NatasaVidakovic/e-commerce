@@ -25,3 +25,12 @@ Izvorne napomene autora:
 
 Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
+
+## Potvrđene dimenzije pri 100% veličine
+
+- Širina: 168 mm.
+- Dubina: 93 mm.
+- Visina: 105 mm.
+
+Provjera: author-specification, 2026-12-08.
+Izvor mjera: https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle

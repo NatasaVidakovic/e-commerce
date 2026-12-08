@@ -1,4 +1,6 @@
-export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; homeGallery: boolean; }
+export interface NanaProductDimensions { status: 'complete' | 'partial'; scalePercent: number; measurements: readonly { kind: string; millimetres: number }[]; noteKey?: string; }
+
+export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; homeGallery: boolean; dimensions?: NanaProductDimensions; }
 
 export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
   "Cumulis lampa": {
@@ -10,7 +12,22 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 2,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "shadeWidth",
+          "millimetres": 160
+        },
+        {
+          "kind": "shadeHeight",
+          "millimetres": 200
+        }
+      ],
+      "noteKey": "SHADE_ONLY"
+    }
   },
   "Lampa na tronošcu": {
     "sourceUrl": "https://makerworld.com/en/models/1532481-table-lamp-with-tripod",
@@ -21,7 +38,29 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 1,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "height",
+          "millimetres": 230
+        },
+        {
+          "kind": "baseDiameter",
+          "millimetres": 140
+        },
+        {
+          "kind": "shadeDiameter",
+          "millimetres": 130
+        },
+        {
+          "kind": "shadeHeight",
+          "millimetres": 150
+        }
+      ]
+    }
   },
   "Rebrasta LED lampa": {
     "sourceUrl": "https://makerworld.com/en/models/1299361-led-lamp-kit-001",
@@ -87,7 +126,21 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 7,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "height",
+          "millimetres": 200
+        },
+        {
+          "kind": "diameter",
+          "millimetres": 75
+        }
+      ]
+    }
   },
   "Aurelia vaze": {
     "sourceUrl": "https://makerworld.com/en/models/2075596-aurelia-minimalist-scandinavian-vases",
@@ -142,7 +195,25 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 11,
     "homeSize": "large",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 290
+        },
+        {
+          "kind": "depth",
+          "millimetres": 150
+        },
+        {
+          "kind": "height",
+          "millimetres": 90
+        }
+      ]
+    }
   },
   "Mačka saksija": {
     "sourceUrl": "https://makerworld.com/en/models/1904396-planter-cat",
@@ -153,7 +224,22 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 35,
     "homeSize": "medium",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "openingDiameter",
+          "millimetres": 55
+        },
+        {
+          "kind": "openingDepth",
+          "millimetres": 50
+        }
+      ],
+      "noteKey": "OPENING_ONLY"
+    }
   },
   "Zidna saksija": {
     "sourceUrl": "https://makerworld.com/en/models/1266126-arc-textured-wall-planter-art-deco",
@@ -186,7 +272,21 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 12,
     "homeSize": "large",
-    "homeGallery": false
+    "homeGallery": false,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "diameter",
+          "millimetres": 250
+        },
+        {
+          "kind": "height",
+          "millimetres": 72
+        }
+      ]
+    }
   },
   "Okrugla posudica": {
     "sourceUrl": "https://makerworld.com/en/models/2894738-bobbly-tray-parametric",
@@ -196,17 +296,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 52,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Posudica srce": {
-    "sourceUrl": "https://makerworld.com/en/models/2894738-bobbly-tray-parametric",
-    "originalDesign": "Bobbly Tray – Parametric (srce)",
-    "designer": "josemazcunan",
-    "license": "MakerWorld Exclusive (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 53,
     "homeSize": "medium",
     "homeGallery": true
   },
@@ -252,7 +341,17 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 30,
     "homeSize": "medium",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "height",
+          "millimetres": 150
+        }
+      ]
+    }
   },
   "Spiralna jelka": {
     "sourceUrl": "https://makerworld.com/en/models/1973719-minimal-spiral-christmas-tree-led-candle-holder",
@@ -395,7 +494,25 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 43,
     "homeSize": "medium",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 168
+        },
+        {
+          "kind": "depth",
+          "millimetres": 93
+        },
+        {
+          "kind": "height",
+          "millimetres": 105
+        }
+      ]
+    }
   },
   "Balerina za gumice": {
     "sourceUrl": "https://makerworld.com/en/models/1384274-ballerina-2-tier-scrunchie-holder-stand",
@@ -540,17 +657,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Podmetači s držačem": {
-    "sourceUrl": "https://makerworld.com/en/models/3646164-minimalist-coaster-set-with-matching-holder",
-    "originalDesign": "Minimalist Coaster Set with Matching Holder",
-    "designer": "AVERO685",
-    "license": "Standard Digital File (lično)",
-    "material": "PETG",
-    "imageKind": "edited-photo",
-    "homeOrder": 56,
-    "homeSize": "small",
-    "homeGallery": true
-  },
   "Cvjetni podmetač": {
     "sourceUrl": "https://makerworld.com/en/models/137264-flower-coaster",
     "originalDesign": "Flower coaster",
@@ -573,17 +679,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": false
   },
-  "Čipkasti straničnik": {
-    "sourceUrl": "https://makerworld.com/en/models/2773601-flower-cutout-bookmark-fast-single-color-print",
-    "originalDesign": "Flower Cutout Bookmark",
-    "designer": "human_37",
-    "license": "MakerWorld Exclusive (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 78,
-    "homeSize": "small",
-    "homeGallery": true
-  },
   "Ukras s imenom": {
     "sourceUrl": "https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name",
     "originalDesign": "Enfeite de Natal Personalizável com Nome",
@@ -604,7 +699,25 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "stl-render",
     "homeOrder": 58,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 101.98
+        },
+        {
+          "kind": "depth",
+          "millimetres": 101.98
+        },
+        {
+          "kind": "height",
+          "millimetres": 31.93
+        }
+      ]
+    }
   },
   "Rebrasta okrugla posudica": {
     "sourceUrl": "https://www.thingiverse.com/thing:7333543",
@@ -615,7 +728,21 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "stl-render",
     "homeOrder": 60,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "diameter",
+          "millimetres": 101.92
+        },
+        {
+          "kind": "height",
+          "millimetres": 31.9
+        }
+      ]
+    }
   },
   "Rebrasta cvjetna posudica": {
     "sourceUrl": "https://www.thingiverse.com/thing:7334154",
@@ -626,7 +753,25 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "stl-render",
     "homeOrder": 59,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "complete",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 148.06
+        },
+        {
+          "kind": "depth",
+          "millimetres": 144.34
+        },
+        {
+          "kind": "height",
+          "millimetres": 31.8
+        }
+      ]
+    }
   },
   "Saksije na drvenoj šipki": {
     "sourceUrl": "https://makerworld.com/en/models/2782588-vertical-pot-planter",
@@ -967,7 +1112,21 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "ai-edited-photo",
     "homeOrder": 115,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 29
+        },
+        {
+          "kind": "height",
+          "millimetres": 51
+        }
+      ]
+    }
   },
   "Kafa spajalica": {
     "sourceUrl": "https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380",
@@ -978,6 +1137,20 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "ai-edited-photo",
     "homeOrder": 116,
     "homeSize": "small",
-    "homeGallery": true
+    "homeGallery": true,
+    "dimensions": {
+      "status": "partial",
+      "scalePercent": 100,
+      "measurements": [
+        {
+          "kind": "width",
+          "millimetres": 19
+        },
+        {
+          "kind": "height",
+          "millimetres": 61
+        }
+      ]
+    }
   }
 };

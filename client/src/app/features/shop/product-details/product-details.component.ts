@@ -15,7 +15,7 @@ import { MatIcon } from '@angular/material/icon';
 import { CartService } from '../../../core/services/cart.service';
 import { AccountService } from '../../../core/services/account.service';
 import { ProductReviewsComponent } from '../product-reviews/product-reviews';
-import { TranslateModule } from '@ngx-translate/core';
+import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { SnackbarService } from '../../../core/services/snackbar.service';
 import { FavouritesService } from '../../../core/services/favourites.service';
 import { CurrencyPipe } from '../../../shared/pipes/currency.pipe';
@@ -38,6 +38,7 @@ import { NoliReactionService } from '../../../core/services/noli-reaction.servic
 })
 export class ProductDetailsComponent implements OnInit, OnDestroy {
   readonly branding = inject(BrandingService);
+  private readonly translate = inject(TranslateService);
   private destroy$ = new Subject<void>();
   private shopService = inject(ShopService);
   private cartService = inject(CartService);
@@ -52,6 +53,11 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
   get nanaProductData() {
     return this.branding.isNana() && this.product?.brand === 'Nana'
       ? NANA_PRODUCT_DATA[this.product.name] : undefined;
+  }
+  formatDimension(millimetres: number): string {
+    return millimetres.toLocaleString(this.translate.currentLang === 'en' ? 'en-GB' : 'sr-Latn', {
+      maximumFractionDigits: 2,
+    });
   }
   quantityInCart = 0;
   quantity = 1;

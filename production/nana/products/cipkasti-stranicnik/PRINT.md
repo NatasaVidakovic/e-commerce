@@ -1,6 +1,6 @@
 # Čipkasti straničnik
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/149
 
 Dizajn: Flower Cutout Bookmark — human_37
 Izvor: https://makerworld.com/en/models/2773601-flower-cutout-bookmark-fast-single-color-print

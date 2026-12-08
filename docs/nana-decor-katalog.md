@@ -1,6 +1,6 @@
 # Nana katalog
 
-Ažurirano 08.12.2026. Aktivnih proizvoda: 89. Povučenih zapisa iz prethodne kolekcije: 28.
+Ažurirano 08.12.2026. Aktivnih proizvoda: 86. Povučenih zapisa iz prethodne kolekcije: 31.
 
 Po ispravci vlasnika vraćena je prethodna kolekcija, fotografije i cijene. Povučen je proizvod 158 — Rebrasta klizna kutija. Vlasnik je 27.11.2026. uklonio i figurice bez funkcije (Polarni medvjed, Mali meda, Flusso skulptura, Jelen, Orašar, Meda s kapom, Anđeo svijećnjak); one su arhivirane, ne obrisane. ID-jevi i istorijske reference su sačuvani.
 
@@ -44,7 +44,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Rebrasta zdjela | Aktivan | Posudice i pladnjevi | 40 | 284 / 13 | [3dagon](https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things) | Nije preuzet |
 | Mrežasta zdjela | Povučen | Posudice i pladnjevi | 29 | 107 / 16 | [janberrydesign](https://makerworld.com/en/models/1761983-mesh-bowl-2-0) | Nije preuzet |
 | Okrugla posudica | Aktivan | Posudice i pladnjevi | 15 | 45 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
-| Posudica srce | Aktivan | Posudice i pladnjevi | 15 | 50 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
+| Posudica srce | Povučen | Posudice i pladnjevi | 15 | 50 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
 | Japandi svijećnjaci | Aktivan | Svijećnjaci | 25 | 110 / 6 | [3D2K](https://makerworld.com/en/models/1889152-modern-candleholder-japandi-duo) | Nije preuzet |
 | Svijećnjaci štapići | Aktivan | Svijećnjaci | 22 | 110 / 7 | [MKB_6040](https://makerworld.com/en/models/1930558-simple-and-modern-candle-stick) | Nije preuzet |
 | Rebrasta jelka lampa | Aktivan | Lampe | 49 | 70 / 5 | [LucasAbooo](https://makerworld.com/en/models/796415-modern-christmas-tree-lamp) | Nije preuzet |
@@ -88,10 +88,10 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Monstera podmetači | Aktivan | Podmetači | 35 | 130 / 8 | [Nikyss](https://makerworld.com/en/models/3337911-monstera-leaf-coasters-with-holder) | Nije preuzet |
 | Jelka podmetači | Aktivan | Podmetači | 35 | 180 / 10 | [L1tjen](https://makerworld.com/en/models/3462443-christmas-tree-coaster-set-stackable-storage) | Nije preuzet |
 | Zen podmetači | Povučen | Podmetači | 25 | 100 / 6 | [user_3006526167](https://makerworld.com/en/models/2766283-zen-ring-coaster-japandi-style-stackable) | Nije preuzet |
-| Podmetači s držačem | Aktivan | Podmetači | 29 | 130 / 7 | [AVERO685](https://makerworld.com/en/models/3646164-minimalist-coaster-set-with-matching-holder) | Nije preuzet |
+| Podmetači s držačem | Povučen | Podmetači | 29 | 130 / 7 | [AVERO685](https://makerworld.com/en/models/3646164-minimalist-coaster-set-with-matching-holder) | Nije preuzet |
 | Cvjetni podmetač | Aktivan | Podmetači | 9 | 22 / 1.5 | [T3DObjects](https://makerworld.com/en/models/137264-flower-coaster) | Nije preuzet |
 | Cvjetni straničnici | Aktivan | Straničnici | 12 | 18 / 2 | [Margo_t](https://makerworld.com/en/models/2823261-floral-paperclip-bookmarks-cute-flower-set) | Nije preuzet |
-| Čipkasti straničnik | Aktivan | Straničnici | 9 | 8 / 1.2 | [human_37](https://makerworld.com/en/models/2773601-flower-cutout-bookmark-fast-single-color-print) | Nije preuzet |
+| Čipkasti straničnik | Povučen | Straničnici | 9 | 8 / 1.2 | [human_37](https://makerworld.com/en/models/2773601-flower-cutout-bookmark-fast-single-color-print) | Nije preuzet |
 | Slovo s imenom | Povučen | S imenom | 29 | 95 / 5 | [stampa3dAVstudi](https://makerworld.com/en/models/1423975-customizable-parametric-name-letter-model) | Nije preuzet |
 | Ime u pisanim slovima | Povučen | S imenom | 19 | 40 / 3 | [3d.house.pt](https://makerworld.com/en/models/1377642-custom-decorative-names) | Nije preuzet |
 | Ime za policu | Povučen | S imenom | 19 | 45 / 3 | [kikinou](https://makerworld.com/en/models/3148171-customizable-3d-name) | Nije preuzet |
@@ -171,18 +171,21 @@ Svi direktni linkovi za besplatnu štampu, licence i planovi po komadu: [Slatke-
 
 ## Povučeno po odabiru vlasnika · 08.12.2026.
 
-Povučeno je 15 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
+Povučeno je 18 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
 
 | ID na sajtu | Proizvod |
 |---|---|
 | 85 | Saćasta vaza |
 | 97 | Mrežasta zdjela |
+| 99 | Posudica srce |
 | 116 | Kutija s ladicama |
 | 117 | Stalak za ogrlice |
 | 118 | Konus za prstenje |
 | 121 | Kutija sa šarkom |
 | 129 | Biserni okvir |
 | 145 | Zen podmetači |
+| 146 | Podmetači s držačem |
+| 149 | Čipkasti straničnik |
 | 156 | Ovalna tacna |
 | 157 | Mjesečeva posudica |
 | 162 | Zidna saksija s pliticom |

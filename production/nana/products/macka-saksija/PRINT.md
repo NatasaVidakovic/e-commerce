@@ -25,3 +25,15 @@ Izvorne napomene autora:
 
 Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
+
+## Potvrđene dimenzije pri 100% veličine
+
+- Prečnik otvora za biljku: 55 mm.
+- Dubina otvora za biljku: 50 mm.
+
+Navedene su unutrašnje mjere otvora, a ne spoljašnje mjere saksije.
+
+Preostale mjere još nisu potvrđene.
+
+Provjera: author-specification, 2026-12-08.
+Izvor mjera: https://makerworld.com/en/models/1904396-planter-cat

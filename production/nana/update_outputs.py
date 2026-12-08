@@ -24,8 +24,21 @@ seed_keys = ['name', 'description', 'price', 'category', 'slug', 'imageCount', '
 assert sorted(r['homeOrder'] for r in rows) == list(range(len(rows)))
 public_keys = ['sourceUrl', 'originalDesign', 'designer', 'license', 'material', 'imageKind', 'homeOrder', 'homeSize', 'homeGallery']
 public = {r['name']:{k:r[k] for k in public_keys} for r in active}
+dimension_labels = json.loads((ROOT / 'client/src/assets/i18n/sr.json').read_text(encoding='utf-8'))['NANA']['DIMENSIONS']
+dimension_kinds = {'width', 'depth', 'height', 'diameter', 'baseDiameter', 'shadeDiameter', 'shadeHeight', 'shadeWidth', 'openingDiameter', 'openingDepth'}
+for row in active:
+    dimensions = row.get('dimensions')
+    if not dimensions:
+        continue
+    assert dimensions['scalePercent'] == 100 and dimensions['status'] in {'complete', 'partial'}, row['slug']
+    measurements = dimensions['measurements']
+    assert measurements and len({m['kind'] for m in measurements}) == len(measurements), row['slug']
+    assert all(m['kind'] in dimension_kinds and m['millimetres'] > 0 for m in measurements), row['slug']
+    assert dimensions['evidence']['sourceUrl'] == row['sourceUrl'], row['slug']
+    public[row['name']]['dimensions'] = {k:v for k,v in dimensions.items() if k != 'evidence'}
 (ROOT / 'client/src/app/features/nana/nana-product-data.ts').write_text(
-    "export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; homeGallery: boolean; }\n\n"
+    "export interface NanaProductDimensions { status: 'complete' | 'partial'; scalePercent: number; measurements: readonly { kind: string; millimetres: number }[]; noteKey?: string; }\n\n"
+    + "export interface NanaProductData { sourceUrl: string; originalDesign: string; designer: string; license: string; material: string; imageKind: string; homeOrder: number; homeSize: 'large' | 'medium' | 'small'; homeGallery: boolean; dimensions?: NanaProductDimensions; }\n\n"
     + 'export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = '
     + json.dumps(public, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
 
@@ -48,6 +61,14 @@ for r in rows:
     lines += ['', 'Izvorne napomene autora:', r['sourcePrintNotes'], '',
               r.get('licenseNotes', 'Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.'),
               'Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.']
+    if r.get('dimensions'):
+        dimensions = r['dimensions']
+        lines += ['', '## Potvrđene dimenzije pri 100% veličine', '']
+        lines += [f"- {dimension_labels[m['kind']]}: {m['millimetres']:g} mm." for m in dimensions['measurements']]
+        if dimensions.get('noteKey'): lines += ['', dimension_labels[dimensions['noteKey']]]
+        if dimensions['status'] == 'partial': lines += ['', dimension_labels['PARTIAL']]
+        evidence = dimensions['evidence']
+        lines += ['', 'Provjera: ' + evidence['method'] + ', ' + evidence['checkedOn'] + '.', 'Izvor mjera: ' + evidence['sourceUrl']]
     if r.get('freeDownload'):
         lines += ['', f"Datoteka za štampu: besplatna. Izvor i profil provjereni {r['sourceVerifiedOn']}. Preuzimanje zahtijeva prijavljen MakerWorld račun.",
                   f"Profil: {r['sourceUrl'].split('#')[0]}#profileId-{r['profileEvidence']['id']}",
@@ -134,4 +155,20 @@ if withdrawn:
         doc.append(f"| {r['withdrawnStorefrontId']} | {r['name']} |")
     doc += ['', 'Izvorni odabir: [withdrawn-2026-12-08.json](../production/nana/withdrawn-2026-12-08.json). Za postojeću SQL Server prodavnicu primijeniti [2026-12-08-withdraw-selected.sql](../production/nana/sql/2026-12-08-withdraw-selected.sql), koji provjerava ID, naziv i putanju slike iz Nana kataloga prije arhiviranja.']
 (ROOT / 'docs/nana-decor-katalog.md').write_text('\n'.join(doc) + '\n', encoding='utf-8')
+dimension_report = ['# Dimenzije proizvoda', '',
+    'Provjereno 08.12.2026. Vlasnik je potvrdio štampu u originalnoj veličini autora, pri 100% skale. Jedinica je milimetar (mm). STL granice opisuju geometriju modela, a ne mjerenje gotovog fizičkog otiska.', '',
+    'Unose se samo potvrđene mjere. Prečnik magneta i format kompatibilne fotografije nisu spoljašnje mjere proizvoda. Djelimične mjere jasno su označene i na sajtu.', '',
+    '| Proizvod | Potvrđene mjere | Obuhvat | Izvor |', '|---|---|---|---|']
+for row in active:
+    dimensions = row.get('dimensions')
+    if not dimensions: continue
+    values = '; '.join(f"{dimension_labels[m['kind']]}: {m['millimetres']:g} mm" for m in dimensions['measurements'])
+    note = dimension_labels.get(dimensions.get('noteKey', ''), '')
+    scope = 'Spoljašnje mjere' if dimensions['status'] == 'complete' else 'Djelimično potvrđeno'
+    source = 'STL geometrija' if dimensions['evidence']['method'] == 'mesh-bounds' else 'Specifikacija autora'
+    dimension_report.append(f"| {row['name']} | {values}. {note} | {scope} | [{source}]({row['sourceUrl']}) |")
+unverified = [r for r in active if not r.get('dimensions')]
+dimension_report += ['', f"Bez potvrđenih mjera: {len(unverified)} proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.", '', '| Proizvod | Original za provjeru |', '|---|---|']
+dimension_report += [f"| {r['name']} | [{r['slug']}]({r['sourceUrl']}) |" for r in unverified]
+(HERE / 'Dimenzije-proizvoda.md').write_text('\n'.join(dimension_report) + '\n', encoding='utf-8')
 print(f"Generated {len(rows)} products; {Counter(r['fileStatus'] for r in rows)}")

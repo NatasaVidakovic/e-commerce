@@ -415,8 +415,11 @@ app-noli-icon {
   }
   .piece-add {
     bottom: 8px;
+    min-height: 44px;
     padding: 0 14px;
     font-size: var(--nana-text-footnote);
+    opacity: 1;
+    transform: translate(-50%, 0);
   }
   .benefit {
     padding: 16px;

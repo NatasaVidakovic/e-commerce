@@ -21,7 +21,7 @@ export class NanaAboutComponent {
     { image: '/brand/nana/products/decor/zephyr-vaza-2.jpg', name: 'Zephyr vaza', caption: 'Zephyr vaza', shape: 'tall' },
     { image: '/brand/nana/products/decor/geometrijska-saksija-1.jpg', name: 'Geometrijske saksije', caption: 'Saksije', shape: 'square' },
     { image: '/brand/nana/products/decor/kutija-uzorak-1.jpg', name: 'Kutija s uzorkom', caption: 'Kutija s uzorkom', shape: 'wide' },
-    { image: '/brand/nana/products/decor/zidna-saksija-plitica-2.jpg', name: 'Zidna saksija s pliticom', caption: 'Zidna saksija', shape: 'tall' },
+    { image: '/brand/nana/products/decor/macka-saksija-2.jpg', name: 'Mačka saksija', caption: 'Mačka saksija', shape: 'tall' },
     { image: '/brand/nana/products/decor/maca-stalak-telefon-1.jpg', name: 'Maca stalak za telefon', caption: 'Stalak za telefon', shape: 'square' },
     { image: '/brand/nana/products/decor/polica-kljucevi-2.jpg', name: 'Polica s kukicama za ključeve', caption: 'Polica za ključeve', shape: 'wide' },
   ];

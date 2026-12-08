@@ -26,6 +26,16 @@ Odabran je zaseban profil Coffee Cup Paper Clip - 8 pcs, 4101380: 12 g / 3048 s 
 Besplatno za ličnu štampu. Komercijalna dozvola za ovaj novi model nije potvrđena; za prodaju otisaka pribaviti dozvolu autora. Ranija potvrda vlasnika za stare modele ne odnosi se na ovaj dodatak.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
 
+## Potvrđene dimenzije pri 100% veličine
+
+- Širina: 19 mm.
+- Visina: 61 mm.
+
+Preostale mjere još nisu potvrđene.
+
+Provjera: author-specification, 2026-12-08.
+Izvor mjera: https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380
+
 Datoteka za štampu: besplatna. Izvor i profil provjereni 2026-12-08. Preuzimanje zahtijeva prijavljen MakerWorld račun.
 Profil: https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380
 

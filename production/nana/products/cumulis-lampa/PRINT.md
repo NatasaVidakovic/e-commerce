@@ -25,3 +25,15 @@ dijelovi odvojeno, svaki u jednoj boji; treba grlo i sijalica
 
 Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
+
+## Potvrđene dimenzije pri 100% veličine
+
+- Širina sjenila: 160 mm.
+- Visina sjenila: 200 mm.
+
+Navedene su mjere sjenila. Ukupna visina zavisi od odabrane osnove lampe.
+
+Preostale mjere još nisu potvrđene.
+
+Provjera: author-specification, 2026-12-08.
+Izvor mjera: https://makerworld.com/en/models/2012709-cumulis-table-lamp

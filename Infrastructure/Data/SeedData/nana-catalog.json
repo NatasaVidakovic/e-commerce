@@ -289,8 +289,8 @@
     "primaryImage": "posudica-srce-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -906,7 +906,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -948,7 +948,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
