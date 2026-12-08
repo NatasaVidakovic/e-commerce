@@ -1,8 +1,9 @@
 import { provideTranslateService, provideTranslateLoader } from "@ngx-translate/core";
 import { provideTranslateHttpLoader } from "@ngx-translate/http-loader";
-import { ApplicationConfig, ErrorHandler, inject, provideAppInitializer, provideBrowserGlobalErrorListeners, provideZoneChangeDetection, importProvidersFrom } from '@angular/core';
+import { ApplicationConfig, ErrorHandler, LOCALE_ID, inject, provideAppInitializer, provideBrowserGlobalErrorListeners, provideZoneChangeDetection, importProvidersFrom } from '@angular/core';
 import { provideRouter, withPreloading, PreloadAllModules, withViewTransitions, withInMemoryScrolling, withRouterConfig } from '@angular/router';
-import { ViewportScroller } from '@angular/common';
+import { registerLocaleData, ViewportScroller } from '@angular/common';
+import localeSrLatnBa from '@angular/common/locales/sr-Latn-BA';
 
 import { routes } from './app.routes';
 import { provideHttpClient, withInterceptors } from '@angular/common/http';
@@ -19,8 +20,11 @@ import { GlobalErrorHandler } from './core/services/global-error-handler.service
 import { StorefrontAppearanceService } from './core/services/storefront-appearance.service';
 import { IconSystemService } from './core/services/icon-system.service';
 
+registerLocaleData(localeSrLatnBa);
+
 export const appConfig: ApplicationConfig = {
   providers: [
+    { provide: LOCALE_ID, useValue: 'sr-Latn-BA' },
     provideNativeDateAdapter(),
     provideCharts(withDefaultRegisterables()),
     provideBrowserGlobalErrorListeners(),

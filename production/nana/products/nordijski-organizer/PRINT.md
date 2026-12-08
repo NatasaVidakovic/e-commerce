@@ -1,4 +1,4 @@
-# Nordijski organizer
+# Nordijski organizator
 
 Status u prodavnici: aktivan
 

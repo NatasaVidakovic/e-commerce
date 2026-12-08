@@ -1,4 +1,4 @@
-# Valovita lampa
+# Talasasta lampa
 
 Status u prodavnici: aktivan
 

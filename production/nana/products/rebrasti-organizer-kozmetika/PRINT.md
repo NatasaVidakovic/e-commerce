@@ -1,4 +1,4 @@
-# Rebrasti organizer za kozmetiku
+# Rebrasti organizator za kozmetiku
 
 Status u prodavnici: aktivan
 

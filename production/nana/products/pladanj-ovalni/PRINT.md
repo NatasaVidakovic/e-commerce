@@ -1,4 +1,4 @@
-# Ovalni valoviti pladanj
+# Ovalni pladanj talasaste ivice
 
 Status u prodavnici: aktivan
 

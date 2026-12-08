@@ -1,4 +1,4 @@
-# Mašna spajalica
+# Spajalica s mašnom
 
 Status u prodavnici: aktivan
 

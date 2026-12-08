@@ -70,7 +70,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "large",
     "homeGallery": true
   },
-  "Valovita lampa": {
+  "Talasasta lampa": {
     "originalDesign": "Lampe Wavy – Design Moderne & Ambiance Cosy",
     "designer": "NEILIME",
     "license": "Standard Digital File (lično)",
@@ -140,7 +140,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "large",
     "homeGallery": true
   },
-  "Mačka saksija": {
+  "Saksija u obliku mačke": {
     "originalDesign": "Planter Cat",
     "designer": "Sevro",
     "license": "Standard Digital File (lično)",
@@ -205,7 +205,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Svijećnjaci štapići": {
+  "Svijećnjaci za tanke svijeće": {
     "originalDesign": "Simple and modern candle stick",
     "designer": "MKB_6040",
     "license": "Standard Digital File (lično)",
@@ -215,7 +215,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Rebrasta jelka lampa": {
+  "Rebrasta jelka s LED svjetlom": {
     "originalDesign": "Modern Christmas Tree Lamp",
     "designer": "LucasAbooo",
     "license": "Standard Digital File (lično)",
@@ -230,7 +230,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "designer": "CaneForgeStudio",
     "license": "MakerWorld Exclusive (lično)",
     "material": "PLA",
-    "imageKind": "edited-photo",
+    "imageKind": "source-photo",
     "homeOrder": 30,
     "homeSize": "medium",
     "homeGallery": true,
@@ -285,7 +285,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Listić posudice": {
+  "Posudice u obliku lista": {
     "originalDesign": "Blattschalen (Leaf dishes)",
     "designer": "Radik48",
     "license": "Standard Digital File (lično)",
@@ -345,7 +345,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Nordijski organizer": {
+  "Nordijski organizator": {
     "originalDesign": "Nordic ribbed multi-organizer",
     "designer": "vale426",
     "license": "Standard Digital File (lično); autor nudi komercijalnu",
@@ -365,7 +365,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Rebrasti organizer za četkice": {
+  "Rebrasti organizator za četkice": {
     "originalDesign": "Fluted Makeup Brush Organizer – Ribbed Rectangle",
     "designer": "idlemade",
     "license": "Standard Digital File (lično)",
@@ -393,12 +393,12 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
       ]
     }
   },
-  "Balerina za gumice": {
+  "Stalak za gumice u obliku balerine": {
     "originalDesign": "Ballerina 2-Tier Scrunchie Holder Stand",
     "designer": "Chemzy",
     "license": "Standard Digital File (lično)",
     "material": "PLA",
-    "imageKind": "edited-photo",
+    "imageKind": "source-photo",
     "homeOrder": 26,
     "homeSize": "medium",
     "homeGallery": true
@@ -423,7 +423,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Srce za polaroid": {
+  "Držač za fotografije u obliku srca": {
     "originalDesign": "Heart Photo Stand for Polaroids",
     "designer": "israpalomar",
     "license": "Standard Digital File (lično)",
@@ -453,7 +453,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "large",
     "homeGallery": true
   },
-  "Maca stalak za telefon": {
+  "Stalak za telefon s mačkom": {
     "originalDesign": "Cute Kitty Phone Holder",
     "designer": "Q_Craft",
     "license": "Standard Digital File (lično)",
@@ -463,7 +463,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Mašna stalak za telefon": {
+  "Stalak za telefon s mašnom": {
     "originalDesign": "Sweet Bow Phone Stand",
     "designer": "ChiFlow",
     "license": "Standard Digital File (lično)",
@@ -493,7 +493,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Spirala podmetači": {
+  "Spiralni podmetači": {
     "originalDesign": "Intertwining Drink Coaster",
     "designer": "squinn",
     "license": "CC BY-SA (prodaja dozvoljena uz navođenje autora)",
@@ -503,7 +503,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Monstera podmetači": {
+  "Podmetači u obliku lista monstere": {
     "originalDesign": "Monstera Leaf Coasters with Holder",
     "designer": "Nikyss",
     "license": "MakerWorld Exclusive (lično)",
@@ -513,7 +513,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Jelka podmetači": {
+  "Podmetači u obliku jelke": {
     "originalDesign": "Christmas Tree Coaster Set – Stackable Storage",
     "designer": "L1tjen",
     "license": "Standard Digital File (lično)",
@@ -633,7 +633,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
       ]
     }
   },
-  "Zidna stanica za reznice": {
+  "Zidni držač za reznice": {
     "originalDesign": "Propagation Station The Block",
     "designer": "anielores",
     "license": "Standard Digital File (lično)",
@@ -663,7 +663,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Monstera držač za salvete": {
+  "Držač za salvete u obliku lista monstere": {
     "originalDesign": "Monstera Napkin Holder",
     "designer": "dastoole",
     "license": "Standard Digital File (lično)",
@@ -703,7 +703,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Ovalni valoviti pladanj": {
+  "Ovalni pladanj talasaste ivice": {
     "originalDesign": "Oval Tray – Customizable Size",
     "designer": "clube",
     "license": "MakerWorld Exclusive (lično)",
@@ -773,7 +773,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Odlagalište za ključeve": {
+  "Zidni držač za ključeve": {
     "originalDesign": "Key holder, pocket organizer, storage",
     "designer": "lab_creator",
     "license": "Standard Digital File (lično)",
@@ -783,17 +783,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": false
   },
-  "Zidna kuka": {
-    "originalDesign": "Wall Hook | Coat Hanger | Towel Rack",
-    "designer": "yekta",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 103,
-    "homeSize": "medium",
-    "homeGallery": false
-  },
-  "Rebrasti organizer za kozmetiku": {
+  "Rebrasti organizator za kozmetiku": {
     "originalDesign": "Modern Ribbed Multi-Purpose Organizer",
     "designer": "biy.shop",
     "license": "Standard Digital File (lično)",
@@ -853,7 +843,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Mini vaza magnet": {
+  "Mini vaza s magnetom": {
     "originalDesign": "Mini Vase Fridge Magnets",
     "designer": "elikoll",
     "license": "Standard Digital File (lično)",
@@ -863,7 +853,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Makaron kutijica za kabl": {
+  "Kutijica za kabl u obliku makarona": {
     "originalDesign": "可爱马卡龙卷线盒 数据线收纳",
     "designer": "Ming",
     "license": "MakerWorld Exclusive (lično)",
@@ -883,7 +873,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Baletanke privjesak": {
+  "Privjesak u obliku baletanki": {
     "originalDesign": "芭蕾鞋蝴蝶结挂件挂饰钥匙扣",
     "designer": "a cup of tea",
     "license": "Standard Digital File (lično)",
@@ -903,7 +893,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Mašna spajalica": {
+  "Spajalica s mašnom": {
     "originalDesign": "Bow & Coffee Cup Paper Clips - Cute Planner Clips",
     "designer": "ftm.design",
     "license": "Standard Digital File (lično)",
@@ -927,7 +917,7 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
       ]
     }
   },
-  "Kafa spajalica": {
+  "Spajalica u obliku šolje kafe": {
     "originalDesign": "Bow & Coffee Cup Paper Clips - Cute Planner Clips",
     "designer": "ftm.design",
     "license": "Standard Digital File (lično)",

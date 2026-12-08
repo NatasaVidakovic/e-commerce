@@ -1,4 +1,4 @@
-# Odlagalište za ključeve
+# Zidni držač za ključeve
 
 Status u prodavnici: aktivan
 

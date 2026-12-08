@@ -1,4 +1,4 @@
-# Spirala podmetači
+# Spiralni podmetači
 
 Status u prodavnici: aktivan
 

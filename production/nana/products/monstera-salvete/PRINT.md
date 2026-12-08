@@ -1,4 +1,4 @@
-# Monstera držač za salvete
+# Držač za salvete u obliku lista monstere
 
 Status u prodavnici: aktivan
 

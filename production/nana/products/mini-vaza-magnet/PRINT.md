@@ -1,4 +1,4 @@
-# Mini vaza magnet
+# Mini vaza s magnetom
 
 Status u prodavnici: aktivan
 

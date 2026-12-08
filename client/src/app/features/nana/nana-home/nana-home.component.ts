@@ -35,7 +35,7 @@ export class NanaHomeComponent extends HomeComponent {
   readonly showHeroImage = computed(() => this.nanaTheme.themeConfig().showWelcomeImage !== false);
   // Real photographs of printed pieces at home.
   readonly packaging = [
-    { image: '/brand/nana/story/story-kitchen.jpg', alt: 'NANA.STORY_KITCHEN_ALT' },
+    { image: '/brand/nana/products/decor/mini-vaza-magnet-cover.jpg', alt: 'NANA.STORY_KITCHEN_ALT' },
     { image: '/brand/nana/story/story-detail.jpg', alt: 'NANA.STORY_DETAIL_ALT' },
     { image: '/brand/nana/story/story-simple.jpg', alt: 'NANA.STORY_SIMPLE_ALT' },
   ];

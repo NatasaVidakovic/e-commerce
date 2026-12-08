@@ -1,4 +1,4 @@
-# Svijećnjaci štapići
+# Svijećnjaci za tanke svijeće
 
 Status u prodavnici: aktivan
 

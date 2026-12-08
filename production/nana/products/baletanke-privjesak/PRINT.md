@@ -1,4 +1,4 @@
-# Baletanke privjesak
+# Privjesak u obliku baletanki
 
 Status u prodavnici: aktivan
 

@@ -31,7 +31,7 @@ Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je pr
 - Širina sjenila: 160 mm.
 - Visina sjenila: 200 mm.
 
-Navedene su mjere sjenila. Ukupna visina zavisi od odabrane osnove lampe.
+Ovo su mjere sjenila. Ukupna visina lampe zavisi od izabranog postolja.
 
 Preostale mjere još nisu potvrđene.
 

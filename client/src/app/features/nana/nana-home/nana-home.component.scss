@@ -181,8 +181,8 @@ app-noli-icon {
   height: 100%;
 }
 .piece-image img {
-  // Fill the square card so studio images and real photos of other proportions look alike.
-  object-fit: cover;
+  // Keep the full object visible, including photographs with portrait proportions.
+  object-fit: contain;
   transition: transform 0.9s var(--nana-ease-out), opacity 0.4s;
 }
 .piece:hover .piece-image img {

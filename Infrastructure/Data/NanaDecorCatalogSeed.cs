@@ -17,7 +17,7 @@ public static class NanaDecorCatalogSeed
     public const int MaxRecords = 150;
     private sealed record Piece(string Name, string Description, decimal Price, string Category,
         string Slug, int ImageCount, string PrimaryImage, bool Personalizable, bool Suggested, bool BestSelling, bool IsActive,
-        int? RestoreQuantityInStock);
+        int? RestoreQuantityInStock, string[]? PreviousNames, string[]? GalleryImages);
     private static readonly Piece[] Pieces = ReadCollection();
     private static readonly string[] RejectedNames = ["Lebdeća svijeća", "Minimalističke jaslice", "Mačka koja zijeva", "Leptir s imenom"];
     private static readonly string[] Categories =
@@ -62,7 +62,8 @@ public static class NanaDecorCatalogSeed
         await context.SaveChangesAsync();
         foreach (var piece in Pieces)
         {
-            var product = existing.FirstOrDefault(p => p.Name == piece.Name && p.PictureUrl.StartsWith(ImageRoot, StringComparison.Ordinal))
+            var product = existing.FirstOrDefault(p => (p.Name == piece.Name || (piece.PreviousNames?.Contains(p.Name) ?? false))
+                    && p.PictureUrl.StartsWith(ImageRoot, StringComparison.Ordinal))
                 ?? existing.FirstOrDefault(p => p.Name == piece.Name && p.Brand == Brand);
             if (product is not null && !product.PictureUrl.StartsWith(ImageRoot, StringComparison.Ordinal)) continue;
             if (!piece.IsActive)
@@ -79,6 +80,7 @@ public static class NanaDecorCatalogSeed
             {
                 product.QuantityInStock = piece.RestoreQuantityInStock.Value;
             }
+            product.Name = piece.Name;
             product.Description = piece.Description;
             product.Brand = Brand;
             product.Price = piece.Price;
@@ -89,12 +91,16 @@ public static class NanaDecorCatalogSeed
             product.IsBestSelling = piece.BestSelling;
             product.PictureUrl = ImageRoot + piece.PrimaryImage;
             foreach (var image in product.Images) image.IsPrimary = false;
-            var urls = new[] { product.PictureUrl }.Concat(Enumerable.Range(1, piece.ImageCount)
-                .Select(n => $"{ImageRoot}{piece.Slug}-{n}.jpg")).Distinct().ToArray();
+            var originalGallery = Enumerable.Range(1, piece.ImageCount)
+                .Select(n => $"{ImageRoot}{piece.Slug}-{n}.jpg").ToArray();
+            var urls = piece.GalleryImages is not null
+                ? piece.GalleryImages.Select(name => ImageRoot + name).Distinct().ToArray()
+                : new[] { product.PictureUrl }.Concat(originalGallery).Distinct().ToArray();
             // Generated covers (old cut-out "-studio." images and graded "-cover." photos) that are no
             // longer the piece's cover leave the gallery; real photos and administrator uploads stay.
             foreach (var image in product.Images.Where(i => i.Url.StartsWith(ImageRoot, StringComparison.Ordinal)
-                && (i.Url.Contains("-studio.", StringComparison.Ordinal) || i.Url.Contains("-cover.", StringComparison.Ordinal))
+                && (i.Url.Contains("-studio.", StringComparison.Ordinal) || i.Url.Contains("-cover.", StringComparison.Ordinal)
+                    || originalGallery.Contains(i.Url))
                 && !urls.Contains(i.Url)).ToArray())
             {
                 product.Images.Remove(image);
@@ -111,6 +117,7 @@ public static class NanaDecorCatalogSeed
                 image.DisplayOrder = index;
                 image.IsPrimary = index == 0;
                 image.ThumbnailUrl = image.Url;
+                image.AltText = piece.Name;
             }
         }
         await context.SaveChangesAsync();

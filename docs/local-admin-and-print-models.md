@@ -19,8 +19,8 @@ Nalog iz lokalne baze **ne prenosi se Git pushom ili objavom aplikacije**. Za dr
 
 ## Katalog nakon pregleda
 
-Aktivno je **79 proizvoda**. Sedam dodatno povučenih proizvoda i razlozi nalaze se u [reviewed-withdrawals-2026-12-08.json](../production/nana/reviewed-withdrawals-2026-12-08.json). Lokalno je primijenjen [skript povlačenja](../production/nana/sql/2026-12-08-reviewed-withdrawals.sql). ID-jevi, galerije i istorija narudžbi ostaju sačuvani.
+Aktivno je **78 proizvoda**. Sedam dodatno povučenih proizvoda i razlozi nalaze se u [reviewed-withdrawals-2026-12-08.json](../production/nana/reviewed-withdrawals-2026-12-08.json). Poslije pregleda fotografija povučena je i zidna kuka (185), jer je proizvod zaklonjen na svim dostupnim slikama. Odabir slika i novi tekstovi primijenjeni su lokalno pomoću [skripta za tekstove i galerije](../production/nana/sql/2026-12-09-copy-and-images.sql). ID-jevi, cijene i zalihe aktivnih proizvoda, istorija narudžbi i izvorne datoteke ostaju sačuvani.
 
-Za postojeću bazu pri kasnijoj objavi primjenjuju se i ranije pripremljeni skripti ako još nisu primijenjeni: dodavanje držača fotografija, dodavanje sitnica, prvobitnih 18 povlačenja i ovih sedam povlačenja. Svi su u `production/nana/sql`. Sam deploy aplikacije ne ažurira postojeći katalog.
+Za postojeću bazu pri kasnijoj objavi redom primijeniti skripte koji još nisu primijenjeni: dodavanje držača fotografija, dodavanje sitnica, prvobitnih 18 povlačenja, sedam povlačenja nakon pregleda i na kraju `2026-12-09-copy-and-images.sql`. Svi su u `production/nana/sql`. Sam deploy aplikacije ne ažurira postojeći katalog. Završni skript traži svih 78 aktivnih proizvoda i zidnu kuku, prepoznaje stare i nove nazive, a u slučaju nepotpunog podudaranja prekida cijelu transakciju.
 
-Potvrđene mjere nakon povlačenja postoje za 10 aktivnih proizvoda, pet od njih djelimično. Za 69 proizvoda još nedostaju originalni modeli ili potpune specifikacije. Brojke se ne procjenjuju iz slika. Spisak je u [Dimenzije-proizvoda.md](../production/nana/Dimenzije-proizvoda.md).
+Potvrđene mjere nakon povlačenja postoje za 10 aktivnih proizvoda, pet od njih djelimično. Za 68 proizvoda još nedostaju originalni modeli ili potpune specifikacije. Brojke se ne procjenjuju iz slika. Spisak je u [Dimenzije-proizvoda.md](../production/nana/Dimenzije-proizvoda.md).

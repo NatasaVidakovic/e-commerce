@@ -1,4 +1,4 @@
-# Zidna stanica za reznice
+# Zidni držač za reznice
 
 Status u prodavnici: aktivan
 

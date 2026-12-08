@@ -1,4 +1,4 @@
-# Mačka saksija
+# Saksija u obliku mačke
 
 Status u prodavnici: aktivan
 
@@ -31,7 +31,7 @@ Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je pr
 - Prečnik otvora za biljku: 55 mm.
 - Dubina otvora za biljku: 50 mm.
 
-Navedene su unutrašnje mjere otvora, a ne spoljašnje mjere saksije.
+Ovo su unutrašnje mjere otvora. Spoljašnje mjere saksije još nisu potvrđene.
 
 Preostale mjere još nisu potvrđene.
 

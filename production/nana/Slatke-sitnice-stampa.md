@@ -6,13 +6,13 @@ Besplatno preuzimanje ne potvrđuje komercijalnu dozvolu. Licence i krediti auto
 
 | Proizvod | Profil za štampu | Licenca | Plan za jedan komad |
 |---|---|---|---|
-| Mini vaza magnet | [elikoll](https://makerworld.com/en/models/2157360-mini-vase-fridge-magnets#profileId-2338737) | Standard Digital File (lično) | 9 g / 0.4 h |
-| Makaron kutijica za kabl | [Ming](https://makerworld.com/en/models/2714953-cute-macaron-cable-winder-box-data-cable-storage#profileId-3579516) | MakerWorld Exclusive (lično) | 35 g / 1.56 h |
+| Mini vaza s magnetom | [elikoll](https://makerworld.com/en/models/2157360-mini-vase-fridge-magnets#profileId-2338737) | Standard Digital File (lično) | 9 g / 0.4 h |
+| Kutijica za kabl u obliku makarona | [Ming](https://makerworld.com/en/models/2714953-cute-macaron-cable-winder-box-data-cable-storage#profileId-3579516) | MakerWorld Exclusive (lično) | 35 g / 1.56 h |
 | Cvjetna futrola za balzam | [Ana Teodoro :p](https://makerworld.com/en/models/2706365-little-flower-mother-s-day-lipstick-balm-holder#profileId-2999389) | CC BY-ND | 22 g / 1.96 h |
-| Baletanke privjesak | [a cup of tea](https://makerworld.com/en/models/2276288-ballet-shoe-bow-charm-keychain#profileId-2481918) | Standard Digital File (lično) | 13 g / 1.89 h |
+| Privjesak u obliku baletanki | [a cup of tea](https://makerworld.com/en/models/2276288-ballet-shoe-bow-charm-keychain#profileId-2481918) | Standard Digital File (lično) | 13 g / 1.89 h |
 | Cvjetna kutijica za prsten | [Homedesign3D](https://makerworld.com/en/models/2845870-floral-ring-holder-keychain#profileId-3173395) | Standard Digital File (lično) | 10 g / 0.66 h |
-| Mašna spajalica | [ftm.design](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345) | Standard Digital File (lično) | 1.625 g / 0.14 h |
-| Kafa spajalica | [ftm.design](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380) | Standard Digital File (lično) | 1.5 g / 0.11 h |
+| Spajalica s mašnom | [ftm.design](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345) | Standard Digital File (lično) | 1.625 g / 0.14 h |
+| Spajalica u obliku šolje kafe | [ftm.design](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380) | Standard Digital File (lično) | 1.5 g / 0.11 h |
 
 Vazica: magnet 10 × 3 mm; zbir profila je za četiri različite vazice. Makaron: PLA školjka i PETG osovina, štampani odvojeno, bez AMS-a. Spajalice: svaki profil sadrži osam komada; plan u tabeli je za jedan komad.
 

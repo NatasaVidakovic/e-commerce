@@ -1,4 +1,4 @@
-# Maca stalak za telefon
+# Stalak za telefon s mačkom
 
 Status u prodavnici: aktivan
 

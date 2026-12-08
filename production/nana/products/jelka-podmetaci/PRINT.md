@@ -1,4 +1,4 @@
-# Jelka podmetači
+# Podmetači u obliku jelke
 
 Status u prodavnici: aktivan
 

@@ -1,4 +1,4 @@
-# Rebrasti organizer za četkice
+# Rebrasti organizator za četkice
 
 Status u prodavnici: aktivan
 

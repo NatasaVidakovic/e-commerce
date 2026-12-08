@@ -51,7 +51,7 @@
               <!-- Main image -->
               <div class="gallery-main">
                 <span class="gallery-discount-badge" *ngIf="product.hasActiveDiscount && product.discountPercentage">
-                  -{{ product.discountPercentage | number:'1.0-0' }}% OFF
+                  -{{ product.discountPercentage | number:'1.0-0' }}%
                 </span>
                 <button *ngIf="allImages.length > 1" class="gallery-nav gallery-nav--left" (click)="prevImage()" [attr.aria-label]="'ARIA_LABELS.PREVIOUS_IMAGE' | translate">
                   @if (branding.isNana()) { <app-noli-icon name="chevron-left" /> } @else { <mat-icon>chevron_left</mat-icon> }
@@ -267,7 +267,7 @@
               <div class="pd-suggested-img-wrap">
                 <img [src]="p.pictureUrl" [alt]="p.name | catalogText" loading="lazy" class="pd-suggested-img" />
                 <span class="pd-suggested-badge" *ngIf="p.hasActiveDiscount && p.discountPercentage">
-                  {{ p.discountPercentage | number:'1.0-0' }}% OFF
+                  {{ p.discountPercentage | number:'1.0-0' }}%
                 </span>
               </div>
               <div class="pd-suggested-info">
@@ -364,7 +364,7 @@
               <!-- Main image -->
               <div class="gallery-main">
                 <span class="gallery-discount-badge" *ngIf="product.hasActiveDiscount && product.discountPercentage">
-                  -{{ product.discountPercentage | number:'1.0-0' }}% OFF
+                  -{{ product.discountPercentage | number:'1.0-0' }}%
                 </span>
                 <button *ngIf="allImages.length > 1" class="gallery-nav gallery-nav--left" (click)="prevImage()" [attr.aria-label]="'ARIA_LABELS.PREVIOUS_IMAGE' | translate">
                   <mat-icon>chevron_left</mat-icon>
@@ -539,7 +539,7 @@
               <div class="pd-suggested-img-wrap">
                 <img [src]="p.pictureUrl" [alt]="p.name" loading="lazy" class="pd-suggested-img" />
                 <span class="pd-suggested-badge" *ngIf="p.hasActiveDiscount && p.discountPercentage">
-                  {{ p.discountPercentage | number:'1.0-0' }}% OFF
+                  {{ p.discountPercentage | number:'1.0-0' }}%
                 </span>
               </div>
               <div class="pd-suggested-info">

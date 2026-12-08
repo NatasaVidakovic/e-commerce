@@ -30,7 +30,7 @@ export class CurrencyPipe implements PipeTransform {
 
     // Check if value or currency has changed to avoid unnecessary reformatting
     const currentCurrency = this.currencyService.getCurrentCurrency();
-    const valueKey = `${numValue}_${currentCurrency.code}_${currentCurrency.symbol}_${currentCurrency.decimalPlaces}`;
+    const valueKey = `${numValue}_${currentCurrency.code}_${currentCurrency.symbol}_${currentCurrency.decimalPlaces}_${currentCurrency.symbolPosition}_${currentCurrency.spaceBetween}_${this.currencyService.getFormattingLocale()}`;
     
     if (this.lastValue === valueKey && this.lastResult) {
       return this.lastResult;

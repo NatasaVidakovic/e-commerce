@@ -1,4 +1,4 @@
-# Makaron kutijica za kabl
+# Kutijica za kabl u obliku makarona
 
 Status u prodavnici: aktivan
 

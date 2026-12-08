@@ -1,4 +1,4 @@
-# Kafa spajalica
+# Spajalica u obliku šolje kafe
 
 Status u prodavnici: aktivan
 

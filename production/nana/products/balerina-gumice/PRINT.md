@@ -1,4 +1,4 @@
-# Balerina za gumice
+# Stalak za gumice u obliku balerine
 
 Status u prodavnici: aktivan
 
