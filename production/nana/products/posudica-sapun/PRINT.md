@@ -1,6 +1,6 @@
 # Samoocjedna posudica za sapun
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/172
 
 Dizajn: Soap Dish · Self Draining — jormy
 Izvor: https://makerworld.com/en/models/1199126-soap-dish-self-draining

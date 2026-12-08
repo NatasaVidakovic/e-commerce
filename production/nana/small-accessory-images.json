@@ -1,0 +1,57 @@
+{
+  "createdOn": "2026-12-08",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "edit",
+  "purpose": "Seven small Nana products. AI-edited source photos; not photos of our own physical prints.",
+  "images": [
+    {
+      "slug": "mini-vaza-magnet",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/USe07c8e04b3531c/design/2025-12-25_48bfb36b3c2928.png?x-oss-process=image/resize,w_1000/format,webp",
+      "asset": "client/public/brand/nana/products/decor/mini-vaza-magnet-cover.jpg",
+      "prompt": "Edit the supplied reference photograph into a square 1:1 product catalog image for the Nana home decor shop. Use the exact existing 3D printed design as the edit target. Preserve its geometry, functional openings, proportions and believable fine layer texture. Light warm ivory background #fbf7f1, cream tabletop #f5ece2, soft natural light and delicate contact shadows, no strong gray, no saturated colors, no text, watermark, logo or decorative borders. Quiet photographic composition with the item large enough to read at thumbnail size and comfortable margins. Do not invent or redesign product details. Focus ONLY on the SMALL ROUND WHITE VASE at bottom-left of the reference, spherical flattened ribbed body and a tiny short circular neck. Remove the other three vases and fridge handle from the frame. Retain this exact vase on a clean warm ivory fridge door, with its small sprigs of blue flowers changed to a few delicate dried neutral stems. The vase stays matte ivory. Show that the back sits flush against the vertical magnetic door. Vase occupies roughly half the width of the square, gently lit from the left. No new handles or foot.",
+      "postProcessing": "PNG to JPEG format conversion, quality 92. No additional image edits."
+    },
+    {
+      "slug": "makaron-kablovi",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/USef233b9ba8c5c7/design/c51cfca9893bc05e.jpg?x-oss-process=image/resize,w_1000/format,webp",
+      "asset": "client/public/brand/nana/products/decor/makaron-kablovi-cover.jpg",
+      "prompt": "Edit the supplied reference photograph into a square 1:1 product catalog image for the Nana home decor shop. Use the exact existing 3D printed design as the edit target. Preserve its geometry, functional openings, proportions and believable fine layer texture. Light warm ivory background #fbf7f1, cream tabletop #f5ece2, soft natural light and delicate contact shadows, no strong gray, no saturated colors, no text, watermark, logo or decorative borders. Quiet photographic composition with the item large enough to read at thumbnail size and comfortable margins. Do not invent or redesign product details. Focus ONLY on the closed macaron cable winder at the FRONT RIGHT with the visible USB-C connector. Remove the second macaron, keyboard and all clutter. Keep its exact stacked rounded macaron shells, ruffled shell edge, central cable aperture and short white USB-C connector emerging from it. Recolor the two shell halves muted pale olive #a2aa88, keep the middle cream. The one macaron rests on the cream table in a close three-quarter view, filling about 65% of width. Show it as a plastic cable storage box, preserve fine print texture.",
+      "postProcessing": "PNG to JPEG format conversion, quality 92. No additional image edits."
+    },
+    {
+      "slug": "cvjetna-futrola-balzam",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/US23a8a1f23a9c84/design/e9011f9744d8c675.jpg?x-oss-process=image/resize,w_1000/format,webp",
+      "asset": "client/public/brand/nana/products/decor/cvjetna-futrola-balzam-cover.jpg",
+      "prompt": "Edit the supplied reference photograph into a square 1:1 product catalog image for the Nana home decor shop. Use the exact existing 3D printed design as the edit target. Preserve its geometry, functional openings, proportions and believable fine layer texture. Light warm ivory background #fbf7f1, cream tabletop #f5ece2, soft natural light and delicate contact shadows, no strong gray, no saturated colors, no text, watermark, logo or decorative borders. Quiet photographic composition with the item large enough to read at thumbnail size and comfortable margins. Do not invent or redesign product details. Focus ONLY on the closed tall pale pink cylindrical lip balm case on the LEFT, including its existing floral relief, flower-shaped lid pull, small matching flower charm and bead chain. Remove the red open case and its accessories, laptop and clutter. Preserve exact relief pattern and proportions of the original closed cylinder; keep its seam and lid. Recolor case and charm a very pale powder pink close to ivory #e9d6cd; metal ball chain stays understated pale gold. Set the single closed case upright on the cream table. Fill around 70% of height. No extra flowers, no invented cap details.",
+      "postProcessing": "PNG to JPEG format conversion, quality 92. No additional image edits."
+    },
+    {
+      "slug": "baletanke-privjesak",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/US6c3051a1d0e2dd/design/2026-01-21_6dbef611ebcee.png?x-oss-process=image/resize,w_1000/format,webp",
+      "asset": "client/public/brand/nana/products/decor/baletanke-privjesak-cover.jpg",
+      "prompt": "Edit the supplied reference photograph into a square 1:1 product catalog image for the Nana home decor shop. Use the exact existing 3D printed design as the edit target. Preserve its geometry, functional openings, proportions and believable fine layer texture. Light warm ivory background #fbf7f1, cream tabletop #f5ece2, soft natural light and delicate contact shadows, no strong gray, no saturated colors, no text, watermark, logo or decorative borders. Quiet photographic composition with the item large enough to read at thumbnail size and comfortable margins. Do not invent or redesign product details. Keep this exact tiny paired ballet slipper keychain with its bow, hanger and openings. Retain the two separate slipper shapes, toe boxes, ribbon folds, bow knot and placement, and existing metal loop. Recolor the printed parts matte warm ivory, with only subtle beige shading. Remove the dark fabric, glitter/star overlay and clutter. Lay the keychain diagonally on the cream tabletop in a close clean flat lay, realistic miniature size and fine 3D print texture, no extra jewelry or props.",
+      "postProcessing": "PNG to JPEG format conversion, quality 92. No additional image edits."
+    },
+    {
+      "slug": "cvjetna-kutijica-prsten",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/US82aa03cc292a52/design/cf26ce1b5296c2df.jpg?x-oss-process=image/resize,w_1000/format,webp",
+      "asset": "client/public/brand/nana/products/decor/cvjetna-kutijica-prsten-cover.jpg",
+      "prompt": "Edit the supplied reference photograph into a square 1:1 product catalog image for the Nana home decor shop. Use the exact existing 3D printed design as the edit target. Preserve its geometry, functional openings, proportions and believable fine layer texture. Light warm ivory background #fbf7f1, cream tabletop #f5ece2, soft natural light and delicate contact shadows, no strong gray, no saturated colors, no text, watermark, logo or decorative borders. Quiet photographic composition with the item large enough to read at thumbnail size and comfortable margins. Do not invent or redesign product details. Keep the exact small round floral screw-lid ring storage keychain and the one ring inside from this source photo. Preserve all seven raised flowers on the lid, screw threads, circular loop molded into the body, container diameter and wall proportions. Replace the gray stone with a clean light cream tabletop. Keep the base ivory-beige and recolor the lid a very subtle pale olive. Keep the lid leaning ajar at the same readable angle to show function, with the tiny gold ring visible. No additional flowers or objects, soft light.",
+      "postProcessing": "PNG to JPEG format conversion, quality 92. No additional image edits."
+    },
+    {
+      "slug": "masna-spajalica",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/US8713f083bc03cf/design/998ccec73f82a5cd.jpg?x-oss-process=image/resize,w_1000/format,webp",
+      "asset": "client/public/brand/nana/products/decor/masna-spajalica-cover.jpg",
+      "prompt": "Edit the supplied reference photograph into a square 1:1 product catalog image for the Nana home decor shop. Use the exact existing 3D printed design as the edit target. Preserve its geometry, functional openings, proportions and believable fine layer texture. Light warm ivory background #fbf7f1, cream tabletop #f5ece2, soft natural light and delicate contact shadows, no strong gray, no saturated colors, no text, watermark, logo or decorative borders. Quiet photographic composition with the item large enough to read at thumbnail size and comfortable margins. Do not invent or redesign product details. Keep the exact small bow paper clip from the photo, including both rounded ribbon wings, center knot, two tails, long narrow U-shaped clip leg and open slit. Recolor the full printed clip a pale dusty blush #e5d2c9. Replace the book cover and Turkish text with a clean cream notebook page, crop closer to the clip with a little blank page edge for scale. Show this one clip attached to the top edge of the notebook, filling about 65% of image height. No text or marks on the page. Preserve plastic texture, do not turn it into fabric or metal.",
+      "postProcessing": "PNG to JPEG format conversion, quality 92. No additional image edits."
+    },
+    {
+      "slug": "kafa-spajalica",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/US8713f083bc03cf/design/61d219a74ec0021f.jpg?x-oss-process=image/resize,w_1000/format,webp",
+      "asset": "client/public/brand/nana/products/decor/kafa-spajalica-cover.jpg",
+      "prompt": "Edit the supplied reference photograph into a square 1:1 product catalog image for the Nana home decor shop. Use the exact existing 3D printed design as the edit target. Preserve its geometry, functional openings, proportions and believable fine layer texture. Light warm ivory background #fbf7f1, cream tabletop #f5ece2, soft natural light and delicate contact shadows, no strong gray, no saturated colors, no text, watermark, logo or decorative borders. Quiet photographic composition with the item large enough to read at thumbnail size and comfortable margins. Do not invent or redesign product details. Keep the exact small takeaway coffee cup paper clip from this photo: cup lid, sleeve with tiny raised heart, two upward steam curls, long narrow U-shaped clip and slit. Recolor the entire printed clip a soft latte beige #d7c2ac. Replace the colorful donut notebook with an unmarked warm ivory notebook page and remove all colorful decoration. Show one clip hooked over the notebook's top edge, close crop filling about 65% of image height. No text, no duplicate clips, preserve all silhouette details.",
+      "postProcessing": "PNG to JPEG format conversion, quality 92. No additional image edits."
+    }
+  ]
+}

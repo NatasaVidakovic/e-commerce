@@ -1,6 +1,6 @@
 # Kutija sa šarkom
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/121
 
 Dizajn: print in place box container with lid — jlbsck
 Izvor: https://makerworld.com/en/models/191430-print-in-place-box-container-with-lid

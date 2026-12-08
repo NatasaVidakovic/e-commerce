@@ -67,17 +67,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "large",
     "homeGallery": true
   },
-  "Saćasta vaza": {
-    "sourceUrl": "https://www.thingiverse.com/thing:2376777",
-    "originalDesign": "Curved honeycomb vase",
-    "designer": "eggnot",
-    "license": "CC BY-SA (prodaja dozvoljena uz navođenje autora)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 37,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
   "Zephyr vaza": {
     "sourceUrl": "https://www.myminifactory.com/object/3d-print-zephyr-vase-81577",
     "originalDesign": "Zephyr Vase",
@@ -198,17 +187,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeOrder": 12,
     "homeSize": "large",
     "homeGallery": false
-  },
-  "Mrežasta zdjela": {
-    "sourceUrl": "https://makerworld.com/en/models/1761983-mesh-bowl-2-0",
-    "originalDesign": "Mesh Bowl 2.0",
-    "designer": "janberrydesign",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 13,
-    "homeSize": "large",
-    "homeGallery": true
   },
   "Okrugla posudica": {
     "sourceUrl": "https://makerworld.com/en/models/2894738-bobbly-tray-parametric",
@@ -342,39 +320,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Kutija s ladicama": {
-    "sourceUrl": "https://makerworld.com/en/models/1168960-earring-jewelry-box-with-drawer-organizing-options",
-    "originalDesign": "Earring Jewelry Box with drawer organizing options",
-    "designer": "drewbot88",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 15,
-    "homeSize": "large",
-    "homeGallery": false
-  },
-  "Stalak za ogrlice": {
-    "sourceUrl": "https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand",
-    "originalDesign": "Jewelry Organizer – Necklace, Earring & Ring Stand",
-    "designer": "Inari101",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 18,
-    "homeSize": "large",
-    "homeGallery": true
-  },
-  "Konus za prstenje": {
-    "sourceUrl": "https://makerworld.com/en/models/2455639-it-s-a-cone",
-    "originalDesign": "It's a Cone",
-    "designer": "gary.oldefendt",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 69,
-    "homeSize": "small",
-    "homeGallery": true
-  },
   "Rebrasta kutijica": {
     "sourceUrl": "https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design",
     "originalDesign": "Ribbed Storage Box – Print Only or Hybrid Design",
@@ -394,17 +339,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 48,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Kutija sa šarkom": {
-    "sourceUrl": "https://makerworld.com/en/models/191430-print-in-place-box-container-with-lid",
-    "originalDesign": "print in place box container with lid",
-    "designer": "jlbsck",
-    "license": "CC BY-NC-SA",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 49,
     "homeSize": "medium",
     "homeGallery": true
   },
@@ -483,17 +417,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 27,
     "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Biserni okvir": {
-    "sourceUrl": "https://makerworld.com/en/models/3081822-pearl-bubble-picture-frame",
-    "originalDesign": "Pearl Bubble Picture Frame",
-    "designer": "Hotsyk",
-    "license": "MakerWorld Exclusive (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 17,
-    "homeSize": "large",
     "homeGallery": true
   },
   "Instax okvir": {
@@ -617,17 +540,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Zen podmetači": {
-    "sourceUrl": "https://makerworld.com/en/models/2766283-zen-ring-coaster-japandi-style-stackable",
-    "originalDesign": "Zen Ring Coaster, Japandi-style (stackable)",
-    "designer": "user_3006526167",
-    "license": "CC BY-SA (prodaja dozvoljena uz navođenje autora)",
-    "material": "PETG",
-    "imageKind": "edited-photo",
-    "homeOrder": 70,
-    "homeSize": "small",
-    "homeGallery": true
-  },
   "Podmetači s držačem": {
     "sourceUrl": "https://makerworld.com/en/models/3646164-minimalist-coaster-set-with-matching-holder",
     "originalDesign": "Minimalist Coaster Set with Matching Holder",
@@ -683,28 +595,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Ovalna tacna": {
-    "sourceUrl": "https://www.thingiverse.com/thing:2333962",
-    "originalDesign": "Oval Tray",
-    "designer": "wilson05",
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "material": "PLA",
-    "imageKind": "stl-render",
-    "homeOrder": 50,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Mjesečeva posudica": {
-    "sourceUrl": "https://www.thingiverse.com/thing:4898859",
-    "originalDesign": "Moon Tray",
-    "designer": "JohnHopkins",
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "material": "PLA",
-    "imageKind": "stl-render",
-    "homeOrder": 67,
-    "homeSize": "small",
-    "homeGallery": true
-  },
   "Rebrasta kvadratna posudica": {
     "sourceUrl": "https://www.thingiverse.com/thing:7334153",
     "originalDesign": "Ultimate Stackable Ribbed Organizer Bowl (Square Edition - V2) | Interlocking & No-Slip",
@@ -738,17 +628,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "small",
     "homeGallery": true
   },
-  "Zidna saksija s pliticom": {
-    "sourceUrl": "https://makerworld.com/en/models/1690677-wall-mounted-plant-pot-with-removable-drip-tray",
-    "originalDesign": "Wall Mounted Plant Pot with Removable Drip Tray",
-    "designer": "nordicreativa",
-    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 80,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
   "Saksije na drvenoj šipki": {
     "sourceUrl": "https://makerworld.com/en/models/2782588-vertical-pot-planter",
     "originalDesign": "Vertical Pot Planter",
@@ -757,17 +636,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 81,
-    "homeSize": "medium",
-    "homeGallery": false
-  },
-  "Japandi zidna vaza": {
-    "sourceUrl": "https://makerworld.com/en/models/2068891-japandi-vase-for-an-acoustic-wall",
-    "originalDesign": "Japandi Vase for an Acoustic Wall",
-    "designer": "zidri",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 82,
     "homeSize": "medium",
     "homeGallery": false
   },
@@ -848,28 +716,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": false
   },
-  "Samoocjedna posudica za sapun": {
-    "sourceUrl": "https://makerworld.com/en/models/1199126-soap-dish-self-draining",
-    "originalDesign": "Soap Dish · Self Draining",
-    "designer": "jormy",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 90,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Mačka posudica za sapun": {
-    "sourceUrl": "https://makerworld.com/en/models/1937323-purrfect-rest-cat-soap-dish",
-    "originalDesign": "Purrfect Rest — Cat Soap Dish",
-    "designer": "szeregowybob",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 91,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
   "Pladanj Aura": {
     "sourceUrl": "https://makerworld.com/en/models/3407212-tray-aura",
     "originalDesign": "Bandeja Aura (Tray Aura)",
@@ -880,17 +726,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeOrder": 92,
     "homeSize": "medium",
     "homeGallery": false
-  },
-  "Mjehurasti pladanj": {
-    "sourceUrl": "https://makerworld.com/en/models/1924209-minimal-bubble-couch-catch-all-tray",
-    "originalDesign": "Minimal Bubble Couch Catch-All Tray",
-    "designer": "TheHexArtist",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 93,
-    "homeSize": "medium",
-    "homeGallery": true
   },
   "Japandi rebrasti pladanj": {
     "sourceUrl": "https://makerworld.com/en/models/2455048-japandi-ribbed-harmony-tray",
@@ -1022,6 +857,127 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 105,
     "homeSize": "medium",
+    "homeGallery": true
+  },
+  "Rebrasta duga za fotografije": {
+    "sourceUrl": "https://makerworld.com/en/models/2647856-photo-holder#profileId-2926902",
+    "originalDesign": "Photo Holder",
+    "designer": "Brana 3D",
+    "license": "Standard Digital File (lično)",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 106,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Pleteno srce za fotografije": {
+    "sourceUrl": "https://makerworld.com/en/models/2280729-knitted-heart-photo-stand#profileId-2487075",
+    "originalDesign": "Knitted Heart photo stand",
+    "designer": "OrangeSs",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 107,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Cvijet za fotografije": {
+    "sourceUrl": "https://makerworld.com/en/models/1383207-flower-photo-stand#profileId-1432051",
+    "originalDesign": "Flower Photo Stand",
+    "designer": "DL 3D LAB",
+    "license": "Standard Digital File (lično)",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 108,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Mašna za fotografije": {
+    "sourceUrl": "https://makerworld.com/en/models/1660833-bow-ribbon-photo-and-notes-stand#profileId-1756912",
+    "originalDesign": "Bow Ribbon Photo and Notes Stand",
+    "designer": "Bluverie Studio",
+    "license": "Standard Digital File (lično)",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 109,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Mini vaza magnet": {
+    "sourceUrl": "https://makerworld.com/en/models/2157360-mini-vase-fridge-magnets#profileId-2338737",
+    "originalDesign": "Mini Vase Fridge Magnets",
+    "designer": "elikoll",
+    "license": "Standard Digital File (lično)",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 110,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Makaron kutijica za kabl": {
+    "sourceUrl": "https://makerworld.com/en/models/2714953-cute-macaron-cable-winder-box-data-cable-storage#profileId-3579516",
+    "originalDesign": "可爱马卡龙卷线盒 数据线收纳",
+    "designer": "Ming",
+    "license": "MakerWorld Exclusive (lično)",
+    "material": "PLA / PETG (osovina)",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 111,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Cvjetna futrola za balzam": {
+    "sourceUrl": "https://makerworld.com/en/models/2706365-little-flower-mother-s-day-lipstick-balm-holder#profileId-2999389",
+    "originalDesign": "Porta Batom Balm Florzinhas dia das mães",
+    "designer": "Ana Teodoro :p",
+    "license": "CC BY-ND",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 112,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Baletanke privjesak": {
+    "sourceUrl": "https://makerworld.com/en/models/2276288-ballet-shoe-bow-charm-keychain#profileId-2481918",
+    "originalDesign": "芭蕾鞋蝴蝶结挂件挂饰钥匙扣",
+    "designer": "a cup of tea",
+    "license": "Standard Digital File (lično)",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 113,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Cvjetna kutijica za prsten": {
+    "sourceUrl": "https://makerworld.com/en/models/2845870-floral-ring-holder-keychain#profileId-3173395",
+    "originalDesign": "Floral Ring Holder Keychain",
+    "designer": "Homedesign3D",
+    "license": "Standard Digital File (lično)",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 114,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Mašna spajalica": {
+    "sourceUrl": "https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345",
+    "originalDesign": "Bow & Coffee Cup Paper Clips - Cute Planner Clips",
+    "designer": "ftm.design",
+    "license": "Standard Digital File (lično)",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 115,
+    "homeSize": "small",
+    "homeGallery": true
+  },
+  "Kafa spajalica": {
+    "sourceUrl": "https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380",
+    "originalDesign": "Bow & Coffee Cup Paper Clips - Cute Planner Clips",
+    "designer": "ftm.design",
+    "license": "Standard Digital File (lično)",
+    "material": "PLA",
+    "imageKind": "ai-edited-photo",
+    "homeOrder": 116,
+    "homeSize": "small",
     "homeGallery": true
   }
 };

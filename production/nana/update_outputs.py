@@ -46,8 +46,12 @@ for r in rows:
                   'Prije štampe: preuzeti original, izabrati odgovarajuću varijantu i provjeriti dimenzije, slojeve i potrošnju u sliceru.',
                   'MakerWorld traži prijavljen račun za preuzimanje; prijava se ne zaobilazi.']
     lines += ['', 'Izvorne napomene autora:', r['sourcePrintNotes'], '',
-              'Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.',
+              r.get('licenseNotes', 'Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.'),
               'Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.']
+    if r.get('freeDownload'):
+        lines += ['', f"Datoteka za štampu: besplatna. Izvor i profil provjereni {r['sourceVerifiedOn']}. Preuzimanje zahtijeva prijavljen MakerWorld račun.",
+                  f"Profil: {r['sourceUrl'].split('#')[0]}#profileId-{r['profileEvidence']['id']}",
+                  '', 'Fotografija: ' + r['imageNotes']]
     (folder / 'PRINT.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 data = json.dumps(rows, ensure_ascii=False).replace('<', '\\u003c')
@@ -56,7 +60,7 @@ html = '''<!doctype html><html lang="sr"><meta charset="utf-8"><meta name="viewp
 <style>
 *{box-sizing:border-box}body{margin:0;background:#faf9f7;color:#343431;font:15px/1.55 system-ui,sans-serif}main{max-width:1600px;margin:auto;padding:40px 24px}h1{font:36px/1.2 Georgia,serif;margin:8px 0 16px}h2{font:24px Georgia,serif;margin-top:36px}p{max-width:100ch;color:#686761}.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:12px}.controls{display:flex;flex-wrap:wrap;gap:16px;padding:24px 0}.controls label{display:grid;gap:6px}input,select{font:inherit;padding:9px 12px;border:1px solid #d8d5d0;border-radius:8px;background:white;color:inherit}input[type=number]{width:130px}#search{min-width:250px}.summary{display:flex;gap:16px;flex-wrap:wrap}.summary div{border:1px solid #dfddd8;border-radius:12px;padding:16px 24px;min-width:180px;background:white}.summary b{display:block;font:28px Georgia,serif}.table-wrap{overflow:auto;border:1px solid #dfddd8;border-radius:12px}table{border-collapse:collapse;width:100%;background:white;white-space:nowrap;font-size:14px}td,th{padding:12px 14px;border-bottom:1px solid #eeece8;text-align:right}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white;max-width:270px;white-space:normal;min-width:230px}th{background:#f2f0ec;font-weight:500;position:sticky;top:0}td small{display:block;color:#7a7770;font-size:12px}.ok{color:#47765a}.pending{color:#8b682e}a{color:inherit;text-underline-offset:3px}.notes{font-size:14px}button{border:1px solid #ccc;border-radius:8px;padding:10px 18px;background:white;cursor:pointer}@media print{.controls,button{display:none}main{padding:0}.table-wrap{overflow:visible;border:0}table{font-size:10px}td,th{padding:5px}td:first-child,th:first-child{position:static;min-width:120px}.summary{display:none}}
 </style><main>
-<div class="eyebrow">Nana · Radna kalkulacija · 27.11.2026.</div><h1>Lijepi predmeti. Održiva cijena.</h1>
+<div class="eyebrow">Nana · Radna kalkulacija · 08.12.2026.</div><h1>Lijepi predmeti. Održiva cijena.</h1>
 <p>Proizvodi u prodavnici: __ACTIVE_COUNT__. Arhivirani zapisi: __ARCHIVED_COUNT__. Preuzeti originalni paketi: __DOWNLOADED_COUNT__. Sve gramaže i vremena su <strong>planske procjene</strong>; potvrdi ih u sliceru za svoj štampač 220 × 220 mm. Link na model nije preuzeta datoteka.</p>
 <div class="controls">
 <label>Filament, KM/kg<input id="kg" type="number" min="1" step="1" value="45"></label>
@@ -83,7 +87,7 @@ html = html.replace("Math.min(...rows.map(r=>r.price))+'–'+Math.max(...rows.ma
 html = html.replace('__ACTIVE_COUNT__', str(len(active))).replace('__ARCHIVED_COUNT__', str(len(rows)-len(active))).replace('__DOWNLOADED_COUNT__', str(sum(r['fileStatus']=='downloaded' for r in rows)))
 (HERE / 'Kalkulacija.html').write_text(html.replace('__DATA__', data), encoding='utf-8')
 
-doc = ['# Nana katalog', '', f"Ažurirano 27.11.2026. Aktivnih proizvoda: {len(active)}. Povučenih zapisa iz prethodne kolekcije: {len(rows)-len(active)}.", '',
+doc = ['# Nana katalog', '', f"Ažurirano 08.12.2026. Aktivnih proizvoda: {len(active)}. Povučenih zapisa iz prethodne kolekcije: {len(rows)-len(active)}.", '',
        'Po ispravci vlasnika vraćena je prethodna kolekcija, fotografije i cijene. Povučen je proizvod 158 — Rebrasta klizna kutija. Vlasnik je 27.11.2026. uklonio i figurice bez funkcije (Polarni medvjed, Mali meda, Flusso skulptura, Jelen, Orašar, Meda s kapom, Anđeo svijećnjak); one su arhivirane, ne obrisane. ID-jevi i istorijske reference su sačuvani.', '',
        'Vlasnik je potvrdio da posjeduje komercijalne dozvole za sve postojeće modele. Te dozvole nisu nezavisno pregledane. Šest novih dizajna ima CC licence uz kredite autora. Za 26 jednobojnih MakerWorld dizajna dodanih 27.11.2026. (zidne saksije, kuhinja i kupatilo, pladnjevi, svijećnjaci, organizacija) dozvola za prodaju nije potvrđena; tri imaju CC BY-ND, ostali licencu za ličnu upotrebu.', '',
        '## Troškovi i priprema', '', 'Interaktivna kalkulacija: [Kalkulacija.html](../production/nana/Kalkulacija.html). Izvorni podaci: [catalog.json](../production/nana/catalog.json).', '',
@@ -95,5 +99,39 @@ doc = ['# Nana katalog', '', f"Ažurirano 27.11.2026. Aktivnih proizvoda: {len(a
 for r in rows:
     doc.append(f"| {r['name']} | {'Aktivan' if r['isActive'] else 'Povučen'} | {r['category']} | {r['price']} | {r['grams']:g} / {r['hours']:g} | [{r['designer']}]({r['sourceUrl']}) | {'Da' if r['fileStatus']=='downloaded' else 'Nije preuzet'} |")
 doc += ['', '## Naslovna i slike', '', 'Naslovna prikazuje sve proizvode u jednoj galeriji, bez podjele po veličini. Redoslijed prati kategorije (lampe, vaze, saksije, zidne saksije, svijećnjaci, odlaganje, organizacija, kuhinja i kupatilo, podmetači, okviri, novogodišnji ukrasi, straničnici, s imenom), a unutar kategorije homeOrder. Stranica O nama i traka ispod galerije koriste stvarne fotografije odštampanih predmeta.']
+photo_holders = [r for r in active if r.get('freeDownload') and r['category'] == 'Okviri za slike']
+if photo_holders:
+    doc += ['', '## Mali držači za fotografije · 08.12.2026.', '',
+            'Četiri nova proizvoda su u kategoriji Okviri za slike. Profili za štampu su besplatni; preuzimanje traži MakerWorld prijavu i originali još nisu lokalno preuzeti. Besplatna datoteka i komercijalna dozvola su odvojene stvari.', '',
+            'Naslovne slike su AI obrade autorovih fotografija u krem, bež i blagim ružičastim tonovima. Nisu fotografije naših fizičkih otisaka. Izvorne fotografije slijede u galeriji srca, cvijeta i mašne; duga ima samo naslovnu da galerija ne miješa različite oblike iz izvornog kompleta. Upute za slike i puni promptovi su u [photo-holder-images.json](../production/nana/photo-holder-images.json).', '',
+            '| Proizvod | Besplatan profil | Licenca i prodaja |', '|---|---|---|']
+    for r in photo_holders:
+        doc.append(f"| {r['name']} | [{r['designer']}]({r['sourceUrl']}) | {r['licenseNotes']} |")
+    doc += ['', 'Duga koristi procjenu 12 g / 0,7 h po malom držaču. Autorovih 75 g / 3,44 h odnosi se na komplet s dvije ploče i više oblika. Ne koristiti zbir kompleta kao potrošnju jednog proizvoda. Sve dimenzije i stabilnost potvrditi u sliceru i probnom štampom.']
+    doc += ['', 'Za postojeću SQL Server prodavnicu: [2026-12-08-photo-holders.sql](../production/nana/sql/2026-12-08-photo-holders.sql) dodaje samo četiri nova Nana proizvoda i njihove slike, bez izmjene šeme, postojećih ID-jeva ili zaliha. Prvo isporučiti prateće slike. Pri ponavljanju skripta ne duplira zapise. Razvojni Nana seed uključuje iste proizvode.']
+small_accessories = [r for r in active if r.get('collection') == 'slatke-sitnice-2026-12-08']
+if small_accessories:
+    links = ['# Slatke sitnice · besplatni modeli za štampu', '',
+             'Provjereno 08.12.2026. Svaki link otvara konkretan besplatni profil. Za preuzimanje STL/3MF potreban je MakerWorld račun; originalni modeli još nisu lokalno preuzeti.', '',
+             'Besplatno preuzimanje ne potvrđuje komercijalnu dozvolu. Licence i krediti autora su navedeni ispod i u pojedinačnim PRINT.md uputama. Sve gramaže i vremena su planske procjene do provjere u sliceru.', '',
+             '| Proizvod | Profil za štampu | Licenca | Plan za jedan komad |', '|---|---|---|---|']
+    for r in small_accessories:
+        links.append(f"| {r['name']} | [{r['designer']}]({r['sourceUrl']}) | {r['license']} | {r['grams']:g} g / {r['hours']:g} h |")
+    links += ['', 'Vazica: magnet 10 × 3 mm; zbir profila je za četiri različite vazice. Makaron: PLA školjka i PETG osovina, štampani odvojeno, bez AMS-a. Spajalice: svaki profil sadrži osam komada; plan u tabeli je za jedan komad.', '',
+              'Cvjetna futrola za balzam ima CC BY-ND oznaku autora; sačuvati kredite i izvorni oblik. Tačna verzija licence i uslovi prodaje otisaka nisu nezavisno potvrđeni. Ostali modeli imaju MakerWorld licence za ličnu upotrebu; komercijalne dozvole za ove dodatke nisu potvrđene.', '',
+              'Fotografije su AI obrade autorovih izvornih fotografija u bijeloj, bež, nježno roze i maslinastoj paleti. Nisu fotografije naših fizičkih otisaka. Puni promptovi, izvori i putanje slika su u [small-accessory-images.json](small-accessory-images.json).', '',
+              'Za postojeću SQL Server prodavnicu, nakon isporuke slika koristiti [2026-12-08-small-accessories.sql](sql/2026-12-08-small-accessories.sql). Skript dodaje samo nove proizvode i slike; ponovno pokretanje čuva ID-jeve i zalihe.']
+    (HERE / 'Slatke-sitnice-stampa.md').write_text('\n'.join(links) + '\n', encoding='utf-8')
+    doc += ['', '## Slatke sitnice · 08.12.2026.', '',
+            f"Dodano je {len(small_accessories)} malih proizvoda: mini vaza magnet, makaron kutijica za kabl, cvjetna futrola za balzam, baletanke privjesak, cvjetna kutijica za prsten i dvije spajalice. Slike koriste bijelu, bež, nježno roze i maslinastu paletu.", '',
+            'Svi direktni linkovi za besplatnu štampu, licence i planovi po komadu: [Slatke-sitnice-stampa.md](../production/nana/Slatke-sitnice-stampa.md).']
+withdrawn = [r for r in rows if r.get('withdrawnOn') == '2026-12-08']
+if withdrawn:
+    doc += ['', '## Povučeno po odabiru vlasnika · 08.12.2026.', '',
+            f"Povučeno je {len(withdrawn)} odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.", '',
+            '| ID na sajtu | Proizvod |', '|---|---|']
+    for r in sorted(withdrawn, key=lambda r: r['withdrawnStorefrontId']):
+        doc.append(f"| {r['withdrawnStorefrontId']} | {r['name']} |")
+    doc += ['', 'Izvorni odabir: [withdrawn-2026-12-08.json](../production/nana/withdrawn-2026-12-08.json). Za postojeću SQL Server prodavnicu primijeniti [2026-12-08-withdraw-selected.sql](../production/nana/sql/2026-12-08-withdraw-selected.sql), koji provjerava ID, naziv i putanju slike iz Nana kataloga prije arhiviranja.']
 (ROOT / 'docs/nana-decor-katalog.md').write_text('\n'.join(doc) + '\n', encoding='utf-8')
 print(f"Generated {len(rows)} products; {Counter(r['fileStatus'] for r in rows)}")

@@ -1,6 +1,6 @@
 # Kutija s ladicama
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/116
 
 Dizajn: Earring Jewelry Box with drawer organizing options — drewbot88
 Izvor: https://makerworld.com/en/models/1168960-earring-jewelry-box-with-drawer-organizing-options

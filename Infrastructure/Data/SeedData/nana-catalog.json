@@ -92,9 +92,9 @@
     "imageCount": 1,
     "primaryImage": "curved-vaza-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -262,7 +262,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -500,7 +500,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -512,9 +512,9 @@
     "imageCount": 2,
     "primaryImage": "stalak-ogrlice-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -527,8 +527,8 @@
     "primaryImage": "konus-prstenje-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -570,7 +570,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -680,9 +680,9 @@
     "imageCount": 1,
     "primaryImage": "biserni-okvir-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -890,9 +890,9 @@
     "imageCount": 2,
     "primaryImage": "podmetac-zen-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -1044,9 +1044,9 @@
     "imageCount": 0,
     "primaryImage": "ovalna-tacna-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -1058,9 +1058,9 @@
     "imageCount": 0,
     "primaryImage": "mjesec-posudica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12
   },
   {
@@ -1128,9 +1128,9 @@
     "imageCount": 2,
     "primaryImage": "zidna-saksija-plitica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null
   },
   {
@@ -1158,7 +1158,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null
   },
   {
@@ -1269,8 +1269,8 @@
     "primaryImage": "posudica-sapun-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": null
   },
   {
@@ -1284,7 +1284,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null
   },
   {
@@ -1312,7 +1312,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null
   },
   {
@@ -1482,5 +1482,159 @@
     "bestSelling": false,
     "isActive": true,
     "restoreQuantityInStock": null
+  },
+  {
+    "name": "Rebrasta duga za fotografije",
+    "description": "Mali držač s dva rebrasta luka za omiljenu fotografiju ili kratku poruku. Nježan detalj za policu, noćni ormarić ili radni sto.",
+    "price": 9,
+    "category": "Okviri za slike",
+    "slug": "duga-drzac-fotografija",
+    "imageCount": 0,
+    "primaryImage": "duga-drzac-fotografija-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Pleteno srce za fotografije",
+    "description": "Malo srce s teksturom pletiva koje čuva tvoju omiljenu fotografiju. Sladak poklon i nježan detalj za noćni ormarić.",
+    "price": 9,
+    "category": "Okviri za slike",
+    "slug": "pleteno-srce-fotografija",
+    "imageCount": 1,
+    "primaryImage": "pleteno-srce-fotografija-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Cvijet za fotografije",
+    "description": "Mali cvijet koji drži Instax, polaroid fotografiju ili poruku. Dva dijela se jednostavno spoje, a zaobljene latice uljepšaju svaki kutak.",
+    "price": 9,
+    "category": "Okviri za slike",
+    "slug": "cvijet-drzac-fotografija",
+    "imageCount": 1,
+    "primaryImage": "cvijet-drzac-fotografija-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Mašna za fotografije",
+    "description": "Sitna mašna za Instax Mini fotografiju, karticu s imenom ili malu poruku. Lijep detalj za radni sto i pažljivo odabran poklon.",
+    "price": 8,
+    "category": "Okviri za slike",
+    "slug": "masna-drzac-fotografija",
+    "imageCount": 1,
+    "primaryImage": "masna-drzac-fotografija-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Mini vaza magnet",
+    "description": "Mala okrugla vazica koja se magnetom drži na frižideru. Za nekoliko suhih grančica i sitan detalj koji uljepša kuhinju.",
+    "price": 9,
+    "category": "Vaze",
+    "slug": "mini-vaza-magnet",
+    "imageCount": 0,
+    "primaryImage": "mini-vaza-magnet-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Makaron kutijica za kabl",
+    "description": "Slatka kutijica u obliku makarona za uredno namotan kabl. Mali dodatak za torbu ili radni sto; kabl nije uključen.",
+    "price": 15,
+    "category": "Radni sto",
+    "slug": "makaron-kablovi",
+    "imageCount": 0,
+    "primaryImage": "makaron-kablovi-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Cvjetna futrola za balzam",
+    "description": "Mala futrola s reljefnim cvjetićima koja čuva balzam za usne u torbi. Ima poklopac i nježan cvjetni privjesak; balzam nije uključen.",
+    "price": 12,
+    "category": "Nakit i kozmetika",
+    "slug": "cvjetna-futrola-balzam",
+    "imageCount": 0,
+    "primaryImage": "cvjetna-futrola-balzam-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Baletanke privjesak",
+    "description": "Minijaturne baletanke s mašnom za ključeve ili torbu. Nježan mali poklon za ljubitelje baleta.",
+    "price": 10,
+    "category": "Nakit i kozmetika",
+    "slug": "baletanke-privjesak",
+    "imageCount": 0,
+    "primaryImage": "baletanke-privjesak-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Cvjetna kutijica za prsten",
+    "description": "Sitna kutijica s cvjetnim poklopcem na zavrtanje za prsten ili mali komad nakita. Omča omogućava da je zakačiš za ključeve ili torbu; nakit nije uključen.",
+    "price": 10,
+    "category": "Nakit i kozmetika",
+    "slug": "cvjetna-kutijica-prsten",
+    "imageCount": 0,
+    "primaryImage": "cvjetna-kutijica-prsten-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Mašna spajalica",
+    "description": "Mala spajalica s mašnom za omiljenu stranicu, planer ili nekoliko poruka. Nježan detalj za svaki dan.",
+    "price": 5,
+    "category": "Straničnici",
+    "slug": "masna-spajalica",
+    "imageCount": 0,
+    "primaryImage": "masna-spajalica-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
+  },
+  {
+    "name": "Kafa spajalica",
+    "description": "Mala šoljica kafe koja čuva tvoju stranicu. Slatka spajalica za planer, bilješke i pauze uz knjigu.",
+    "price": 5,
+    "category": "Straničnici",
+    "slug": "kafa-spajalica",
+    "imageCount": 0,
+    "primaryImage": "kafa-spajalica-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12
   }
 ]

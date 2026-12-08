@@ -22,8 +22,8 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
 
         var products = await context.Products.Include(p => p.Images).Include(p => p.ProductType).ToListAsync();
-        Assert.Equal(98, products.Count);
-        Assert.Equal(98, products.Select(p => p.Name).Distinct().Count());
+        Assert.Equal(89, products.Count);
+        Assert.Equal(89, products.Select(p => p.Name).Distinct().Count());
         Assert.DoesNotContain(products, p => p.Name == "Rebrasta klizna kutija");
         Assert.DoesNotContain(products, p => p.Name is "Orašar" or "Polarni medvjed" or "Flusso skulptura" or "Jelen");
         Assert.Contains(products, p => p.Name == "Saksije na drvenoj šipki" && p.ProductType.Name == "Zidne saksije");
@@ -35,7 +35,7 @@ public class NanaDecorCatalogSeedTests
             Assert.Equal(p.PictureUrl, p.Images.Single(i => i.IsPrimary).Url);
             Assert.Equal(["white", "pink", "beige", "olive"], p.GetColorOptions());
         });
-        Assert.Equal(6, products.Count(p => p.IsPersonalizable));
+        Assert.Equal(1, products.Count(p => p.IsPersonalizable));
     }
 
     [Fact]
@@ -56,7 +56,7 @@ public class NanaDecorCatalogSeedTests
         Assert.Equal(1, await context.ProductTypes.CountAsync(t => t.Name == "Lampe"));
         var existing = await context.Products.SingleAsync(p => p.Name == "Cumulis lampa");
         Assert.Equal("Postojeći opis", existing.Description);
-        Assert.Equal(98, await context.Products.CountAsync());
+        Assert.Equal(89, await context.Products.CountAsync());
     }
 
     [Fact]
@@ -72,8 +72,8 @@ public class NanaDecorCatalogSeedTests
         };
         var retained = new Product
         {
-            Name = "Saćasta vaza", Description = "Stari opis", Price = 1,
-            PictureUrl = "/brand/nana/products/decor/curved-vaza-studio.png", Brand = "Nana",
+            Name = "Zephyr vaza", Description = "Stari opis", Price = 1,
+            PictureUrl = "/brand/nana/products/decor/zephyr-vaza-studio.png", Brand = "Nana",
             ProductType = type, QuantityInStock = 7
         };
         retained.Images.Add(new ProductImage { Url = retained.PictureUrl, AltText = retained.Name, IsPrimary = true });
@@ -85,7 +85,7 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
         await NanaDecorCatalogSeed.SeedAsync(context);
 
-        Assert.Equal(98, await context.Products.CountAsync(p => p.Brand == "Nana"));
+        Assert.Equal(89, await context.Products.CountAsync(p => p.Brand == "Nana"));
         Assert.Equal(NanaDecorCatalogSeed.ArchivedBrand, (await context.Products.FindAsync(rejectedId))!.Brand);
         Assert.Equal(0, rejected.QuantityInStock);
         Assert.False(rejected.IsSuggested);
@@ -95,13 +95,28 @@ public class NanaDecorCatalogSeedTests
         Assert.True(retained.Price > 1);
         Assert.Equal(retained.PictureUrl, retained.Images.Single(i => i.IsPrimary).Url);
         Assert.Equal(retained.Images.Count, retained.Images.Select(i => i.Url).Distinct().Count());
-        Assert.EndsWith("curved-vaza-cover.jpg", retained.PictureUrl);
-        Assert.DoesNotContain(retained.Images, i => i.Url.EndsWith("curved-vaza-studio.png"));
+        Assert.EndsWith("zephyr-vaza-cover.jpg", retained.PictureUrl);
+        Assert.DoesNotContain(retained.Images, i => i.Url.EndsWith("zephyr-vaza-studio.png"));
     }
 
     [Theory]
     [InlineData("Rebrasta klizna kutija", "rebrasta-klizna-kutija-studio.webp")]
     [InlineData("Orašar", "orasar-studio.png")]
+    [InlineData("Ovalna tacna", "ovalna-tacna-cover.jpg")]
+    [InlineData("Mrežasta zdjela", "mrezasta-zdjela-cover.jpg")]
+    [InlineData("Mjesečeva posudica", "mjesec-posudica-cover.jpg")]
+    [InlineData("Kutija sa šarkom", "kutija-sarka-cover.jpg")]
+    [InlineData("Samoocjedna posudica za sapun", "posudica-sapun-cover.jpg")]
+    [InlineData("Zen podmetači", "podmetac-zen-cover.jpg")]
+    [InlineData("Biserni okvir", "biserni-okvir-cover.jpg")]
+    [InlineData("Mjehurasti pladanj", "pladanj-mjehurici-cover.jpg")]
+    [InlineData("Konus za prstenje", "konus-prstenje-cover.jpg")]
+    [InlineData("Japandi zidna vaza", "zidna-vaza-cover.jpg")]
+    [InlineData("Saćasta vaza", "curved-vaza-cover.jpg")]
+    [InlineData("Mačka posudica za sapun", "macka-sapun-cover.jpg")]
+    [InlineData("Stalak za ogrlice", "stalak-ogrlice-cover.jpg")]
+    [InlineData("Kutija s ladicama", "kutija-ladice-cover.jpg")]
+    [InlineData("Zidna saksija s pliticom", "zidna-saksija-plitica-cover.jpg")]
     public async Task Seed_keeps_only_the_owner_rejected_product_withdrawn(string name, string image)
     {
         await using var context = CreateContext();
@@ -119,7 +134,7 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
         await NanaDecorCatalogSeed.SeedAsync(context);
 
-        Assert.Equal(99, await context.Products.CountAsync());
+        Assert.Equal(90, await context.Products.CountAsync());
         Assert.Equal(id, product.Id);
         Assert.Equal(Product.ArchivedBrand, product.Brand);
         Assert.Equal(0, product.QuantityInStock);
@@ -151,7 +166,7 @@ public class NanaDecorCatalogSeedTests
         await context.SaveChangesAsync();
         await NanaDecorCatalogSeed.SeedAsync(context);
         Assert.Equal(5, product.QuantityInStock);
-        Assert.Equal(98, await context.Products.CountAsync());
+        Assert.Equal(89, await context.Products.CountAsync());
     }
 
     [Theory]

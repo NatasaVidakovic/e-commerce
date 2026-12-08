@@ -1,6 +1,6 @@
 # Mačka posudica za sapun
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/173
 
 Dizajn: Purrfect Rest — Cat Soap Dish — szeregowybob
 Izvor: https://makerworld.com/en/models/1937323-purrfect-rest-cat-soap-dish
