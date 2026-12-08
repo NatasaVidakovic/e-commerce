@@ -1,7 +1,7 @@
 import { provideHttpClient, withInterceptors } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
-import { BrandingService } from './branding.service';
+import { BrandingService, DEFAULT_STOREFRONT_BRAND } from './branding.service';
 import { StorefrontAppearanceService } from './storefront-appearance.service';
 
 describe('Server-controlled storefront appearance', () => {
@@ -29,11 +29,11 @@ describe('Server-controlled storefront appearance', () => {
     expect(branding.initialize).toHaveBeenCalledOnceWith('noli');
     expect(interceptedMethods).toEqual([]);
   });
-  it('uses the base shop if the appearance cannot be loaded', async () => {
+  it('uses the configured default appearance if the server cannot be reached', async () => {
     const loaded = service.load();
     http.expectOne('/api/appearance').flush({}, {status: 503, statusText: 'Unavailable'});
     await loaded;
-    expect(branding.initialize).toHaveBeenCalledOnceWith('default');
+    expect(branding.initialize).toHaveBeenCalledOnceWith(DEFAULT_STOREFRONT_BRAND);
   });
   it('loads the Lumen selection from the server before rendering', async () => {
     const loaded = service.load();

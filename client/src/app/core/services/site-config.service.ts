@@ -63,6 +63,9 @@ export class SiteConfigService {
   private readonly defaults: SiteConfig = this.branding.isNoli() ? {
     ...DEFAULT_CONFIG, companyName: 'noli',
     companyDescription: 'Male stvari, veliki osjećaj. Ručno rađeni nakit i mirisne svijeće za tvoje male rituale.'
+  } : this.branding.isNana() ? {
+    ...DEFAULT_CONFIG, companyName: 'Kreativni svijet',
+    companyDescription: '3D štampani predmeti i male stvari za svaki kutak doma.'
   } : DEFAULT_CONFIG;
 
   siteConfig = signal<SiteConfig>({ ...this.defaults });
@@ -77,11 +80,11 @@ export class SiteConfigService {
       next: (settings) => {
         const map = new Map(settings.map(s => [s.key, s.value]));
         this.siteConfig.set({
-          companyName: map.get('CompanyName') || this.defaults.companyName,
-          companyDescription: map.get('CompanyDescription') || this.defaults.companyDescription,
+          companyName: this.storefrontText(map.get('CompanyName')) || this.defaults.companyName,
+          companyDescription: this.storefrontText(map.get('CompanyDescription')) || this.defaults.companyDescription,
           contactEmail: map.get('ContactEmail') ?? '',
-          heroTitle: map.get('HeroTitle') ?? '',
-          heroSubtitle: map.get('HeroSubtitle') ?? '',
+          heroTitle: this.storefrontText(map.get('HeroTitle')),
+          heroSubtitle: this.storefrontText(map.get('HeroSubtitle')),
           socialMediaLinks: this.parseJson(map.get('SocialMediaLinks'), []),
           galleryImages: this.parseJson(map.get('GalleryImages'), []),
           allowedCountries: this.parseJson(map.get('AllowedCountries'), []),
@@ -94,6 +97,10 @@ export class SiteConfigService {
         this.loaded.set(true);
       }
     });
+  }
+
+  private storefrontText(value: string | undefined): string {
+    return this.branding.isNana() ? (value ?? '').replace(/\bNana\b/gi, 'Kreativni svijet') : value ?? '';
   }
 
   updateConfig(partial: Partial<SiteConfig>): void {

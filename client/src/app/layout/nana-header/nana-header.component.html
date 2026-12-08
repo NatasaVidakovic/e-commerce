@@ -4,11 +4,7 @@
     <app-noli-icon [name]="mobileMenuOpen ? 'close' : 'menu'" />
   </button>
   <a routerLink="/" class="brand-home" (click)="closeMobileMenu()" [attr.aria-label]="'NANA.HOME' | translate">
-    @if (themeService.themeConfig().logoUrl) {
-      <img class="custom-logo" [src]="logoSrc()" alt="Nana" />
-    } @else {
-      <app-nana-logo />
-    }
+    <app-nana-logo />
   </a>
   <nav class="desktop-navigation" [attr.aria-label]="'NOLI.NAV' | translate">
     <a routerLink="/shop" routerLinkActive="active">{{ 'NANA.SHOP' | translate }}</a>

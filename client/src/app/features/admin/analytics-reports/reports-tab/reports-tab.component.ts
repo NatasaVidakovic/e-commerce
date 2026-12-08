@@ -862,7 +862,7 @@ ${this.branding.isLumen() ? `
     <div class="brand">
       <div class="brand-icon">♡</div>
       <div>
-        <div class="brand-name">${this.branding.isNana() ? 'Nana' : this.branding.isLumen() ? 'LUMEN' : this.branding.isNoli() ? 'noli' : 'Web Shop'}</div>
+        <div class="brand-name">${this.branding.isNana() ? 'Kreativni svijet' : this.branding.isLumen() ? 'LUMEN' : this.branding.isNoli() ? 'noli' : 'Web Shop'}</div>
         <div class="brand-sub">${esc(this.translate.instant('NAVIGATION.REPORTS'))} (${currentCurrency.code})</div>
       </div>
     </div>

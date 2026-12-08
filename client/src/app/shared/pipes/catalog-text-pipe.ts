@@ -30,6 +30,7 @@ export class CatalogTextPipe implements PipeTransform {
 
   private translate = inject(TranslateService);
   transform(value: string | null | undefined, context?: string): string {
+    if (this.branding.isNana() && value === 'Nana') return 'Kreativni svijet';
     if (value && context === 'option') {
       const key = 'FILTER_OPTIONS.' + value;
       const label = this.translate.instant(key);
