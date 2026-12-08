@@ -44,12 +44,12 @@ export class BrandingService {
       return;
     }
     if (this.isNana()) {
-      this.document.title = 'Kreativni svijet | Predmeti za dom';
+      this.document.title = 'Kreativni svijet';
       const icon = this.document.querySelector<HTMLLinkElement>('link[rel="icon"]');
       if (icon) { icon.href = '/brand/kreativni-svijet/KS_znak.png'; icon.type = 'image/png'; }
-      this.setMeta('name="description"', 'Kreativni svijet. 3D printani predmeti za dom: lampe, vaze, svijećnjaci, ukrasi i stvari s imenom, u bijeloj, roze, bež i maslinastoj boji.');
+      this.setMeta('name="description"', 'Kreativni svijet. Kreativne ideje, male radosti i predmeti za tvoje omiljene hobije.');
       this.setMeta('property="og:title"', this.document.title);
-      this.setMeta('property="og:description"', 'Simple, elegant 3D printed home objects.');
+      this.setMeta('property="og:description"', 'Creative ideas, little joys and a world of hobbies.');
       this.addStylesheet('https://fonts.googleapis.com/css2?family=Delius&family=Nunito+Sans:wght@400;500;600;700&display=swap');
       return;
     }

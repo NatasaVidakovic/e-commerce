@@ -65,7 +65,7 @@ export class SiteConfigService {
     companyDescription: 'Male stvari, veliki osjećaj. Ručno rađeni nakit i mirisne svijeće za tvoje male rituale.'
   } : this.branding.isNana() ? {
     ...DEFAULT_CONFIG, companyName: 'Kreativni svijet',
-    companyDescription: '3D štampani predmeti i male stvari za svaki kutak doma.'
+    companyDescription: 'Kreativne ideje, male radosti i predmeti za tvoje omiljene hobije.'
   } : DEFAULT_CONFIG;
 
   siteConfig = signal<SiteConfig>({ ...this.defaults });
