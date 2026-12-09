@@ -1,6 +1,6 @@
 # Ukras s imenom
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Tamnosmeđi ukras s imenom.
 
 Dizajn: Enfeite de Natal Personalizável com Nome — Pakev
 Izvor: https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name

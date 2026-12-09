@@ -15,7 +15,7 @@ Unose se samo potvrđene mjere. Prečnik magneta i format kompatibilne fotografi
 | Spajalica s mašnom | Širina: 29 mm; Visina: 51 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345) |
 | Spajalica u obliku šolje kafe | Širina: 19 mm; Visina: 61 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380) |
 
-Bez potvrđenih mjera: 48 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
+Bez potvrđenih mjera: 41 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
 
 | Proizvod | Original za provjeru |
 |---|---|
@@ -24,7 +24,6 @@ Bez potvrđenih mjera: 48 proizvoda. Za njih su potrebni originalni STL/3MF fajl
 | Japandi set | [japandi-set](https://makerworld.com/en/models/3496927-japandi-decor-set-small-flower) |
 | Geometrijske saksije | [geometrijska-saksija](https://www.thingiverse.com/thing:4591435) |
 | Okrugla posudica | [okrugla-posudica](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) |
-| Japandi svijećnjaci | [japandi-svijecnjak](https://makerworld.com/en/models/1889152-modern-candleholder-japandi-duo) |
 | Svijećnjaci za tanke svijeće | [svijecnjaci-stapici](https://makerworld.com/en/models/1930558-simple-and-modern-candle-stick) |
 | Rebrasta jelka s LED svjetlom | [rebrasta-jelka](https://makerworld.com/en/models/796415-modern-christmas-tree-lamp) |
 | Spiralna jelka | [spiralna-jelka](https://makerworld.com/en/models/1973719-minimal-spiral-christmas-tree-led-candle-holder) |
@@ -32,7 +31,6 @@ Bez potvrđenih mjera: 48 proizvoda. Za njih su potrebni originalni STL/3MF fajl
 | Čipkasta pahulja | [cipkasta-pahulja](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) |
 | Zvjezdasta pahulja | [zvjezdasta-pahulja](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) |
 | Posudice u obliku lista | [listic-posudice](https://makerworld.com/en/models/1975425-leaf-dishes) |
-| Rebrasta kutija | [rebrasta-kutija](https://makerworld.com/en/models/1895931-jewelry-box) |
 | Rebrasta kutijica | [rebrasta-kutijica](https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design) |
 | Nordijski organizator | [nordijski-organizer](https://makerworld.com/en/models/3109968-nordic-ribbed-multi-organizer) |
 | Kutija za vatu i štapiće | [organizer-vata](https://makerworld.com/en/models/3431613-cotton-swab-pad-organizer) |
@@ -43,17 +41,12 @@ Bez potvrđenih mjera: 48 proizvoda. Za njih su potrebni originalni STL/3MF fajl
 | Stalak za telefon s mačkom | [maca-stalak-telefon](https://makerworld.com/en/models/1689162-cute-kitty-phone-holder-q_craft) |
 | Stalak za telefon s mašnom | [masna-stalak-telefon](https://makerworld.com/en/models/3414540-sweet-bow-phone-stand) |
 | Stalak za tablet | [stalak-tablet](https://makerworld.com/en/models/3516972-modern-tablet-holder) |
-| Spiralni podmetači | [spirala-podmetaci](https://makerworld.com/en/models/663768-intertwining-drink-coaster) |
 | Podmetači u obliku lista monstere | [monstera-podmetaci](https://makerworld.com/en/models/3337911-monstera-leaf-coasters-with-holder) |
-| Podmetači u obliku jelke | [jelka-podmetaci](https://makerworld.com/en/models/3462443-christmas-tree-coaster-set-stackable-storage) |
 | Cvjetni podmetač | [cvjetni-podmetac](https://makerworld.com/en/models/137264-flower-coaster) |
 | Cvjetni straničnici | [cvjetni-stranicnici](https://makerworld.com/en/models/2823261-floral-paperclip-bookmarks-cute-flower-set) |
-| Ukras s imenom | [ukras-s-imenom](https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name) |
 | Lučni držač za salvete | [lucni-salvete](https://makerworld.com/en/models/1941708-arch-napkin-holder) |
-| Držač za salvete u obliku lista monstere | [monstera-salvete](https://makerworld.com/en/models/1995317-monstera-napkin-holder) |
 | Rebrasta kutija za maramice | [kutija-maramice](https://makerworld.com/en/models/2133509-tissue-box-modern-design) |
 | Ovalni pladanj talasaste ivice | [pladanj-ovalni](https://makerworld.com/en/models/3234415-oval-tray-customizable-size) |
-| Rebrasta korpica | [rebrasti-pladanj](https://makerworld.com/en/models/2525763-modern-ribbed-organizer-tray) |
 | Bloom zdjelica | [bloom-zdjelica](https://makerworld.com/en/models/3058613-bloom-bowl) |
 | Svjetleća kugla | [svjetleca-kugla](https://makerworld.com/en/models/2027232-glowing-tealight-balls-cozy-lamp) |
 | Rebrasti svijećnjak za čajnu svijeću | [rebrasti-cajni-svijecnjak](https://makerworld.com/en/models/3532886-minimalist-candle-holder-for-led-candles) |

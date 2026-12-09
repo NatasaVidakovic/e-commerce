@@ -1545,8 +1545,8 @@
     "slug": "japandi-svijecnjak",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
+    "suggested": false,
+    "bestSelling": false,
     "grams": 110.0,
     "hours": 6.0,
     "material": "PLA",
@@ -1595,16 +1595,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "japandi-svijecnjak-cover.jpg",
     "homeOrder": 39,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Vrlo tamnozeleni, gotovo crni svijećnjaci.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "japandi-svijecnjak-1.jpg",
       "japandi-svijecnjak-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 100
   },
   {
     "name": "Svijećnjaci za tanke svijeće",
@@ -2432,7 +2434,7 @@
     "imageCount": 2,
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
+    "bestSelling": false,
     "grams": 327.0,
     "hours": 13.0,
     "material": "PLA",
@@ -2480,16 +2482,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "rebrasta-kutija-cover.jpg",
     "homeOrder": 41,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Vrlo tamnozelena rebrasta kutija.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "rebrasta-kutija-1.jpg",
       "rebrasta-kutija-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 115
   },
   {
     "name": "Kutija s ladicama",
@@ -4204,7 +4208,7 @@
     "slug": "spirala-podmetaci",
     "imageCount": 3,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 150.0,
     "hours": 8.0,
@@ -4254,12 +4258,12 @@
     "imageKind": "edited-photo",
     "primaryImage": "spirala-podmetaci-cover.jpg",
     "homeOrder": 54,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Tamnosivi dijelovi podmetača.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "previousNames": [
       "Spirala podmetači"
     ],
@@ -4267,7 +4271,9 @@
       "spirala-podmetaci-1.jpg",
       "spirala-podmetaci-2.jpg",
       "spirala-podmetaci-3.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 142
   },
   {
     "name": "Podmetači u obliku lista monstere",
@@ -4341,7 +4347,7 @@
     "imageCount": 2,
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
+    "bestSelling": false,
     "grams": 180.0,
     "hours": 10.0,
     "material": "PETG",
@@ -4396,18 +4402,20 @@
     "imageKind": "edited-photo",
     "primaryImage": "jelka-podmetaci-cover.jpg",
     "homeOrder": 32,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Tamnozeleni podmetači u obliku jelke.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "previousNames": [
       "Jelka podmetači"
     ],
     "galleryImages": [
       "jelka-podmetaci-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 144
   },
   {
     "name": "Zen podmetači",
@@ -4929,7 +4937,7 @@
     "slug": "ukras-s-imenom",
     "imageCount": 2,
     "personalizable": true,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 16.0,
     "hours": 1.8,
@@ -4976,13 +4984,15 @@
     "imageKind": "edited-photo",
     "primaryImage": "ukras-s-imenom-cover.jpg",
     "homeOrder": 75,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Tamnosmeđi ukras s imenom.",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true,
-    "galleryImages": []
+    "homeGallery": false,
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 153
   },
   {
     "name": "Držač za olovke s imenom",
@@ -6158,9 +6168,9 @@
     "imageKind": "edited-photo",
     "primaryImage": "monstera-salvete-cover.jpg",
     "homeOrder": 88,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Crni držač za salvete.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
     "homeGallery": false,
@@ -6169,7 +6179,9 @@
     ],
     "galleryImages": [
       "monstera-salvete-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 170
   },
   {
     "name": "Rebrasta kutija za maramice",
@@ -6685,15 +6697,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "rebrasti-pladanj-cover.jpg",
     "homeOrder": 96,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Tamnosmeđa rebrasta korpica.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "rebrasti-pladanj-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 178
   },
   {
     "name": "Bloom zdjelica",

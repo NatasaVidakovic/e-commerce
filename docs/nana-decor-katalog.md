@@ -1,6 +1,6 @@
 # Nana katalog
 
-Ažurirano 09.12.2026. Aktivnih proizvoda: 56. Povučenih zapisa iz prethodne kolekcije: 61.
+Ažurirano 09.12.2026. Aktivnih proizvoda: 49. Povučenih zapisa iz prethodne kolekcije: 68.
 
 Po ispravci vlasnika vraćena je prethodna kolekcija, fotografije i cijene. Povučen je proizvod 158 — Rebrasta klizna kutija. Vlasnik je 27.11.2026. uklonio i figurice bez funkcije (Polarni medvjed, Mali meda, Flusso skulptura, Jelen, Orašar, Meda s kapom, Anđeo svijećnjak); one su arhivirane, ne obrisane. ID-jevi i istorijske reference su sačuvani.
 
@@ -45,7 +45,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Mrežasta zdjela | Povučen | Posudice i pladnjevi | 29 | 107 / 16 | [janberrydesign](https://makerworld.com/en/models/1761983-mesh-bowl-2-0) | Nije preuzet |
 | Okrugla posudica | Aktivan | Posudice i pladnjevi | 15 | 45 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
 | Posudica srce | Povučen | Posudice i pladnjevi | 15 | 50 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
-| Japandi svijećnjaci | Aktivan | Svijećnjaci | 25 | 110 / 6 | [3D2K](https://makerworld.com/en/models/1889152-modern-candleholder-japandi-duo) | Nije preuzet |
+| Japandi svijećnjaci | Povučen | Svijećnjaci | 25 | 110 / 6 | [3D2K](https://makerworld.com/en/models/1889152-modern-candleholder-japandi-duo) | Nije preuzet |
 | Svijećnjaci za tanke svijeće | Aktivan | Svijećnjaci | 22 | 110 / 7 | [MKB_6040](https://makerworld.com/en/models/1930558-simple-and-modern-candle-stick) | Nije preuzet |
 | Rebrasta jelka s LED svjetlom | Aktivan | Lampe | 49 | 70 / 5 | [LucasAbooo](https://makerworld.com/en/models/796415-modern-christmas-tree-lamp) | Nije preuzet |
 | Japandi jelka | Povučen | Novogodišnji ukrasi | 19 | 25 / 2 | [CaneForgeStudio](https://makerworld.com/en/models/3454676-japandi-christmas-tree) | Nije preuzet |
@@ -58,7 +58,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Meda s kapom | Povučen | Novogodišnji ukrasi | 19 | 33 / 3 | [raven.log](https://makerworld.com/en/models/3453401-christmas-teddy-bear) | Nije preuzet |
 | Anđeo svijećnjak | Povučen | Novogodišnji ukrasi | 25 | 65 / 5 | [Eredin](https://makerworld.com/en/models/3351147-angel-tealight-holder-christmas-decoration) | Nije preuzet |
 | Posudice u obliku lista | Aktivan | Posudice i pladnjevi | 19 | 80 / 5 | [Radik48](https://makerworld.com/en/models/1975425-leaf-dishes) | Nije preuzet |
-| Rebrasta kutija | Aktivan | Kutije | 43 | 327 / 13 | [user_3029776006](https://makerworld.com/en/models/1895931-jewelry-box) | Nije preuzet |
+| Rebrasta kutija | Povučen | Kutije | 43 | 327 / 13 | [user_3029776006](https://makerworld.com/en/models/1895931-jewelry-box) | Nije preuzet |
 | Kutija s ladicama | Povučen | Kutije | 71 | 590 / 22 | [drewbot88](https://makerworld.com/en/models/1168960-earring-jewelry-box-with-drawer-organizing-options) | Nije preuzet |
 | Stalak za ogrlice | Povučen | Nakit i kozmetika | 39 | 123 / 7 | [Inari101](https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand) | Nije preuzet |
 | Konus za prstenje | Povučen | Nakit i kozmetika | 9 | 4 / 0.6 | [gary.oldefendt](https://makerworld.com/en/models/2455639-it-s-a-cone) | Nije preuzet |
@@ -84,9 +84,9 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Stalak za telefon s mašnom | Aktivan | Radni sto | 19 | 35 / 2.5 | [ChiFlow](https://makerworld.com/en/models/3414540-sweet-bow-phone-stand) | Nije preuzet |
 | Stalak za tablet | Aktivan | Radni sto | 35 | 66 / 3 | [DiegoPrints85](https://makerworld.com/en/models/3516972-modern-tablet-holder) | Nije preuzet |
 | Futrola za AirPods Pro 2 | Povučen | Radni sto | 15 | 21 / 2.5 | [random3design](https://makerworld.com/en/models/1931388-airpods-pro-2-honeycomb-case) | Nije preuzet |
-| Spiralni podmetači | Aktivan | Podmetači | 29 | 150 / 8 | [squinn](https://makerworld.com/en/models/663768-intertwining-drink-coaster) | Nije preuzet |
+| Spiralni podmetači | Povučen | Podmetači | 29 | 150 / 8 | [squinn](https://makerworld.com/en/models/663768-intertwining-drink-coaster) | Nije preuzet |
 | Podmetači u obliku lista monstere | Aktivan | Podmetači | 35 | 130 / 8 | [Nikyss](https://makerworld.com/en/models/3337911-monstera-leaf-coasters-with-holder) | Nije preuzet |
-| Podmetači u obliku jelke | Aktivan | Podmetači | 35 | 180 / 10 | [L1tjen](https://makerworld.com/en/models/3462443-christmas-tree-coaster-set-stackable-storage) | Nije preuzet |
+| Podmetači u obliku jelke | Povučen | Podmetači | 35 | 180 / 10 | [L1tjen](https://makerworld.com/en/models/3462443-christmas-tree-coaster-set-stackable-storage) | Nije preuzet |
 | Zen podmetači | Povučen | Podmetači | 25 | 100 / 6 | [user_3006526167](https://makerworld.com/en/models/2766283-zen-ring-coaster-japandi-style-stackable) | Nije preuzet |
 | Podmetači s držačem | Povučen | Podmetači | 29 | 130 / 7 | [AVERO685](https://makerworld.com/en/models/3646164-minimalist-coaster-set-with-matching-holder) | Nije preuzet |
 | Cvjetni podmetač | Aktivan | Podmetači | 9 | 22 / 1.5 | [T3DObjects](https://makerworld.com/en/models/137264-flower-coaster) | Nije preuzet |
@@ -95,7 +95,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Slovo s imenom | Povučen | S imenom | 29 | 95 / 5 | [stampa3dAVstudi](https://makerworld.com/en/models/1423975-customizable-parametric-name-letter-model) | Nije preuzet |
 | Ime u pisanim slovima | Povučen | S imenom | 19 | 40 / 3 | [3d.house.pt](https://makerworld.com/en/models/1377642-custom-decorative-names) | Nije preuzet |
 | Ime za policu | Povučen | S imenom | 19 | 45 / 3 | [kikinou](https://makerworld.com/en/models/3148171-customizable-3d-name) | Nije preuzet |
-| Ukras s imenom | Aktivan | Novogodišnji ukrasi | 12 | 16 / 1.8 | [Pakev](https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name) | Nije preuzet |
+| Ukras s imenom | Povučen | Novogodišnji ukrasi | 12 | 16 / 1.8 | [Pakev](https://makerworld.com/en/models/3440763-customizable-christmas-ornament-with-name) | Nije preuzet |
 | Držač za olovke s imenom | Povučen | S imenom | 25 | 100 / 6 | [GreedyDog](https://makerworld.com/en/models/3381601-custom-name-pen-holder-desk-organizer-with-heart) | Nije preuzet |
 | Topper za tortu s imenom | Povučen | S imenom | 12 | 18 / 2 | [OS3D_Official](https://makerworld.com/en/models/2641013-3-line-cake-topper-generator-number-name-text) | Nije preuzet |
 | Ovalna tacna | Povučen | Posudice i pladnjevi | 17 | 85 / 6 | [wilson05](https://www.thingiverse.com/thing:2333962) | Da |
@@ -112,7 +112,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Saksija od užeta | Povučen | Saksije | 22 | 99 / 5.7 | [PrintMa](https://makerworld.com/en/models/1719881-rope-planter) | Nije preuzet |
 | Postolje za biljke | Povučen | Saksije | 35 | 499 / 16.7 | [Fodelec](https://makerworld.com/en/models/2066232-plant-stand) | Nije preuzet |
 | Lučni držač za salvete | Aktivan | Kuhinja i kupatilo | 19 | 110 / 6.3 | [BedriddenDesign](https://makerworld.com/en/models/1941708-arch-napkin-holder) | Nije preuzet |
-| Držač za salvete u obliku lista monstere | Aktivan | Kuhinja i kupatilo | 22 | 67 / 2.9 | [dastoole](https://makerworld.com/en/models/1995317-monstera-napkin-holder) | Nije preuzet |
+| Držač za salvete u obliku lista monstere | Povučen | Kuhinja i kupatilo | 22 | 67 / 2.9 | [dastoole](https://makerworld.com/en/models/1995317-monstera-napkin-holder) | Nije preuzet |
 | Rebrasta kutija za maramice | Aktivan | Kuhinja i kupatilo | 35 | 273 / 9.4 | [objektwrk](https://makerworld.com/en/models/2133509-tissue-box-modern-design) | Nije preuzet |
 | Samoocjedna posudica za sapun | Povučen | Kuhinja i kupatilo | 15 | 36 / 2.6 | [jormy](https://makerworld.com/en/models/1199126-soap-dish-self-draining) | Nije preuzet |
 | Mačka posudica za sapun | Povučen | Kuhinja i kupatilo | 15 | 155 / 3.2 | [szeregowybob](https://makerworld.com/en/models/1937323-purrfect-rest-cat-soap-dish) | Nije preuzet |
@@ -120,7 +120,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Mjehurasti pladanj | Povučen | Posudice i pladnjevi | 19 | 54 / 4.4 | [TheHexArtist](https://makerworld.com/en/models/1924209-minimal-bubble-couch-catch-all-tray) | Nije preuzet |
 | Japandi rebrasti pladanj | Povučen | Posudice i pladnjevi | 25 | 67 / 3.9 | [Dot.Design](https://makerworld.com/en/models/2455048-japandi-ribbed-harmony-tray) | Nije preuzet |
 | Ovalni pladanj talasaste ivice | Aktivan | Posudice i pladnjevi | 22 | 57 / 1.6 | [clube](https://makerworld.com/en/models/3234415-oval-tray-customizable-size) | Nije preuzet |
-| Rebrasta korpica | Aktivan | Nakit i kozmetika | 29 | 310 / 11.4 | [Sipowka](https://makerworld.com/en/models/2525763-modern-ribbed-organizer-tray) | Nije preuzet |
+| Rebrasta korpica | Povučen | Nakit i kozmetika | 29 | 310 / 11.4 | [Sipowka](https://makerworld.com/en/models/2525763-modern-ribbed-organizer-tray) | Nije preuzet |
 | Bloom zdjelica | Aktivan | Posudice i pladnjevi | 15 | 18 / 0.7 | [ByAmia](https://makerworld.com/en/models/3058613-bloom-bowl) | Nije preuzet |
 | Svjetleća kugla | Aktivan | Svijećnjaci | 19 | 188 / 5.4 | [Rayxa](https://makerworld.com/en/models/2027232-glowing-tealight-balls-cozy-lamp) | Nije preuzet |
 | Rebrasti svijećnjak za čajnu svijeću | Aktivan | Svijećnjaci | 9 | 18 / 1 | [Furby_3D](https://makerworld.com/en/models/3532886-minimalist-candle-holder-for-led-candles) | Nije preuzet |
@@ -171,7 +171,7 @@ Svi direktni linkovi za besplatnu štampu, licence i planovi po komadu: [Slatke-
 
 ## Povučeno po odabiru i odobrenom pregledu · 08–09.12.2026.
 
-Povučeno je 48 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
+Povučeno je 55 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
 
 | ID na sajtu | Proizvod |
 |---|---|
@@ -188,7 +188,9 @@ Povučeno je 48 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 96 | Rebrasta zdjela |
 | 97 | Mrežasta zdjela |
 | 99 | Posudica srce |
+| 100 | Japandi svijećnjaci |
 | 104 | Japandi jelka |
+| 115 | Rebrasta kutija |
 | 116 | Kutija s ladicama |
 | 117 | Stalak za ogrlice |
 | 118 | Konus za prstenje |
@@ -200,9 +202,12 @@ Povučeno je 48 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 130 | Instax okvir |
 | 132 | Kumo okvir |
 | 141 | Futrola za AirPods Pro 2 |
+| 142 | Spiralni podmetači |
+| 144 | Podmetači u obliku jelke |
 | 145 | Zen podmetači |
 | 146 | Podmetači s držačem |
 | 149 | Čipkasti straničnik |
+| 153 | Ukras s imenom |
 | 156 | Ovalna tacna |
 | 157 | Mjesečeva posudica |
 | 160 | Rebrasta okrugla posudica |
@@ -213,11 +218,13 @@ Povučeno je 48 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 166 | Zidni držač za reznice |
 | 167 | Saksija od užeta |
 | 168 | Postolje za biljke |
+| 170 | Držač za salvete u obliku lista monstere |
 | 172 | Samoocjedna posudica za sapun |
 | 173 | Mačka posudica za sapun |
 | 174 | Pladanj Aura |
 | 175 | Mjehurasti pladanj |
 | 176 | Japandi rebrasti pladanj |
+| 178 | Rebrasta korpica |
 | 182 | VØID DROP vaza |
 | 183 | Polica s kukicama za ključeve |
 | 184 | Zidni držač za ključeve |
@@ -233,6 +240,12 @@ Dodatnih sedam proizvoda povučeno je nakon odobrenog pregleda slika i složenos
 Povučeno je 22 različitih proizvoda koje je vlasnica označila na slikama. [Odabir](../production/nana/withdrawn-from-screenshots-2026-12-09.json) čuva nazive, lokalne ID-jeve i izvorne oznake proizvoda.
 
 Poslije skripta za tekstove i slike primijeniti [2026-12-09-withdraw-screenshots.sql](../production/nana/sql/2026-12-09-withdraw-screenshots.sql). Javni katalog ne prikazuje ove proizvode; istorija narudžbi i datoteke su sačuvani.
+
+## Crni i tamni proizvodi · 09.12.2026.
+
+Dodatno je povučeno 7 proizvoda u crnoj ili vrlo tamnoj boji na naslovnim fotografijama. [Odabir i razlozi](../production/nana/withdrawn-dark-products-2026-12-09.json).
+
+Poslije prethodnih povlačenja primijeniti [2026-12-09-withdraw-dark-products.sql](../production/nana/sql/2026-12-09-withdraw-dark-products.sql). ID-jevi, datoteke i istorija narudžbi ostaju sačuvani.
 
 ## Jezik i fotografije · 09.12.2026.
 

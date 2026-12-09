@@ -1,6 +1,6 @@
 # Japandi svijećnjaci
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Vrlo tamnozeleni, gotovo crni svijećnjaci.
 
 Dizajn: Modern Candleholder Japandi Duo — 3D2K
 Izvor: https://makerworld.com/en/models/1889152-modern-candleholder-japandi-duo

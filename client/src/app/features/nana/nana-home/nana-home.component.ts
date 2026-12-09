@@ -37,7 +37,7 @@ export class NanaHomeComponent extends HomeComponent {
   readonly packaging = [
     { image: '/brand/nana/products/decor/mini-vaza-magnet-cover.jpg', alt: 'NANA.STORY_KITCHEN_ALT' },
     { image: '/brand/nana/story/story-detail.jpg', alt: 'NANA.STORY_DETAIL_ALT' },
-    { image: '/brand/nana/story/story-simple.jpg', alt: 'NANA.STORY_SIMPLE_ALT' },
+    { image: '/brand/nana/products/decor/svijecnjaci-stapici-cover.jpg', alt: 'NANA.STORY_SIMPLE_ALT' },
   ];
 
   readonly benefits = [

@@ -416,9 +416,9 @@
     "imageCount": 2,
     "primaryImage": "japandi-svijecnjak-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -673,8 +673,8 @@
     "primaryImage": "rebrasta-kutija-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -1196,9 +1196,9 @@
     "imageCount": 3,
     "primaryImage": "spirala-podmetaci-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [
       "Spirala podmetači"
@@ -1242,8 +1242,8 @@
     "primaryImage": "jelka-podmetaci-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [
       "Jelka podmetači"
@@ -1416,9 +1416,9 @@
     "imageCount": 2,
     "primaryImage": "ukras-s-imenom-cover.jpg",
     "personalizable": true,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -1738,7 +1738,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [
       "Monstera držač za salvete"
@@ -1897,7 +1897,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [],
     "galleryImages": [

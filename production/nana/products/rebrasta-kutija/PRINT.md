@@ -1,6 +1,6 @@
 # Rebrasta kutija
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Vrlo tamnozelena rebrasta kutija.
 
 Dizajn: Jewelry Box — user_3029776006
 Izvor: https://makerworld.com/en/models/1895931-jewelry-box

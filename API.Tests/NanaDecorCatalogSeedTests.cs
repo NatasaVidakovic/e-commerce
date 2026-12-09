@@ -22,8 +22,8 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
 
         var products = await context.Products.Include(p => p.Images).Include(p => p.ProductType).ToListAsync();
-        Assert.Equal(56, products.Count);
-        Assert.Equal(56, products.Select(p => p.Name).Distinct().Count());
+        Assert.Equal(49, products.Count);
+        Assert.Equal(49, products.Select(p => p.Name).Distinct().Count());
         Assert.DoesNotContain(products, p => p.Name == "Rebrasta klizna kutija");
         Assert.DoesNotContain(products, p => p.Name is "Orašar" or "Polarni medvjed" or "Flusso skulptura" or "Jelen");
         Assert.Contains(products, p => p.Name == "Mini vaza s magnetom" && p.ProductType.Name == "Vaze");
@@ -35,7 +35,7 @@ public class NanaDecorCatalogSeedTests
             Assert.Equal(p.PictureUrl, p.Images.Single(i => i.IsPrimary).Url);
             Assert.Equal(["white", "pink", "beige", "olive"], p.GetColorOptions());
         });
-        Assert.Equal(1, products.Count(p => p.IsPersonalizable));
+        Assert.Equal(0, products.Count(p => p.IsPersonalizable));
     }
 
     [Fact]
@@ -56,7 +56,7 @@ public class NanaDecorCatalogSeedTests
         Assert.Equal(1, await context.ProductTypes.CountAsync(t => t.Name == "Lampe"));
         var existing = await context.Products.SingleAsync(p => p.Name == "Cumulis lampa");
         Assert.Equal("Postojeći opis", existing.Description);
-        Assert.Equal(56, await context.Products.CountAsync());
+        Assert.Equal(49, await context.Products.CountAsync());
     }
 
     [Fact]
@@ -85,7 +85,7 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
         await NanaDecorCatalogSeed.SeedAsync(context);
 
-        Assert.Equal(56, await context.Products.CountAsync(p => p.Brand == "Nana"));
+        Assert.Equal(49, await context.Products.CountAsync(p => p.Brand == "Nana"));
         Assert.Equal(NanaDecorCatalogSeed.ArchivedBrand, (await context.Products.FindAsync(rejectedId))!.Brand);
         Assert.Equal(0, rejected.QuantityInStock);
         Assert.False(rejected.IsSuggested);
@@ -150,6 +150,13 @@ public class NanaDecorCatalogSeedTests
     [InlineData("Rebrasta okrugla posudica", "rebrasta-okrugla-posudica-cover.jpg")]
     [InlineData("Japandi jelka", "japandi-jelka-1.jpg")]
     [InlineData("Kutija s uzorkom", "kutija-uzorak-cover.jpg")]
+    [InlineData("Japandi svijećnjaci", "japandi-svijecnjak-cover.jpg")]
+    [InlineData("Rebrasta kutija", "rebrasta-kutija-cover.jpg")]
+    [InlineData("Spiralni podmetači", "spirala-podmetaci-cover.jpg")]
+    [InlineData("Podmetači u obliku jelke", "jelka-podmetaci-cover.jpg")]
+    [InlineData("Ukras s imenom", "ukras-s-imenom-cover.jpg")]
+    [InlineData("Držač za salvete u obliku lista monstere", "monstera-salvete-cover.jpg")]
+    [InlineData("Rebrasta korpica", "rebrasti-pladanj-cover.jpg")]
     public async Task Seed_keeps_only_the_owner_rejected_product_withdrawn(string name, string image)
     {
         await using var context = CreateContext();
@@ -167,7 +174,7 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
         await NanaDecorCatalogSeed.SeedAsync(context);
 
-        Assert.Equal(57, await context.Products.CountAsync());
+        Assert.Equal(50, await context.Products.CountAsync());
         Assert.Equal(id, product.Id);
         Assert.Equal(Product.ArchivedBrand, product.Brand);
         Assert.Equal(0, product.QuantityInStock);
@@ -199,7 +206,7 @@ public class NanaDecorCatalogSeedTests
         await context.SaveChangesAsync();
         await NanaDecorCatalogSeed.SeedAsync(context);
         Assert.Equal(5, product.QuantityInStock);
-        Assert.Equal(56, await context.Products.CountAsync());
+        Assert.Equal(49, await context.Products.CountAsync());
     }
 
     [Theory]
@@ -247,7 +254,7 @@ public class NanaDecorCatalogSeedTests
         Assert.Equal(id, product.Id);
         Assert.Equal("Rebrasti organizator za četkice", product.Name);
         Assert.Equal(7, product.QuantityInStock);
-        Assert.Equal(56, await context.Products.CountAsync());
+        Assert.Equal(49, await context.Products.CountAsync());
     }
 
     [Fact]

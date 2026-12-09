@@ -1,6 +1,6 @@
 # Spiralni podmetači
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Tamnosivi dijelovi podmetača.
 
 Dizajn: Intertwining Drink Coaster — squinn
 Izvor: https://makerworld.com/en/models/663768-intertwining-drink-coaster

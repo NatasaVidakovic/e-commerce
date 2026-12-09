@@ -1,6 +1,6 @@
 # Rebrasta korpica
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Tamnosmeđa rebrasta korpica.
 
 Dizajn: Modern Ribbed Organizer Tray — Sipowka
 Izvor: https://makerworld.com/en/models/2525763-modern-ribbed-organizer-tray

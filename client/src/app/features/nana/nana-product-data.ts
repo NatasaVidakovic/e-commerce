@@ -135,16 +135,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Japandi svijećnjaci": {
-    "originalDesign": "Modern Candleholder Japandi Duo",
-    "designer": "3D2K",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 39,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
   "Svijećnjaci za tanke svijeće": {
     "originalDesign": "Simple and modern candle stick",
     "designer": "MKB_6040",
@@ -212,16 +202,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 51,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Rebrasta kutija": {
-    "originalDesign": "Jewelry Box",
-    "designer": "user_3029776006",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 41,
     "homeSize": "medium",
     "homeGallery": true
   },
@@ -353,16 +333,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Spiralni podmetači": {
-    "originalDesign": "Intertwining Drink Coaster",
-    "designer": "squinn",
-    "license": "CC BY-SA (prodaja dozvoljena uz navođenje autora)",
-    "material": "PETG",
-    "imageKind": "edited-photo",
-    "homeOrder": 54,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
   "Podmetači u obliku lista monstere": {
     "originalDesign": "Monstera Leaf Coasters with Holder",
     "designer": "Nikyss",
@@ -370,16 +340,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PETG",
     "imageKind": "edited-photo",
     "homeOrder": 55,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Podmetači u obliku jelke": {
-    "originalDesign": "Christmas Tree Coaster Set – Stackable Storage",
-    "designer": "L1tjen",
-    "license": "Standard Digital File (lično)",
-    "material": "PETG",
-    "imageKind": "edited-photo",
-    "homeOrder": 32,
     "homeSize": "medium",
     "homeGallery": true
   },
@@ -402,16 +362,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeOrder": 79,
     "homeSize": "small",
     "homeGallery": false
-  },
-  "Ukras s imenom": {
-    "originalDesign": "Enfeite de Natal Personalizável com Nome",
-    "designer": "Pakev",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 75,
-    "homeSize": "small",
-    "homeGallery": true
   },
   "Rebrasta kvadratna posudica": {
     "originalDesign": "Ultimate Stackable Ribbed Organizer Bowl (Square Edition - V2) | Interlocking & No-Slip",
@@ -479,16 +429,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Držač za salvete u obliku lista monstere": {
-    "originalDesign": "Monstera Napkin Holder",
-    "designer": "dastoole",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 88,
-    "homeSize": "medium",
-    "homeGallery": false
-  },
   "Rebrasta kutija za maramice": {
     "originalDesign": "Tissue Box – Modern Design",
     "designer": "objektwrk",
@@ -506,16 +446,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 95,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Rebrasta korpica": {
-    "originalDesign": "Modern Ribbed Organizer Tray",
-    "designer": "Sipowka",
-    "license": "MakerWorld Exclusive (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 96,
     "homeSize": "medium",
     "homeGallery": true
   },

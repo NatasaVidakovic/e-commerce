@@ -1,6 +1,6 @@
 # Držač za salvete u obliku lista monstere
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Crni držač za salvete.
 
 Dizajn: Monstera Napkin Holder — dastoole
 Izvor: https://makerworld.com/en/models/1995317-monstera-napkin-holder
