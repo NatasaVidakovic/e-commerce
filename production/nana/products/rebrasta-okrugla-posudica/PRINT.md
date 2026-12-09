@@ -1,6 +1,6 @@
 # Rebrasta okrugla posudica
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Ultimate Stackable Ribbed Organizer Bowl (Round Edition - V1) | Interlocking & No-Slip — ahmetutkuozkan
 Izvor: https://www.thingiverse.com/thing:7333543
@@ -24,3 +24,11 @@ Izvorne napomene autora:
 
 Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
+
+## Potvrđene dimenzije pri 100% veličine
+
+- Spoljašnji prečnik: 101.92 mm.
+- Visina: 31.9 mm.
+
+Provjera: mesh-bounds, 2026-12-08.
+Izvor mjera: https://www.thingiverse.com/thing:7333543

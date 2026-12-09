@@ -1,0 +1,450 @@
+{
+  "home": [
+    {
+      "broken": 0,
+      "button": [
+        {
+          "height": 44,
+          "opacity": "1"
+        }
+      ],
+      "overflow": 0,
+      "titleFont": "Delius, \"Trebuchet MS\", sans-serif",
+      "width": 320
+    },
+    {
+      "broken": 0,
+      "button": [
+        {
+          "height": 44,
+          "opacity": "1"
+        }
+      ],
+      "overflow": 0,
+      "titleFont": "Delius, \"Trebuchet MS\", sans-serif",
+      "width": 360
+    },
+    {
+      "broken": 0,
+      "button": [
+        {
+          "height": 44,
+          "opacity": "1"
+        }
+      ],
+      "overflow": 0,
+      "titleFont": "Delius, \"Trebuchet MS\", sans-serif",
+      "width": 390
+    },
+    {
+      "broken": 0,
+      "button": [
+        {
+          "height": 40,
+          "opacity": "0.0289602"
+        }
+      ],
+      "overflow": 0,
+      "titleFont": "Delius, \"Trebuchet MS\", sans-serif",
+      "width": 768
+    },
+    {
+      "broken": 0,
+      "button": [
+        {
+          "height": 40,
+          "opacity": "0"
+        }
+      ],
+      "overflow": 0,
+      "titleFont": "Delius, \"Trebuchet MS\", sans-serif",
+      "width": 1024
+    },
+    {
+      "broken": 0,
+      "button": [
+        {
+          "height": 40,
+          "opacity": "0"
+        }
+      ],
+      "overflow": 0,
+      "titleFont": "Delius, \"Trebuchet MS\", sans-serif",
+      "width": 1440
+    },
+    {
+      "broken": 0,
+      "button": [
+        {
+          "height": 40,
+          "opacity": "0"
+        }
+      ],
+      "overflow": 0,
+      "titleFont": "Delius, \"Trebuchet MS\", sans-serif",
+      "width": 1920
+    }
+  ],
+  "shop": [
+    {
+      "broken": 0,
+      "cards": 20,
+      "cutLabels": 0,
+      "minCartHeight": 44,
+      "overflow": 0,
+      "overlap": 0,
+      "width": 320
+    },
+    {
+      "broken": 0,
+      "cards": 20,
+      "cutLabels": 0,
+      "minCartHeight": 44,
+      "overflow": 0,
+      "overlap": 0,
+      "width": 360
+    },
+    {
+      "broken": 0,
+      "cards": 20,
+      "cutLabels": 0,
+      "minCartHeight": 44,
+      "overflow": 0,
+      "overlap": 0,
+      "width": 390
+    },
+    {
+      "broken": 0,
+      "cards": 20,
+      "cutLabels": 0,
+      "minCartHeight": 44,
+      "overflow": 0,
+      "overlap": 0,
+      "width": 768
+    },
+    {
+      "broken": 0,
+      "cards": 20,
+      "cutLabels": 0,
+      "minCartHeight": 36,
+      "overflow": 0,
+      "overlap": 0,
+      "width": 1024
+    },
+    {
+      "broken": 0,
+      "cards": 20,
+      "cutLabels": 0,
+      "minCartHeight": 36,
+      "overflow": 0,
+      "overlap": 0,
+      "width": 1440
+    },
+    {
+      "broken": 0,
+      "cards": 20,
+      "cutLabels": 0,
+      "minCartHeight": 36,
+      "overflow": 0,
+      "overlap": 0,
+      "width": 1920
+    }
+  ],
+  "details": [
+    {
+      "broken": [],
+      "button": [],
+      "cutMeasures": [],
+      "font": "Delius, \"Trebuchet MS\", sans-serif",
+      "overflow": 0,
+      "width": 320
+    },
+    {
+      "broken": [],
+      "button": [],
+      "cutMeasures": [],
+      "font": "Delius, \"Trebuchet MS\", sans-serif",
+      "overflow": 0,
+      "width": 360
+    },
+    {
+      "broken": [],
+      "button": [],
+      "cutMeasures": [],
+      "font": "Delius, \"Trebuchet MS\", sans-serif",
+      "overflow": 0,
+      "width": 390
+    },
+    {
+      "broken": [],
+      "button": [],
+      "cutMeasures": [],
+      "font": "Delius, \"Trebuchet MS\", sans-serif",
+      "overflow": 0,
+      "width": 768
+    },
+    {
+      "broken": [],
+      "button": [],
+      "cutMeasures": [],
+      "font": "Delius, \"Trebuchet MS\", sans-serif",
+      "overflow": 0,
+      "width": 1024
+    },
+    {
+      "broken": [],
+      "button": [],
+      "cutMeasures": [],
+      "font": "Delius, \"Trebuchet MS\", sans-serif",
+      "overflow": 0,
+      "width": 1440
+    },
+    {
+      "broken": [],
+      "button": [],
+      "cutMeasures": [],
+      "font": "Delius, \"Trebuchet MS\", sans-serif",
+      "overflow": 0,
+      "width": 1920
+    }
+  ],
+  "actions": [
+    {
+      "button": [
+        {
+          "clipped": false,
+          "height": 48,
+          "right": 244,
+          "withinViewport": true,
+          "x": 136
+        }
+      ],
+      "dimRows": 2,
+      "width": 320
+    },
+    {
+      "button": [
+        {
+          "clipped": false,
+          "height": 48,
+          "right": 284,
+          "withinViewport": true,
+          "x": 152
+        }
+      ],
+      "dimRows": 2,
+      "width": 360
+    },
+    {
+      "button": [
+        {
+          "clipped": false,
+          "height": 48,
+          "right": 314.40000915527344,
+          "withinViewport": true,
+          "x": 152
+        }
+      ],
+      "dimRows": 2,
+      "width": 390
+    },
+    {
+      "button": [
+        {
+          "clipped": false,
+          "height": 48,
+          "right": 704.8624877929688,
+          "withinViewport": true,
+          "x": 564.8624877929688
+        }
+      ],
+      "dimRows": 2,
+      "width": 768
+    },
+    {
+      "button": [
+        {
+          "clipped": false,
+          "height": 48,
+          "right": 916.7875366210938,
+          "withinViewport": true,
+          "x": 709.1625366210938
+        }
+      ],
+      "dimRows": 2,
+      "width": 1024
+    },
+    {
+      "button": [
+        {
+          "clipped": false,
+          "height": 48,
+          "right": 1304.000030517578,
+          "withinViewport": true,
+          "x": 942.9000244140624
+        }
+      ],
+      "dimRows": 2,
+      "width": 1440
+    },
+    {
+      "button": [
+        {
+          "clipped": false,
+          "height": 48,
+          "right": 1544.0000610351562,
+          "withinViewport": true,
+          "x": 1190.175048828125
+        }
+      ],
+      "dimRows": 2,
+      "width": 1920
+    }
+  ],
+  "about": [
+    {
+      "broken": [],
+      "overflow": 0,
+      "pack": "03SpakujemoSpakujemo ga u kutiju.",
+      "stepOverlaps": 0,
+      "width": 320
+    },
+    {
+      "broken": [],
+      "overflow": 0,
+      "pack": "03SpakujemoSpakujemo ga u kutiju.",
+      "stepOverlaps": 0,
+      "width": 360
+    },
+    {
+      "broken": [],
+      "overflow": 0,
+      "pack": "03SpakujemoSpakujemo ga u kutiju.",
+      "stepOverlaps": 0,
+      "width": 390
+    },
+    {
+      "broken": [],
+      "overflow": 0,
+      "pack": "03SpakujemoSpakujemo ga u kutiju.",
+      "stepOverlaps": 0,
+      "width": 768
+    },
+    {
+      "broken": [],
+      "overflow": 0,
+      "pack": "03SpakujemoSpakujemo ga u kutiju.",
+      "stepOverlaps": 0,
+      "width": 1024
+    },
+    {
+      "broken": [],
+      "overflow": 0,
+      "pack": "03SpakujemoSpakujemo ga u kutiju.",
+      "stepOverlaps": 0,
+      "width": 1440
+    },
+    {
+      "broken": [],
+      "overflow": 0,
+      "pack": "03SpakujemoSpakujemo ga u kutiju.",
+      "stepOverlaps": 0,
+      "width": 1920
+    }
+  ],
+  "emptyCart": [
+    {
+      "button": 40,
+      "empty": "Korpa je prazna.",
+      "overflow": 0,
+      "width": 320
+    },
+    {
+      "button": 40,
+      "empty": "Korpa je prazna.",
+      "overflow": 0,
+      "width": 360
+    },
+    {
+      "button": 40,
+      "empty": "Korpa je prazna.",
+      "overflow": 0,
+      "width": 390
+    },
+    {
+      "button": 40,
+      "empty": "Korpa je prazna.",
+      "overflow": 0,
+      "width": 768
+    },
+    {
+      "button": 40,
+      "empty": "Korpa je prazna.",
+      "overflow": 0,
+      "width": 1024
+    },
+    {
+      "button": 40,
+      "empty": "Korpa je prazna.",
+      "overflow": 0,
+      "width": 1440
+    },
+    {
+      "button": 40,
+      "empty": "Korpa je prazna.",
+      "overflow": 0,
+      "width": 1920
+    }
+  ],
+  "personalization": [
+    {
+      "buttonEnabled": true,
+      "cutLabels": 0,
+      "fieldWidth": 280,
+      "overflow": 0,
+      "width": 320
+    },
+    {
+      "buttonEnabled": true,
+      "cutLabels": 0,
+      "fieldWidth": 320,
+      "overflow": 0,
+      "width": 360
+    },
+    {
+      "buttonEnabled": true,
+      "cutLabels": 0,
+      "fieldWidth": 350.3999938964844,
+      "overflow": 0,
+      "width": 390
+    },
+    {
+      "buttonEnabled": true,
+      "cutLabels": 0,
+      "fieldWidth": 296.7375183105469,
+      "overflow": 0,
+      "width": 768
+    },
+    {
+      "buttonEnabled": true,
+      "cutLabels": 0,
+      "fieldWidth": 360,
+      "overflow": 0,
+      "width": 1024
+    },
+    {
+      "buttonEnabled": true,
+      "cutLabels": 0,
+      "fieldWidth": 360,
+      "overflow": 0,
+      "width": 1440
+    },
+    {
+      "buttonEnabled": true,
+      "cutLabels": 0,
+      "fieldWidth": 360,
+      "overflow": 0,
+      "width": 1920
+    }
+  ]
+}

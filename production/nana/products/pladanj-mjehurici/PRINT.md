@@ -1,6 +1,6 @@
 # Mjehurasti pladanj
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/175
 
 Dizajn: Minimal Bubble Couch Catch-All Tray — TheHexArtist
 Izvor: https://makerworld.com/en/models/1924209-minimal-bubble-couch-catch-all-tray

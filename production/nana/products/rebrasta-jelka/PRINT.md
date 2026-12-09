@@ -1,4 +1,4 @@
-# Rebrasta jelka lampa
+# Rebrasta jelka s LED svjetlom
 
 Status u prodavnici: aktivan
 

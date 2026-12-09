@@ -1,6 +1,6 @@
 # Konus za prstenje
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/118
 
 Dizajn: It's a Cone — gary.oldefendt
 Izvor: https://makerworld.com/en/models/2455639-it-s-a-cone

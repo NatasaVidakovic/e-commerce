@@ -4,18 +4,20 @@ import { BehaviorSubject, of } from 'rxjs';
 import { catchError } from 'rxjs/operators';
 import { Currency } from '../../shared/models/currency';
 import { environment } from '../../../environments/environment';
+import { TranslateService } from '@ngx-translate/core';
 
 @Injectable({
   providedIn: 'root'
 })
 export class CurrencyService {
   private http = inject(HttpClient);
+  private translate = inject(TranslateService);
   private baseUrl = environment.baseUrl;
 
   private defaultCurrency: Currency = {
     code: 'BAM',
     symbol: 'KM',
-    name: 'Konvertibilna Marka',
+    name: 'Konvertibilna marka',
     decimalPlaces: 2,
     symbolPosition: 'after',
     spaceBetween: true
@@ -76,13 +78,21 @@ export class CurrencyService {
 
   public formatCurrency(value: number, currency?: Currency): string {
     const curr = currency || this.getCurrentCurrency();
-    const formattedValue = value.toFixed(curr.decimalPlaces);
+    const formattedValue = new Intl.NumberFormat(this.getFormattingLocale(), {
+      minimumFractionDigits: curr.decimalPlaces,
+      maximumFractionDigits: curr.decimalPlaces,
+    }).format(value);
+    const separator = curr.spaceBetween ? ' ' : '';
     
     if (curr.symbolPosition === 'before') {
-      return `${curr.symbol} ${formattedValue}`;
+      return `${curr.symbol}${separator}${formattedValue}`;
     } else {
-      return `${formattedValue} ${curr.symbol}`;
+      return `${formattedValue}${separator}${curr.symbol}`;
     }
+  }
+
+  public getFormattingLocale(): string {
+    return this.translate.currentLang === 'en' ? 'en-GB' : 'sr-Latn-BA';
   }
 
   public getCurrencySymbol(): string {
@@ -100,7 +110,7 @@ export class CurrencyService {
 
   // Predefined currencies for easy selection
   public getAvailableCurrencies(): Currency[] {
-    return [
+    const currencies: Currency[] = [
       {
         code: 'BAM',
         symbol: 'KM',
@@ -142,5 +152,11 @@ export class CurrencyService {
         spaceBetween: true
       }
     ];
+    if (this.translate.currentLang === 'en') return currencies;
+    const names: Record<string, string> = {
+      BAM: 'Konvertibilna marka', USD: 'Američki dolar', EUR: 'Evro',
+      GBP: 'Britanska funta', RSD: 'Srpski dinar',
+    };
+    return currencies.map(currency => ({ ...currency, name: names[currency.code] || currency.name }));
   }
 }

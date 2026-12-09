@@ -1,6 +1,6 @@
 # Zidna saksija s pliticom
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/162
 
 Dizajn: Wall Mounted Plant Pot with Removable Drip Tray — nordicreativa
 Izvor: https://makerworld.com/en/models/1690677-wall-mounted-plant-pot-with-removable-drip-tray

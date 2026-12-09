@@ -623,7 +623,7 @@ html[data-brand="nana"] {
   app-product-item .product-card img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 0 !important;
     mix-blend-mode: multiply;
     transition: transform 0.9s var(--nana-ease-out);
@@ -754,6 +754,35 @@ html[data-brand="nana"] {
     color: var(--color-text-secondary);
     white-space: pre-line;
   }
+  .nana-product-dimensions {
+    padding-block: 16px;
+    border-block: 1px solid var(--nana-soft-strong);
+    h2 {
+      margin: 0 0 8px;
+      font: 600 var(--nana-text-callout)/1.4 var(--font-body);
+    }
+    p {
+      margin: 8px 0 0;
+      font-size: var(--nana-text-footnote);
+      line-height: 1.5;
+      color: var(--color-text-secondary);
+    }
+    dl {
+      display: grid;
+      gap: 8px;
+      margin: 12px 0 0;
+    }
+    dl > div {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px;
+      align-items: baseline;
+      font-size: var(--nana-text-subhead);
+      line-height: 1.4;
+    }
+    dt { overflow-wrap: anywhere; }
+    dd { margin: 0; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  }
   :is(.gallery-main, .gallery-thumb, .pd-suggested-img-wrap) {
     border: 0 !important;
     border-radius: var(--nana-radius-lg) !important;
@@ -761,6 +790,7 @@ html[data-brand="nana"] {
     background: var(--nana-card) !important;
   }
   :is(.gallery-main-img, .pd-suggested-img) {
+    object-fit: contain;
     mix-blend-mode: multiply;
   }
   :is(.pd-stars, .pd-rating-value, .pd-review-count, .pd-status-icon, .pd-features, .pd-suggested-meta, .pd-buy-now-btn) {
@@ -1185,6 +1215,10 @@ html[data-brand="nana"] {
 
   @media (max-width: 1023px) {
     --nana-header-height: 56px;
+    app-product-item .product-card .add-to-cart-btn {
+      min-height: 44px !important;
+      height: 44px;
+    }
   }
   @media (max-width: 767px) {
     app-product-item .product-card .add-to-cart-btn {

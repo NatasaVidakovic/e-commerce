@@ -1,5 +1,6 @@
 import { BrandingService } from '../../../core/services/branding.service';
 import { NANA_PRODUCT_DATA } from '../../nana/nana-product-data';
+import { ProductPrintModelComponent } from '../../../shared/components/product-print-model/product-print-model.component';
 import { CatalogTextPipe } from '../../../shared/pipes/catalog-text-pipe';
 import { Component, inject, OnInit, OnDestroy, HostListener, signal } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
@@ -15,7 +16,7 @@ import { MatIcon } from '@angular/material/icon';
 import { CartService } from '../../../core/services/cart.service';
 import { AccountService } from '../../../core/services/account.service';
 import { ProductReviewsComponent } from '../product-reviews/product-reviews';
-import { TranslateModule } from '@ngx-translate/core';
+import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { SnackbarService } from '../../../core/services/snackbar.service';
 import { FavouritesService } from '../../../core/services/favourites.service';
 import { CurrencyPipe } from '../../../shared/pipes/currency.pipe';
@@ -26,6 +27,7 @@ import { NoliReactionService } from '../../../core/services/noli-reaction.servic
   selector: 'app-product-details',
   imports: [CatalogTextPipe,
     NoliIconComponent,
+    ProductPrintModelComponent,
     MatIcon,
     CurrencyPipe,
     CommonModule,
@@ -38,6 +40,7 @@ import { NoliReactionService } from '../../../core/services/noli-reaction.servic
 })
 export class ProductDetailsComponent implements OnInit, OnDestroy {
   readonly branding = inject(BrandingService);
+  private readonly translate = inject(TranslateService);
   private destroy$ = new Subject<void>();
   private shopService = inject(ShopService);
   private cartService = inject(CartService);
@@ -52,6 +55,11 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
   get nanaProductData() {
     return this.branding.isNana() && this.product?.brand === 'Nana'
       ? NANA_PRODUCT_DATA[this.product.name] : undefined;
+  }
+  formatDimension(millimetres: number): string {
+    return millimetres.toLocaleString(this.translate.currentLang === 'en' ? 'en-GB' : 'sr-Latn', {
+      maximumFractionDigits: 2,
+    });
   }
   quantityInCart = 0;
   quantity = 1;
@@ -193,6 +201,7 @@ export class ProductDetailsComponent implements OnInit, OnDestroy {
       error: error => { console.error('Failed to load product:', error); this.snackbar.errorFrom(error, 'ERROR_MESSAGES.FAILED_LOAD_PRODUCT'); }
     });
   }
+
 
   loadSuggestedProducts(product: Product) {
     const request: BaseDataViewModelRequest = {

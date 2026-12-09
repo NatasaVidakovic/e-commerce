@@ -1,6 +1,6 @@
 # Japandi zidna vaza
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/164
 
 Dizajn: Japandi Vase for an Acoustic Wall — zidri
 Izvor: https://makerworld.com/en/models/2068891-japandi-vase-for-an-acoustic-wall

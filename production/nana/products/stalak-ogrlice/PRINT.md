@@ -1,6 +1,6 @@
 # Stalak za ogrlice
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/117
 
 Dizajn: Jewelry Organizer – Necklace, Earring & Ring Stand — Inari101
 Izvor: https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand

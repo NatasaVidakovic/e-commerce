@@ -1,4 +1,4 @@
-# Listić posudice
+# Posudice u obliku lista
 
 Status u prodavnici: aktivan
 

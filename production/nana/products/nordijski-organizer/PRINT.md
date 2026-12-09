@@ -1,6 +1,6 @@
-# Nordijski organizer
+# Nordijski organizator
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Sličan rebrasti organizator za četkice i kozmetiku. Zadržan je jednostavniji pravougaoni model s manjom procijenjenom potrošnjom materijala.
 
 Dizajn: Nordic ribbed multi-organizer — vale426
 Izvor: https://makerworld.com/en/models/3109968-nordic-ribbed-multi-organizer

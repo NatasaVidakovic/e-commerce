@@ -1,6 +1,6 @@
 # Zidna kuka
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Pregled slika: na svim raspoloživim fotografijama kuka je uglavnom zaklonjena odjećom; nema jasnog prikaza proizvoda.
 
 Dizajn: Wall Hook | Coat Hanger | Towel Rack — yekta
 Izvor: https://makerworld.com/en/models/2124904-wall-hook-coat-hanger-towel-rack

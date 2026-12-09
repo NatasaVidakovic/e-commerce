@@ -1,4 +1,4 @@
-# Monstera podmetači
+# Podmetači u obliku lista monstere
 
 Status u prodavnici: aktivan
 

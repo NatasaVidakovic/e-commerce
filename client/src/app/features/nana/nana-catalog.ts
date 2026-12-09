@@ -1,4 +1,4 @@
-import { map, Observable } from 'rxjs';
+import { EMPTY, expand, map, Observable, reduce } from 'rxjs';
 import { ShopService } from '../../core/services/shop.service';
 import { FilterViewModel } from '../../shared/models/dynamic-filtering';
 import { Product } from '../../shared/models/product';
@@ -26,17 +26,24 @@ export const nanaCategoryRank = (category: string | undefined): number => {
 };
 
 /** Products, types and brands that the Nana storefront shows. */
-export function loadNanaCatalog(shop: ShopService, pageSize = 200): Observable<{ products: Product[]; types: string[]; brands: string[] }> {
-  return shop.filterProducts({
-    currentPage: 1, pageSize, column: 'Id', accessor: '', ascending: true, descending: false,
+export function loadNanaCatalog(shop: ShopService, pageSize = 100): Observable<{ products: Product[]; types: string[]; brands: string[] }> {
+  const request = {
+    currentPage: 1, pageSize: Math.min(pageSize, 100), column: 'Id', accessor: '', ascending: true, descending: false,
     filters: NANA_CATALOG_FILTERS,
-  }).pipe(map(response => {
-    const products = response.data.filter(isNanaPiece);
-    const distinct = (values: (string | undefined)[]) => [...new Set(values.filter((v): v is string => !!v))].sort((a, b) => a.localeCompare(b));
-    return {
-      products,
-      types: distinct(products.map(p => p.productType?.name || p.type)),
-      brands: distinct(products.map(p => p.brand)),
-    };
-  }));
+  };
+  // The API caps pages at 100; the home gallery and its categories need every page.
+  return shop.filterProducts(request).pipe(
+    expand(response => response.currentPage < response.pageCount && response.data.length > 0
+      ? shop.filterProducts({ ...request, currentPage: response.currentPage + 1, pageSize: response.pageSize })
+      : EMPTY),
+    reduce((products, response) => products.concat(response.data), [] as Product[]),
+    map(allProducts => {
+      const products = allProducts.filter(isNanaPiece);
+      const distinct = (values: (string | undefined)[]) => [...new Set(values.filter((v): v is string => !!v))].sort((a, b) => a.localeCompare(b));
+      return {
+        products,
+        types: distinct(products.map(p => p.productType?.name || p.type)),
+        brands: distinct(products.map(p => p.brand)),
+      };
+    }));
 }

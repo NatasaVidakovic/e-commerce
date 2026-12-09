@@ -1,6 +1,6 @@
 # Kutija s uzorkom
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Storage Box — Marcove
 Izvor: https://makerworld.com/en/models/1094730-storage-box

@@ -1,6 +1,6 @@
 # Rebrasta zdjela
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Po zahtjevu vlasnika za pregled kvaliteta i složenosti: Originalni spoljašnji prečnik 250 mm prelazi ploču 220 × 220 mm pri potvrđenoj veličini 100%.
 
 Dizajn: A Modern Bowl For Various Things — 3dagon
 Izvor: https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things
@@ -25,3 +25,11 @@ Izvorne napomene autora:
 
 Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
+
+## Potvrđene dimenzije pri 100% veličine
+
+- Spoljašnji prečnik: 250 mm.
+- Visina: 72 mm.
+
+Provjera: author-specification, 2026-12-08.
+Izvor mjera: https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things

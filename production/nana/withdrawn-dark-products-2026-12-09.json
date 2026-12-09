@@ -1,0 +1,51 @@
+[
+  {
+    "id": 100,
+    "name": "Japandi svijećnjaci",
+    "slug": "japandi-svijecnjak",
+    "primaryImage": "japandi-svijecnjak-cover.jpg",
+    "reason": "Vrlo tamnozeleni, gotovo crni svijećnjaci."
+  },
+  {
+    "id": 115,
+    "name": "Rebrasta kutija",
+    "slug": "rebrasta-kutija",
+    "primaryImage": "rebrasta-kutija-cover.jpg",
+    "reason": "Vrlo tamnozelena rebrasta kutija."
+  },
+  {
+    "id": 142,
+    "name": "Spiralni podmetači",
+    "slug": "spirala-podmetaci",
+    "primaryImage": "spirala-podmetaci-cover.jpg",
+    "reason": "Tamnosivi dijelovi podmetača."
+  },
+  {
+    "id": 144,
+    "name": "Podmetači u obliku jelke",
+    "slug": "jelka-podmetaci",
+    "primaryImage": "jelka-podmetaci-cover.jpg",
+    "reason": "Tamnozeleni podmetači u obliku jelke."
+  },
+  {
+    "id": 153,
+    "name": "Ukras s imenom",
+    "slug": "ukras-s-imenom",
+    "primaryImage": "ukras-s-imenom-cover.jpg",
+    "reason": "Tamnosmeđi ukras s imenom."
+  },
+  {
+    "id": 170,
+    "name": "Držač za salvete u obliku lista monstere",
+    "slug": "monstera-salvete",
+    "primaryImage": "monstera-salvete-cover.jpg",
+    "reason": "Crni držač za salvete."
+  },
+  {
+    "id": 178,
+    "name": "Rebrasta korpica",
+    "slug": "rebrasti-pladanj",
+    "primaryImage": "rebrasti-pladanj-cover.jpg",
+    "reason": "Tamnosmeđa rebrasta korpica."
+  }
+]

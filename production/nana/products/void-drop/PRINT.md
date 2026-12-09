@@ -1,6 +1,6 @@
 # VØID DROP vaza
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: VØID DROP, Multi-functional Mindfulness Vase — duemakers
 Izvor: https://makerworld.com/en/models/2351819-void-drop-multi-functional-mindfulness-vase

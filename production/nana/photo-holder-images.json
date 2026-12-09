@@ -1,0 +1,36 @@
+{
+  "createdOn": "2026-12-08",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "edit",
+  "purpose": "Nana catalog covers edited from source photos. Not photos of our own prints.",
+  "images": [
+    {
+      "slug": "duga-drzac-fotografija",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/US1f63b2bd7ebb3e/design/b544e95fa00604a5.png",
+      "asset": "client/public/brand/nana/products/decor/duga-drzac-fotografija-cover.jpg",
+      "prompt": "Edit the supplied real photograph for the Nana home decor shop. Output a square 1:1 catalog photograph, no text or logos. Keep the real 3D printed product's exact geometry, proportions, fine layer texture, functional photo slot, and believable material. Use soft natural window light, an off-white ivory wall #fbf7f1 and very light warm cream tabletop #f5ece2, delicate contact shadow. Quiet neutral low saturation color grade, airy but crop close enough for the holder itself to be legible as a thumbnail. Photographic, retain true print detail; never add new design features. The edit target is ONLY the ribbed double rainbow arch holder at the FRONT LEFT with its one instant photo. Remove all other holders and the plant from the framing. Preserve the exact asymmetric two joined rainbows, one larger on the left, smaller on the right, and their concentric raised ribs. Recolor only this holder to matte warm ivory/light sand. Keep its single instant photo in the top slot with a softly muted image. Center the holder and photo on the neutral table; holder fills about 65% of image width with photo extending up. Do not include the wave or maroon arches.",
+      "postProcessing": "PNG to JPEG encoding, quality 92; no additional image edits."
+    },
+    {
+      "slug": "pleteno-srce-fotografija",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/USbfbbbf035e12e5/design/d0d76cc34fe73e53.jpg",
+      "asset": "client/public/brand/nana/products/decor/pleteno-srce-fotografija-cover.jpg",
+      "prompt": "Edit the supplied real photograph for the Nana home decor shop. Output a square 1:1 catalog photograph, no text or logos. Keep the real 3D printed product's exact geometry, proportions, fine layer texture, functional photo slot, and believable material. Use soft natural window light, an off-white ivory wall #fbf7f1 and very light warm cream tabletop #f5ece2, delicate contact shadow. Quiet neutral low saturation color grade, airy but crop close enough for the holder itself to be legible as a thumbnail. Photographic, retain true print detail; never add new design features. Keep the single small tilted chunky knitted heart with its instant photo, preserve its exact V-shaped cable-knit texture and asymmetric heart silhouette. Tone the heart to the palest dusty blush, almost ivory. Keep the photo's landscape softly muted. Center the holder and photo, crop closer than original so the heart fills roughly 40% of image width and the full photo fits within the square with comfortable margins.",
+      "postProcessing": "PNG to JPEG encoding, quality 92; no additional image edits."
+    },
+    {
+      "slug": "cvijet-drzac-fotografija",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/US6056ca0ae9e9ee/design/2025-05-21_e6d557f90b3ac.jpg",
+      "asset": "client/public/brand/nana/products/decor/cvijet-drzac-fotografija-cover.jpg",
+      "prompt": "Edit the supplied real photograph for the Nana home decor shop. Output a square 1:1 catalog photograph, no text or logos. Keep the real 3D printed product's exact geometry, proportions, fine layer texture, functional photo slot, and believable material. Use soft natural window light, an off-white ivory wall #fbf7f1 and very light warm cream tabletop #f5ece2, delicate contact shadow. Quiet neutral low saturation color grade, airy but crop close enough for the holder itself to be legible as a thumbnail. Photographic, retain true print detail; never add new design features. The edit target is ONLY the FRONT RIGHT flower-shaped photo holder with its one instant photo. Remove the blue holder and its photo at back left. Preserve the target's exact petal count and broad round petals, round see-through hole in its lower middle, flat stable bottom, paired snap-fit layers and top slot. Recolor it matte warm ivory, keep the instant photograph of the flower vase, softly mute the picture. Center this one product with its photo, the holder fills 60% of frame width.",
+      "postProcessing": "PNG to JPEG encoding, quality 92; no additional image edits."
+    },
+    {
+      "slug": "masna-drzac-fotografija",
+      "sourceUrl": "https://makerworld.bblmw.com/makerworld/model/USca682097c75cc4/design/2025-08-01_5c7ead10bd7778.jpeg",
+      "asset": "client/public/brand/nana/products/decor/masna-drzac-fotografija-cover.jpg",
+      "prompt": "Edit the supplied real photograph for the Nana home decor shop. Output a square 1:1 catalog photograph, no text or logos. Keep the real 3D printed product's exact geometry, proportions, fine layer texture, functional photo slot, and believable material. Use soft natural window light, an off-white ivory wall #fbf7f1 and very light warm cream tabletop #f5ece2, delicate contact shadow. Quiet neutral low saturation color grade, airy but crop close enough for the holder itself to be legible as a thumbnail. Photographic, retain true print detail; never add new design features. The edit target is ONLY the burgundy bow at BACK LEFT together with its sunset instant photo. Remove all other bows, film backs and clutter. Preserve the exact two folded ribbon loops, rounded center knot, two flared ribbon tails and tiny 3D printed scale. Recolor this one bow a pale warm sand/beige #dfcdb8. Keep its one sunset photo softly muted. Center this bow and photo on the clean neutral table, crop closely so the bow is about 45% of image width and the full instant photo fits within the square. Do not enlarge the bow relative to its photo.",
+      "postProcessing": "PNG to JPEG encoding, quality 92; no additional image edits."
+    }
+  ]
+}

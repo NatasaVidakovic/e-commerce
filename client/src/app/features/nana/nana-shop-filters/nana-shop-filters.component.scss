@@ -352,13 +352,14 @@ input.control::-webkit-outer-spin-button {
 }
 .sheet .group:first-of-type .pills .control {
   justify-content: flex-start;
-  height: 38px;
-  min-height: 38px;
-  padding: 0 14px;
+  height: auto;
+  min-height: 44px;
+  padding: 8px 12px;
   font-size: var(--nana-text-subhead);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.3;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 .group .price input.control {
   flex: 1;

@@ -1,4 +1,4 @@
-# Mašna stalak za telefon
+# Stalak za telefon s mašnom
 
 Status u prodavnici: aktivan
 

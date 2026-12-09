@@ -1,0 +1,57 @@
+# Dimenzije proizvoda
+
+Provjereno 08.12.2026. Vlasnik je potvrdio štampu u originalnoj veličini autora, pri 100% skale. Jedinica je milimetar (mm). STL granice opisuju geometriju modela, a ne mjerenje gotovog fizičkog otiska.
+
+Unose se samo potvrđene mjere. Prečnik magneta i format kompatibilne fotografije nisu spoljašnje mjere proizvoda. Djelimične mjere jasno su označene i na sajtu.
+
+| Proizvod | Potvrđene mjere | Obuhvat | Izvor |
+|---|---|---|---|
+| Cumulis lampa | Širina sjenila: 160 mm; Visina sjenila: 200 mm. Ovo su mjere sjenila. Ukupna visina lampe zavisi od izabranog postolja. | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/2012709-cumulis-table-lamp) |
+| Saksija u obliku mačke | Prečnik otvora za biljku: 55 mm; Dubina otvora za biljku: 50 mm. Ovo su unutrašnje mjere otvora. Spoljašnje mjere saksije još nisu potvrđene. | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/1904396-planter-cat) |
+| Rebrasti organizator za četkice | Širina: 168 mm; Dubina: 93 mm; Visina: 105 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle) |
+| Rebrasta kvadratna posudica | Širina: 101.98 mm; Dubina: 101.98 mm; Visina: 31.93 mm.  | Spoljašnje mjere | [STL geometrija](https://www.thingiverse.com/thing:7334153) |
+| Spajalica s mašnom | Širina: 29 mm; Visina: 51 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345) |
+| Spajalica u obliku šolje kafe | Širina: 19 mm; Visina: 61 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380) |
+
+Bez potvrđenih mjera: 38 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
+
+| Proizvod | Original za provjeru |
+|---|---|
+| Origami lampica | [origami-lampica](https://makerworld.com/en/models/1871775-table-tealight-lamp-set-2) |
+| Rebrasta vaza | [rebrasta-vaza](https://makerworld.com/en/models/1655543-vase) |
+| Japandi set | [japandi-set](https://makerworld.com/en/models/3496927-japandi-decor-set-small-flower) |
+| Geometrijske saksije | [geometrijska-saksija](https://www.thingiverse.com/thing:4591435) |
+| Okrugla posudica | [okrugla-posudica](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) |
+| Svijećnjaci za tanke svijeće | [svijecnjaci-stapici](https://makerworld.com/en/models/1930558-simple-and-modern-candle-stick) |
+| Rebrasta jelka s LED svjetlom | [rebrasta-jelka](https://makerworld.com/en/models/796415-modern-christmas-tree-lamp) |
+| Spiralna jelka | [spiralna-jelka](https://makerworld.com/en/models/1973719-minimal-spiral-christmas-tree-led-candle-holder) |
+| Origami zvijezda | [origami-zvijezde](https://makerworld.com/en/models/3471972-foldstar-origami-look-christmas-star-ornaments) |
+| Čipkasta pahulja | [cipkasta-pahulja](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) |
+| Zvjezdasta pahulja | [zvjezdasta-pahulja](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) |
+| Posudice u obliku lista | [listic-posudice](https://makerworld.com/en/models/1975425-leaf-dishes) |
+| Kutija za vatu i štapiće | [organizer-vata](https://makerworld.com/en/models/3431613-cotton-swab-pad-organizer) |
+| Stalak za gumice u obliku balerine | [balerina-gumice](https://makerworld.com/en/models/1384274-ballerina-2-tier-scrunchie-holder-stand) |
+| Stalak za gumice | [stalak-gumice](https://makerworld.com/en/models/2103952-hair-scrunchie-holder-stand-compact-organizer) |
+| Držač za fotografije u obliku srca | [srce-polaroid](https://makerworld.com/en/models/1035625-heart-photo-stand-for-polaroids) |
+| Stalak za slušalice | [stalak-slusalice](https://thangs.com/m/1101828) |
+| Stalak za telefon s mačkom | [maca-stalak-telefon](https://makerworld.com/en/models/1689162-cute-kitty-phone-holder-q_craft) |
+| Stalak za telefon s mašnom | [masna-stalak-telefon](https://makerworld.com/en/models/3414540-sweet-bow-phone-stand) |
+| Stalak za tablet | [stalak-tablet](https://makerworld.com/en/models/3516972-modern-tablet-holder) |
+| Podmetači u obliku lista monstere | [monstera-podmetaci](https://makerworld.com/en/models/3337911-monstera-leaf-coasters-with-holder) |
+| Cvjetni podmetač | [cvjetni-podmetac](https://makerworld.com/en/models/137264-flower-coaster) |
+| Cvjetni straničnici | [cvjetni-stranicnici](https://makerworld.com/en/models/2823261-floral-paperclip-bookmarks-cute-flower-set) |
+| Lučni držač za salvete | [lucni-salvete](https://makerworld.com/en/models/1941708-arch-napkin-holder) |
+| Rebrasta kutija za maramice | [kutija-maramice](https://makerworld.com/en/models/2133509-tissue-box-modern-design) |
+| Ovalni pladanj talasaste ivice | [pladanj-ovalni](https://makerworld.com/en/models/3234415-oval-tray-customizable-size) |
+| Bloom zdjelica | [bloom-zdjelica](https://makerworld.com/en/models/3058613-bloom-bowl) |
+| Svjetleća kugla | [svjetleca-kugla](https://makerworld.com/en/models/2027232-glowing-tealight-balls-cozy-lamp) |
+| Rebrasti svijećnjak za čajnu svijeću | [rebrasti-cajni-svijecnjak](https://makerworld.com/en/models/3532886-minimalist-candle-holder-for-led-candles) |
+| Rebrasta duga za fotografije | [duga-drzac-fotografija](https://makerworld.com/en/models/2647856-photo-holder#profileId-2926902) |
+| Pleteno srce za fotografije | [pleteno-srce-fotografija](https://makerworld.com/en/models/2280729-knitted-heart-photo-stand#profileId-2487075) |
+| Cvijet za fotografije | [cvijet-drzac-fotografija](https://makerworld.com/en/models/1383207-flower-photo-stand#profileId-1432051) |
+| Mašna za fotografije | [masna-drzac-fotografija](https://makerworld.com/en/models/1660833-bow-ribbon-photo-and-notes-stand#profileId-1756912) |
+| Mini vaza s magnetom | [mini-vaza-magnet](https://makerworld.com/en/models/2157360-mini-vase-fridge-magnets#profileId-2338737) |
+| Kutijica za kabl u obliku makarona | [makaron-kablovi](https://makerworld.com/en/models/2714953-cute-macaron-cable-winder-box-data-cable-storage#profileId-3579516) |
+| Cvjetna futrola za balzam | [cvjetna-futrola-balzam](https://makerworld.com/en/models/2706365-little-flower-mother-s-day-lipstick-balm-holder#profileId-2999389) |
+| Privjesak u obliku baletanki | [baletanke-privjesak](https://makerworld.com/en/models/2276288-ballet-shoe-bow-charm-keychain#profileId-2481918) |
+| Cvjetna kutijica za prsten | [cvjetna-kutijica-prsten](https://makerworld.com/en/models/2845870-floral-ring-holder-keychain#profileId-3173395) |

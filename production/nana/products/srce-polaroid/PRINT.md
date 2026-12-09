@@ -1,4 +1,4 @@
-# Srce za polaroid
+# Držač za fotografije u obliku srca
 
 Status u prodavnici: aktivan
 

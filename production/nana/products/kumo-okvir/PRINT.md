@@ -1,6 +1,6 @@
 # Kumo okvir
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Kumo Frame – Japandi Snap-Fit Photo Frame 10x15 cm — NuPa03
 Izvor: https://makerworld.com/en/models/2979760-kumo-frame-japandi-snap-fit-photo-frame-10x15-cm

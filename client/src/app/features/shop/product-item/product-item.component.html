@@ -300,12 +300,12 @@
         @if (product.quantityInStock > 0) {
           <span class="list-stock-in">
             <mat-icon>check_circle</mat-icon>
-            In Stock
+            {{ 'PRODUCT.IN_STOCK' | translate }}
           </span>
         } @else {
           <span class="list-stock-out">
             <mat-icon>cancel</mat-icon>
-            Out of Stock
+            {{ 'PRODUCT.OUT_OF_STOCK' | translate }}
           </span>
         }
 

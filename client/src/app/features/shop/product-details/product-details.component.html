@@ -51,7 +51,7 @@
               <!-- Main image -->
               <div class="gallery-main">
                 <span class="gallery-discount-badge" *ngIf="product.hasActiveDiscount && product.discountPercentage">
-                  -{{ product.discountPercentage | number:'1.0-0' }}% OFF
+                  -{{ product.discountPercentage | number:'1.0-0' }}%
                 </span>
                 <button *ngIf="allImages.length > 1" class="gallery-nav gallery-nav--left" (click)="prevImage()" [attr.aria-label]="'ARIA_LABELS.PREVIOUS_IMAGE' | translate">
                   @if (branding.isNana()) { <app-noli-icon name="chevron-left" /> } @else { <mat-icon>chevron_left</mat-icon> }
@@ -117,14 +117,38 @@
               <p class="nana-pd-desc">{{ product.description | catalogText }}</p>
             }
             @if (nanaProductData; as data) {
-              <details class="nana-product-provenance">
-                <summary>{{ 'NANA.MATERIAL_AND_DESIGN' | translate }}</summary>
-                <p>{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>
-                <p>{{ 'NANA.DESIGN_BY' | translate }} <a [href]="data.sourceUrl" target="_blank" rel="noopener noreferrer">{{ data.designer }}</a></p>
-                @if (data.license.startsWith('https://creativecommons.org/')) {
-                  <a [href]="data.license" target="_blank" rel="noopener noreferrer">Creative Commons</a>
+              <section class="nana-product-dimensions" aria-labelledby="product-dimensions-heading">
+                <h2 id="product-dimensions-heading">{{ 'NANA.DIMENSIONS.TITLE' | translate }}</h2>
+                @if (data.dimensions; as dimensions) {
+                  <p>{{ 'NANA.DIMENSIONS.SCALE' | translate }}</p>
+                  <dl>
+                    @for (measurement of dimensions.measurements; track measurement.kind) {
+                      <div>
+                        <dt>{{ ('NANA.DIMENSIONS.' + measurement.kind) | translate }}</dt>
+                        <dd>{{ formatDimension(measurement.millimetres) }} mm</dd>
+                      </div>
+                    }
+                  </dl>
+                  @if (dimensions.noteKey) {
+                    <p>{{ ('NANA.DIMENSIONS.' + dimensions.noteKey) | translate }}</p>
+                  }
+                  @if (dimensions.status === 'partial') {
+                    <p>{{ 'NANA.DIMENSIONS.PARTIAL' | translate }}</p>
+                  }
+                } @else {
+                  <p>{{ 'NANA.DIMENSIONS.UNVERIFIED' | translate }}</p>
                 }
-              </details>
+              </section>
+              @if (accountService.isAdmin()) {
+                <details class="nana-product-provenance">
+                  <summary>{{ 'NANA.MATERIAL_AND_DESIGN' | translate }}</summary>
+                  <p>{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>
+                  <p>{{ 'NANA.DESIGN_BY' | translate }} {{ data.designer }}</p>
+                  <app-product-print-model [productId]="product.id" />
+                </details>
+              } @else {
+                <p class="nana-product-material">{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>
+              }
             }
 
             <!-- Colour the piece is printed in -->
@@ -247,7 +271,7 @@
               <div class="pd-suggested-img-wrap">
                 <img [src]="p.pictureUrl" [alt]="p.name | catalogText" loading="lazy" class="pd-suggested-img" />
                 <span class="pd-suggested-badge" *ngIf="p.hasActiveDiscount && p.discountPercentage">
-                  {{ p.discountPercentage | number:'1.0-0' }}% OFF
+                  {{ p.discountPercentage | number:'1.0-0' }}%
                 </span>
               </div>
               <div class="pd-suggested-info">
@@ -344,7 +368,7 @@
               <!-- Main image -->
               <div class="gallery-main">
                 <span class="gallery-discount-badge" *ngIf="product.hasActiveDiscount && product.discountPercentage">
-                  -{{ product.discountPercentage | number:'1.0-0' }}% OFF
+                  -{{ product.discountPercentage | number:'1.0-0' }}%
                 </span>
                 <button *ngIf="allImages.length > 1" class="gallery-nav gallery-nav--left" (click)="prevImage()" [attr.aria-label]="'ARIA_LABELS.PREVIOUS_IMAGE' | translate">
                   <mat-icon>chevron_left</mat-icon>
@@ -519,7 +543,7 @@
               <div class="pd-suggested-img-wrap">
                 <img [src]="p.pictureUrl" [alt]="p.name" loading="lazy" class="pd-suggested-img" />
                 <span class="pd-suggested-badge" *ngIf="p.hasActiveDiscount && p.discountPercentage">
-                  {{ p.discountPercentage | number:'1.0-0' }}% OFF
+                  {{ p.discountPercentage | number:'1.0-0' }}%
                 </span>
               </div>
               <div class="pd-suggested-info">

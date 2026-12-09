@@ -1,6 +1,6 @@
 # Lampa na tronošcu
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Oba modela imaju geometrijsko sjenilo i tri nožice. Zadržana je manja lampica za LED čajnu svijeću, s manjom procijenjenom potrošnjom materijala i vremenom štampe.
 
 Dizajn: Table Lamp – with Tripod — janberrydesign
 Izvor: https://makerworld.com/en/models/1532481-table-lamp-with-tripod
@@ -25,3 +25,13 @@ Izvorne napomene autora:
 
 Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
+
+## Potvrđene dimenzije pri 100% veličine
+
+- Visina: 230 mm.
+- Prečnik osnove: 140 mm.
+- Prečnik sjenila: 130 mm.
+- Visina sjenila: 150 mm.
+
+Provjera: author-specification, 2026-12-08.
+Izvor mjera: https://makerworld.com/en/models/1532481-table-lamp-with-tripod

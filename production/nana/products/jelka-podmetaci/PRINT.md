@@ -1,6 +1,6 @@
-# Jelka podmetači
+# Podmetači u obliku jelke
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po zahtjevu vlasnice da se uklone crni i tamni proizvodi. Tamnozeleni podmetači u obliku jelke.
 
 Dizajn: Christmas Tree Coaster Set – Stackable Storage — L1tjen
 Izvor: https://makerworld.com/en/models/3462443-christmas-tree-coaster-set-stackable-storage

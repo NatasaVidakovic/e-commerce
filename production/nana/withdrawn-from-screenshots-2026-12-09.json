@@ -1,0 +1,134 @@
+[
+  {
+    "id": 183,
+    "name": "Polica s kukicama za ključeve",
+    "slug": "polica-kljucevi",
+    "primaryImage": "polica-kljucevi-cover.jpg"
+  },
+  {
+    "id": 168,
+    "name": "Postolje za biljke",
+    "slug": "postolje-biljke",
+    "primaryImage": "postolje-biljke-cover.jpg"
+  },
+  {
+    "id": 83,
+    "name": "Talasasta lampa",
+    "slug": "valovita-lampa",
+    "primaryImage": "valovita-lampa-cover.jpg"
+  },
+  {
+    "id": 123,
+    "name": "Torbica za četkice",
+    "slug": "torbica-cetkice",
+    "primaryImage": "torbica-cetkice-cover.jpg"
+  },
+  {
+    "id": 182,
+    "name": "VØID DROP vaza",
+    "slug": "void-drop",
+    "primaryImage": "void-drop-cover.jpg"
+  },
+  {
+    "id": 86,
+    "name": "Zephyr vaza",
+    "slug": "zephyr-vaza",
+    "primaryImage": "zephyr-vaza-cover.jpg"
+  },
+  {
+    "id": 94,
+    "name": "Zidna saksija",
+    "slug": "zidna-saksija",
+    "primaryImage": "zidna-saksija-cover.jpg"
+  },
+  {
+    "id": 184,
+    "name": "Zidni držač za ključeve",
+    "slug": "odlagaliste-kljucevi",
+    "primaryImage": "odlagaliste-kljucevi-cover.jpg"
+  },
+  {
+    "id": 166,
+    "name": "Zidni držač za reznice",
+    "slug": "stanica-reznice",
+    "primaryImage": "stanica-reznice-cover.jpg"
+  },
+  {
+    "id": 122,
+    "name": "Rebrasta čaša za četkice",
+    "slug": "rebrasta-casa",
+    "primaryImage": "rebrasta-casa-cover.jpg"
+  },
+  {
+    "id": 174,
+    "name": "Pladanj Aura",
+    "slug": "pladanj-aura",
+    "primaryImage": "pladanj-aura-cover.jpg"
+  },
+  {
+    "id": 187,
+    "name": "Mrežasta čaša",
+    "slug": "mrezasta-casa",
+    "primaryImage": "mrezasta-casa-cover.jpg"
+  },
+  {
+    "id": 95,
+    "name": "Jastučasta saksija",
+    "slug": "jastucasta-saksija",
+    "primaryImage": "jastucasta-saksija-cover.jpg"
+  },
+  {
+    "id": 132,
+    "name": "Kumo okvir",
+    "slug": "kumo-okvir",
+    "primaryImage": "kumo-okvir-cover.jpg"
+  },
+  {
+    "id": 176,
+    "name": "Japandi rebrasti pladanj",
+    "slug": "pladanj-japandi",
+    "primaryImage": "pladanj-japandi-cover.jpg"
+  },
+  {
+    "id": 130,
+    "name": "Instax okvir",
+    "slug": "instax-okvir",
+    "primaryImage": "instax-okvir-cover.jpg"
+  },
+  {
+    "id": 88,
+    "name": "Aurelia vaze",
+    "slug": "aurelia-vaza",
+    "primaryImage": "aurelia-vaza-cover.jpg"
+  },
+  {
+    "id": 141,
+    "name": "Futrola za AirPods Pro 2",
+    "slug": "futrola-airpods",
+    "primaryImage": "futrola-airpods-cover.jpg"
+  },
+  {
+    "id": 81,
+    "name": "Rebrasta LED lampa",
+    "slug": "rebrasta-led-lampa",
+    "primaryImage": "rebrasta-led-lampa-cover.jpg"
+  },
+  {
+    "id": 160,
+    "name": "Rebrasta okrugla posudica",
+    "slug": "rebrasta-okrugla-posudica",
+    "primaryImage": "rebrasta-okrugla-posudica-cover.jpg"
+  },
+  {
+    "id": 104,
+    "name": "Japandi jelka",
+    "slug": "japandi-jelka",
+    "primaryImage": "japandi-jelka-1.jpg"
+  },
+  {
+    "id": 120,
+    "name": "Kutija s uzorkom",
+    "slug": "kutija-uzorak",
+    "primaryImage": "kutija-uzorak-cover.jpg"
+  }
+]

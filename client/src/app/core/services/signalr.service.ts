@@ -2,6 +2,7 @@ import { Injectable, signal } from '@angular/core';
 import { environment } from '../../../environments/environment';
 import { HubConnection, HubConnectionBuilder, HubConnectionState } from '@microsoft/signalr';
 import { Order } from '../../shared/models/order';
+import { readXsrfToken } from '../utils/xsrf-token';
 
 @Injectable({
   providedIn: 'root'
@@ -15,13 +16,16 @@ export class SignalrService {
   createHubConnection() {
     // Only create connection if not already connected or connecting
     if (this.hubConnection?.state === HubConnectionState.Connected || 
-        this.hubConnection?.state === HubConnectionState.Connecting) {
+        this.hubConnection?.state === HubConnectionState.Connecting ||
+        this.hubConnection?.state === HubConnectionState.Reconnecting) {
       return;
     }
 
+    const token = readXsrfToken(document.cookie);
     this.hubConnection = new HubConnectionBuilder()
       .withUrl(this.hubUrl, {
-        withCredentials: true  // This will include authentication cookies
+        withCredentials: true,
+        headers: token ? { 'X-XSRF-TOKEN': token } : {},
       })
       .withAutomaticReconnect({
         nextRetryDelayInMilliseconds: retryContext => {
@@ -55,7 +59,7 @@ export class SignalrService {
   }
 
   stopHubConnection() {
-    if (this.hubConnection?.state === HubConnectionState.Connected) {
+    if (this.hubConnection && this.hubConnection.state !== HubConnectionState.Disconnected) {
       this.hubConnection.stop()
         .catch(error => {
           // Handle SignalR stop error

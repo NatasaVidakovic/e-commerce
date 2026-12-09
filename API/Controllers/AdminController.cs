@@ -29,6 +29,15 @@ public class AdminController(IUnitOfWork unit, IPaymentService paymentService,
     private readonly IShopSettingsService _shopSettingsService = shopSettingsService;
     private readonly UserManager<AppUser> _userManager = userManager;
 
+    [HttpGet("products/{id:int}/print-model")]
+    [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
+    public async Task<ActionResult<ProductPrintModelDto>> GetProductPrintModel(int id)
+    {
+        var product = await unit.Repository<Product>().GetByIdAsync(id);
+        var model = product is null ? null : NanaProductPrintModels.Find(product);
+        return model is null ? NotFound() : Ok(model);
+    }
+
     [HttpGet("users")]
     public async Task<ActionResult> GetUsers(
         [FromQuery] int pageIndex = 1,

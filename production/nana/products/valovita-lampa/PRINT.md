@@ -1,6 +1,6 @@
-# Valovita lampa
+# Talasasta lampa
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Lampe Wavy – Design Moderne & Ambiance Cosy — NEILIME
 Izvor: https://makerworld.com/en/models/2837108-lampe-wavy-design-moderne-ambiance-cosy

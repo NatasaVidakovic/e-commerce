@@ -1,6 +1,6 @@
 # Saćasta vaza
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/85
 
 Dizajn: Curved honeycomb vase — eggnot
 Izvor: https://www.thingiverse.com/thing:2376777

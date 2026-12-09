@@ -1,6 +1,6 @@
 # Rebrasta kutijica
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Slična duguljasta rebrasta kutija s poklopcem. Zadržana je svjetlija kutija za vatu i štapiće, s manjom procijenjenom potrošnjom materijala i vremenom štampe.
 
 Dizajn: Ribbed Storage Box – Print Only or Hybrid Design — janberrydesign
 Izvor: https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design

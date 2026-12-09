@@ -26,7 +26,8 @@ using Microsoft.OpenApi.Models;
 using StackExchange.Redis;
 
 var migrateWebshop = args is ["--migrate-webshop"];
-var builder = WebApplication.CreateBuilder(migrateWebshop ? [] : args);
+var provisionAdmin = args is ["--provision-admin"];
+var builder = WebApplication.CreateBuilder(migrateWebshop || provisionAdmin ? [] : args);
 
 if (migrateWebshop)
 {
@@ -386,6 +387,20 @@ builder.Services.Configure<ForwardedHeadersOptions>(options =>
 
 
 var app = builder.Build();
+
+if (provisionAdmin)
+{
+    using var scope = app.Services.CreateScope();
+    var email = Environment.GetEnvironmentVariable("ADMIN_USER_EMAIL")
+        ?? throw new InvalidOperationException("ADMIN_USER_EMAIL is required.");
+    var password = Environment.GetEnvironmentVariable("ADMIN_USER_PASSWORD")
+        ?? throw new InvalidOperationException("ADMIN_USER_PASSWORD is required.");
+    var user = await AdministratorProvisioning.EnsureAsync(
+        scope.ServiceProvider.GetRequiredService<UserManager<AppUser>>(),
+        scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>(), email, password);
+    app.Logger.LogInformation("Administrator access configured for {Email}.", user.Email);
+    return;
+}
 
 app.UseForwardedHeaders();
 

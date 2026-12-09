@@ -1,6 +1,6 @@
 # Mrežasta zdjela
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/97
 
 Dizajn: Mesh Bowl 2.0 — janberrydesign
 Izvor: https://makerworld.com/en/models/1761983-mesh-bowl-2-0

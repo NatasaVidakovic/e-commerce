@@ -1,6 +1,6 @@
 # Zephyr vaza
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Zephyr Vase — Clockspring
 Izvor: https://www.myminifactory.com/object/3d-print-zephyr-vase-81577

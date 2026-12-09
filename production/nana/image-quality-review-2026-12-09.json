@@ -1,0 +1,322 @@
+{
+  "reviewedImages": 237,
+  "galleryPhotosRemoved": 31,
+  "legacyStudioImagesRetired": [
+    "aurelia-vaza-studio.png",
+    "balerina-gumice-studio.png",
+    "cipkasta-pahulja-studio.png",
+    "cumulis-lampa-studio.png",
+    "cvjetni-podmetac-studio.png",
+    "futrola-airpods-studio.png",
+    "instax-okvir-studio.png",
+    "japandi-set-studio.png",
+    "japandi-svijecnjak-studio.png",
+    "jastucasta-saksija-studio.png",
+    "jelka-podmetaci-studio.png",
+    "kumo-okvir-studio.png",
+    "listic-posudice-studio.png",
+    "lucni-salvete-studio.png",
+    "maca-stalak-telefon-studio.png",
+    "macka-saksija-studio.png",
+    "masna-stalak-telefon-studio.png",
+    "monstera-podmetaci-studio.png",
+    "nordijski-organizer-studio.png",
+    "okrugla-posudica-studio.png",
+    "origami-lampica-studio.png",
+    "origami-zvijezde-studio.png",
+    "pladanj-japandi-studio.png",
+    "rebrasta-casa-studio.png",
+    "rebrasta-cvjetna-posudica-studio.webp",
+    "rebrasta-kutija-studio.png",
+    "rebrasta-kutijica-studio.png",
+    "rebrasta-kvadratna-posudica-studio.webp",
+    "rebrasta-led-lampa-studio.png",
+    "rebrasta-okrugla-posudica-studio.webp",
+    "rebrasta-vaza-studio.png",
+    "spirala-podmetaci-studio.png",
+    "spiralna-jelka-studio.png",
+    "srce-polaroid-studio.png",
+    "stalak-gumice-studio.png",
+    "stalak-slusalice-studio.png",
+    "stalak-tablet-studio.png",
+    "svijecnjaci-stapici-studio.png",
+    "torbica-cetkice-studio.png",
+    "tronozac-lampa-studio.png",
+    "ukras-s-imenom-studio.png",
+    "valovita-lampa-studio.png",
+    "zvjezdasta-pahulja-studio.png"
+  ],
+  "products": [
+    {
+      "slug": "valovita-lampa",
+      "name": "Talasasta lampa",
+      "removed": [
+        "valovita-lampa-1.jpg",
+        "valovita-lampa-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "aurelia-vaza",
+      "name": "Aurelia vaze",
+      "removed": [
+        "aurelia-vaza-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "rebrasta-vaza",
+      "name": "Rebrasta vaza",
+      "removed": [
+        "rebrasta-vaza-1.jpg",
+        "rebrasta-vaza-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "macka-saksija",
+      "name": "Saksija u obliku mačke",
+      "removed": [
+        "macka-saksija-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "svijecnjaci-stapici",
+      "name": "Svijećnjaci za tanke svijeće",
+      "removed": [
+        "svijecnjaci-stapici-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "japandi-jelka",
+      "name": "Japandi jelka",
+      "removed": [],
+      "oldCover": "japandi-jelka-cover.jpg",
+      "newCover": "japandi-jelka-1.jpg",
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "spiralna-jelka",
+      "name": "Spiralna jelka",
+      "removed": [
+        "spiralna-jelka-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "rebrasta-casa",
+      "name": "Rebrasta čaša za četkice",
+      "removed": [
+        "rebrasta-casa-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "balerina-gumice",
+      "name": "Stalak za gumice u obliku balerine",
+      "removed": [],
+      "oldCover": "balerina-gumice-cover.jpg",
+      "newCover": "balerina-gumice-2.jpg",
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "srce-polaroid",
+      "name": "Držač za fotografije u obliku srca",
+      "removed": [
+        "srce-polaroid-1.jpg",
+        "srce-polaroid-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "masna-stalak-telefon",
+      "name": "Stalak za telefon s mašnom",
+      "removed": [
+        "masna-stalak-telefon-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "jelka-podmetaci",
+      "name": "Podmetači u obliku jelke",
+      "removed": [
+        "jelka-podmetaci-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "ukras-s-imenom",
+      "name": "Ukras s imenom",
+      "removed": [
+        "ukras-s-imenom-1.jpg",
+        "ukras-s-imenom-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "stanica-reznice",
+      "name": "Zidni držač za reznice",
+      "removed": [
+        "stanica-reznice-1.jpg",
+        "stanica-reznice-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "lucni-salvete",
+      "name": "Lučni držač za salvete",
+      "removed": [
+        "lucni-salvete-1.jpg",
+        "lucni-salvete-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "monstera-salvete",
+      "name": "Držač za salvete u obliku lista monstere",
+      "removed": [
+        "monstera-salvete-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "kutija-maramice",
+      "name": "Rebrasta kutija za maramice",
+      "removed": [
+        "kutija-maramice-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "pladanj-aura",
+      "name": "Pladanj Aura",
+      "removed": [
+        "pladanj-aura-1.jpg",
+        "pladanj-aura-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "rebrasti-pladanj",
+      "name": "Rebrasta korpica",
+      "removed": [
+        "rebrasti-pladanj-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "svjetleca-kugla",
+      "name": "Svjetleća kugla",
+      "removed": [
+        "svjetleca-kugla-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "rebrasti-cajni-svijecnjak",
+      "name": "Rebrasti svijećnjak za čajnu svijeću",
+      "removed": [
+        "rebrasti-cajni-svijecnjak-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "void-drop",
+      "name": "VØID DROP vaza",
+      "removed": [
+        "void-drop-2.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "zidna-kuka",
+      "name": "Zidna kuka",
+      "status": "archived",
+      "reason": "Pregled slika: na svim raspoloživim fotografijama kuka je uglavnom zaklonjena odjećom; nema jasnog prikaza proizvoda."
+    },
+    {
+      "slug": "rebrasti-organizer-kozmetika",
+      "name": "Rebrasti organizator za kozmetiku",
+      "removed": [
+        "rebrasti-organizer-kozmetika-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "pleteno-srce-fotografija",
+      "name": "Pleteno srce za fotografije",
+      "removed": [
+        "pleteno-srce-fotografija-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "cvijet-drzac-fotografija",
+      "name": "Cvijet za fotografije",
+      "removed": [
+        "cvijet-drzac-fotografija-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    },
+    {
+      "slug": "masna-drzac-fotografija",
+      "name": "Mašna za fotografije",
+      "removed": [
+        "masna-drzac-fotografija-1.jpg"
+      ],
+      "oldCover": null,
+      "newCover": null,
+      "reason": "Uklonjeni su tamni, odsječeni, nejasni, ponovljeni ili stilski neodgovarajući prikazi; zadržane su jasne fotografije modela."
+    }
+  ],
+  "activeProducts": 78,
+  "filesPreserved": true
+}

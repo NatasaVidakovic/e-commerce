@@ -22,11 +22,11 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
 
         var products = await context.Products.Include(p => p.Images).Include(p => p.ProductType).ToListAsync();
-        Assert.Equal(98, products.Count);
-        Assert.Equal(98, products.Select(p => p.Name).Distinct().Count());
+        Assert.Equal(44, products.Count);
+        Assert.Equal(44, products.Select(p => p.Name).Distinct().Count());
         Assert.DoesNotContain(products, p => p.Name == "Rebrasta klizna kutija");
         Assert.DoesNotContain(products, p => p.Name is "Orašar" or "Polarni medvjed" or "Flusso skulptura" or "Jelen");
-        Assert.Contains(products, p => p.Name == "Saksije na drvenoj šipki" && p.ProductType.Name == "Zidne saksije");
+        Assert.Contains(products, p => p.Name == "Mini vaza s magnetom" && p.ProductType.Name == "Vaze");
         Assert.All(products, p =>
         {
             Assert.Equal("Nana", p.Brand);
@@ -35,7 +35,7 @@ public class NanaDecorCatalogSeedTests
             Assert.Equal(p.PictureUrl, p.Images.Single(i => i.IsPrimary).Url);
             Assert.Equal(["white", "pink", "beige", "olive"], p.GetColorOptions());
         });
-        Assert.Equal(6, products.Count(p => p.IsPersonalizable));
+        Assert.Equal(0, products.Count(p => p.IsPersonalizable));
     }
 
     [Fact]
@@ -56,7 +56,7 @@ public class NanaDecorCatalogSeedTests
         Assert.Equal(1, await context.ProductTypes.CountAsync(t => t.Name == "Lampe"));
         var existing = await context.Products.SingleAsync(p => p.Name == "Cumulis lampa");
         Assert.Equal("Postojeći opis", existing.Description);
-        Assert.Equal(98, await context.Products.CountAsync());
+        Assert.Equal(44, await context.Products.CountAsync());
     }
 
     [Fact]
@@ -72,8 +72,8 @@ public class NanaDecorCatalogSeedTests
         };
         var retained = new Product
         {
-            Name = "Saćasta vaza", Description = "Stari opis", Price = 1,
-            PictureUrl = "/brand/nana/products/decor/curved-vaza-studio.png", Brand = "Nana",
+            Name = "Cumulis lampa", Description = "Stari opis", Price = 1,
+            PictureUrl = "/brand/nana/products/decor/cumulis-lampa-studio.png", Brand = "Nana",
             ProductType = type, QuantityInStock = 7
         };
         retained.Images.Add(new ProductImage { Url = retained.PictureUrl, AltText = retained.Name, IsPrimary = true });
@@ -85,23 +85,83 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
         await NanaDecorCatalogSeed.SeedAsync(context);
 
-        Assert.Equal(98, await context.Products.CountAsync(p => p.Brand == "Nana"));
+        Assert.Equal(44, await context.Products.CountAsync(p => p.Brand == "Nana"));
         Assert.Equal(NanaDecorCatalogSeed.ArchivedBrand, (await context.Products.FindAsync(rejectedId))!.Brand);
         Assert.Equal(0, rejected.QuantityInStock);
         Assert.False(rejected.IsSuggested);
         Assert.Equal(retainedId, retained.Id);
         Assert.Equal(7, retained.QuantityInStock);
-        Assert.Equal("Vaze", retained.ProductType.Name);
+        Assert.Equal("Lampe", retained.ProductType.Name);
         Assert.True(retained.Price > 1);
         Assert.Equal(retained.PictureUrl, retained.Images.Single(i => i.IsPrimary).Url);
         Assert.Equal(retained.Images.Count, retained.Images.Select(i => i.Url).Distinct().Count());
-        Assert.EndsWith("curved-vaza-cover.jpg", retained.PictureUrl);
-        Assert.DoesNotContain(retained.Images, i => i.Url.EndsWith("curved-vaza-studio.png"));
+        Assert.EndsWith("cumulis-lampa-cover.jpg", retained.PictureUrl);
+        Assert.DoesNotContain(retained.Images, i => i.Url.EndsWith("cumulis-lampa-studio.png"));
     }
 
     [Theory]
     [InlineData("Rebrasta klizna kutija", "rebrasta-klizna-kutija-studio.webp")]
     [InlineData("Orašar", "orasar-studio.png")]
+    [InlineData("Ovalna tacna", "ovalna-tacna-cover.jpg")]
+    [InlineData("Mrežasta zdjela", "mrezasta-zdjela-cover.jpg")]
+    [InlineData("Mjesečeva posudica", "mjesec-posudica-cover.jpg")]
+    [InlineData("Kutija sa šarkom", "kutija-sarka-cover.jpg")]
+    [InlineData("Samoocjedna posudica za sapun", "posudica-sapun-cover.jpg")]
+    [InlineData("Zen podmetači", "podmetac-zen-cover.jpg")]
+    [InlineData("Biserni okvir", "biserni-okvir-cover.jpg")]
+    [InlineData("Mjehurasti pladanj", "pladanj-mjehurici-cover.jpg")]
+    [InlineData("Konus za prstenje", "konus-prstenje-cover.jpg")]
+    [InlineData("Japandi zidna vaza", "zidna-vaza-cover.jpg")]
+    [InlineData("Saćasta vaza", "curved-vaza-cover.jpg")]
+    [InlineData("Mačka posudica za sapun", "macka-sapun-cover.jpg")]
+    [InlineData("Stalak za ogrlice", "stalak-ogrlice-cover.jpg")]
+    [InlineData("Kutija s ladicama", "kutija-ladice-cover.jpg")]
+    [InlineData("Zidna saksija s pliticom", "zidna-saksija-plitica-cover.jpg")]
+    [InlineData("Podmetači s držačem", "podmetaci-set-cover.jpg")]
+    [InlineData("Čipkasti straničnik", "cipkasti-stranicnik-cover.jpg")]
+    [InlineData("Posudica srce", "posudica-srce-cover.jpg")]
+    [InlineData("Zidna kuka", "zidna-kuka-cover.jpg")]
+    [InlineData("Lampa od listića", "lisnata-lampa-cover.jpg")]
+    [InlineData("ZARA vaza", "zara-vaza-cover.jpg")]
+    [InlineData("Duga rebrasta saksija", "duga-saksija-cover.jpg")]
+    [InlineData("Rebrasta zdjela", "rebrasta-zdjela-cover.jpg")]
+    [InlineData("Saksije na drvenoj šipki", "saksija-na-sipki-cover.jpg")]
+    [InlineData("Zidni nosač za drvene šipke", "nosac-sipki-cover.jpg")]
+    [InlineData("Saksija od užeta", "saksija-uze-cover.jpg")]
+    [InlineData("Polica s kukicama za ključeve", "polica-kljucevi-cover.jpg")]
+    [InlineData("Postolje za biljke", "postolje-biljke-cover.jpg")]
+    [InlineData("Talasasta lampa", "valovita-lampa-cover.jpg")]
+    [InlineData("Torbica za četkice", "torbica-cetkice-cover.jpg")]
+    [InlineData("VØID DROP vaza", "void-drop-cover.jpg")]
+    [InlineData("Zephyr vaza", "zephyr-vaza-cover.jpg")]
+    [InlineData("Zidna saksija", "zidna-saksija-cover.jpg")]
+    [InlineData("Zidni držač za ključeve", "odlagaliste-kljucevi-cover.jpg")]
+    [InlineData("Zidni držač za reznice", "stanica-reznice-cover.jpg")]
+    [InlineData("Rebrasta čaša za četkice", "rebrasta-casa-cover.jpg")]
+    [InlineData("Pladanj Aura", "pladanj-aura-cover.jpg")]
+    [InlineData("Mrežasta čaša", "mrezasta-casa-cover.jpg")]
+    [InlineData("Jastučasta saksija", "jastucasta-saksija-cover.jpg")]
+    [InlineData("Kumo okvir", "kumo-okvir-cover.jpg")]
+    [InlineData("Japandi rebrasti pladanj", "pladanj-japandi-cover.jpg")]
+    [InlineData("Instax okvir", "instax-okvir-cover.jpg")]
+    [InlineData("Aurelia vaze", "aurelia-vaza-cover.jpg")]
+    [InlineData("Futrola za AirPods Pro 2", "futrola-airpods-cover.jpg")]
+    [InlineData("Rebrasta LED lampa", "rebrasta-led-lampa-cover.jpg")]
+    [InlineData("Rebrasta okrugla posudica", "rebrasta-okrugla-posudica-cover.jpg")]
+    [InlineData("Japandi jelka", "japandi-jelka-1.jpg")]
+    [InlineData("Kutija s uzorkom", "kutija-uzorak-cover.jpg")]
+    [InlineData("Japandi svijećnjaci", "japandi-svijecnjak-cover.jpg")]
+    [InlineData("Rebrasta kutija", "rebrasta-kutija-cover.jpg")]
+    [InlineData("Spiralni podmetači", "spirala-podmetaci-cover.jpg")]
+    [InlineData("Podmetači u obliku jelke", "jelka-podmetaci-cover.jpg")]
+    [InlineData("Ukras s imenom", "ukras-s-imenom-cover.jpg")]
+    [InlineData("Držač za salvete u obliku lista monstere", "monstera-salvete-cover.jpg")]
+    [InlineData("Rebrasta korpica", "rebrasti-pladanj-cover.jpg")]
+    [InlineData("Lampa na tronošcu", "tronozac-lampa-cover.jpg")]
+    [InlineData("Nordijski organizator", "nordijski-organizer-cover.jpg")]
+    [InlineData("Rebrasti organizator za kozmetiku", "rebrasti-organizer-kozmetika-cover.jpg")]
+    [InlineData("Rebrasta cvjetna posudica", "rebrasta-cvjetna-posudica-cover.jpg")]
+    [InlineData("Rebrasta kutijica", "rebrasta-kutijica-cover.jpg")]
     public async Task Seed_keeps_only_the_owner_rejected_product_withdrawn(string name, string image)
     {
         await using var context = CreateContext();
@@ -119,7 +179,7 @@ public class NanaDecorCatalogSeedTests
         await NanaDecorCatalogSeed.SeedAsync(context);
         await NanaDecorCatalogSeed.SeedAsync(context);
 
-        Assert.Equal(99, await context.Products.CountAsync());
+        Assert.Equal(45, await context.Products.CountAsync());
         Assert.Equal(id, product.Id);
         Assert.Equal(Product.ArchivedBrand, product.Brand);
         Assert.Equal(0, product.QuantityInStock);
@@ -151,7 +211,7 @@ public class NanaDecorCatalogSeedTests
         await context.SaveChangesAsync();
         await NanaDecorCatalogSeed.SeedAsync(context);
         Assert.Equal(5, product.QuantityInStock);
-        Assert.Equal(98, await context.Products.CountAsync());
+        Assert.Equal(44, await context.Products.CountAsync());
     }
 
     [Theory]
@@ -177,6 +237,54 @@ public class NanaDecorCatalogSeedTests
 
         Assert.IsType<NotFoundResult>((await controller.GetProduct(product.Id)).Result);
         Assert.IsType<NotFoundResult>((await controller.GetProductImages(product.Id)).Result);
+    }
+
+    [Fact]
+    public async Task Proofread_name_reuses_the_existing_id_and_stock()
+    {
+        await using var context = CreateContext();
+        var product = new Product
+        {
+            Name = "Rebrasti organizer za četkice", Description = "Stari opis", Price = 1,
+            PictureUrl = "/brand/nana/products/decor/rebrasti-organizer-cover.jpg",
+            Brand = "Nana", QuantityInStock = 7, ProductType = new ProductType { Name = "Lampe" }
+        };
+        context.Products.Add(product);
+        await context.SaveChangesAsync();
+        var id = product.Id;
+
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        await NanaDecorCatalogSeed.SeedAsync(context);
+
+        Assert.Equal(id, product.Id);
+        Assert.Equal("Rebrasti organizator za četkice", product.Name);
+        Assert.Equal(7, product.QuantityInStock);
+        Assert.Equal(44, await context.Products.CountAsync());
+    }
+
+    [Fact]
+    public async Task Curated_gallery_removes_rejected_source_photos_and_keeps_admin_uploads()
+    {
+        await using var context = CreateContext();
+        var product = new Product
+        {
+            Name = "Saksija u obliku mačke", Description = "Stari opis", Price = 1,
+            PictureUrl = "/brand/nana/products/decor/macka-saksija-studio.webp",
+            Brand = "Nana", ProductType = new ProductType { Name = "Lampe" }
+        };
+        product.Images.Add(new ProductImage { Url = product.PictureUrl, IsPrimary = true });
+        product.Images.Add(new ProductImage { Url = "/brand/nana/products/decor/macka-saksija-1.jpg" });
+        product.Images.Add(new ProductImage { Url = "/uploads/owner-photo.jpg" });
+        context.Products.Add(product);
+        await context.SaveChangesAsync();
+
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        await NanaDecorCatalogSeed.SeedAsync(context);
+
+        Assert.DoesNotContain(product.Images, i => i.Url.Contains("-studio.") || i.Url.EndsWith("macka-saksija-1.jpg"));
+        Assert.Contains(product.Images, i => i.Url == "/uploads/owner-photo.jpg");
+        Assert.Equal(product.PictureUrl, product.Images.Single(i => i.IsPrimary).Url);
+        Assert.Equal("Saksija u obliku mačke", product.Images.Single(i => i.IsPrimary).AltText);
     }
 
     private static StoreContext CreateContext()

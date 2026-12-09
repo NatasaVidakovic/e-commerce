@@ -1,7 +1,7 @@
 [
   {
     "name": "Cumulis lampa",
-    "description": "Rebrasto sjenilo na niskom postolju. Meko, toplo svjetlo za noćni ormarić ili policu. Uključeni su odgovarajući LED izvor, grlo i kabl; samo LED osvjetljenje.",
+    "description": "Lampa s rebrastim sjenilom i niskim postoljem za noćni ormarić ili policu. Uključeni su LED izvor svjetla, grlo i kabl. Koristi isključivo LED osvjetljenje.",
     "price": 69,
     "category": "Lampe",
     "slug": "cumulis-lampa",
@@ -11,35 +11,51 @@
     "suggested": true,
     "bestSelling": true,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "cumulis-lampa-cover.jpg",
+      "cumulis-lampa-1.jpg"
+    ]
   },
   {
     "name": "Lampa na tronošcu",
-    "description": "Fasetirano sjenilo na tri nožice. Kad svijetli, uzorak se nježno ocrta. Uključeni su odgovarajući LED izvor, grlo i kabl; samo LED osvjetljenje.",
+    "description": "Lampa sa sjenilom od geometrijskih ploha i postoljem s tri nožice. Uzorak se ističe kada je svjetlo uključeno. Uključeni su LED izvor svjetla, grlo i kabl. Koristi isključivo LED osvjetljenje.",
     "price": 68,
     "category": "Lampe",
     "slug": "tronozac-lampa",
     "imageCount": 1,
     "primaryImage": "tronozac-lampa-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "tronozac-lampa-cover.jpg",
+      "tronozac-lampa-1.jpg"
+    ]
   },
   {
     "name": "Rebrasta LED lampa",
-    "description": "Rebrasti cilindar s toplim LED svjetlom, za noćni ormarić ili policu. Uključeni su odgovarajući LED izvor, grlo i kabl; samo LED osvjetljenje.",
+    "description": "Cilindrična lampa s rebrastim sjenilom i toplim svjetlom za noćni ormarić ili policu. Uključeni su LED izvor svjetla, grlo i kabl. Koristi isključivo LED osvjetljenje.",
     "price": 60,
     "category": "Lampe",
     "slug": "rebrasta-led-lampa",
     "imageCount": 2,
     "primaryImage": "rebrasta-led-lampa-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-led-lampa-cover.jpg",
+      "rebrasta-led-lampa-1.jpg",
+      "rebrasta-led-lampa-2.jpg"
+    ]
   },
   {
     "name": "Lampa od listića",
@@ -52,26 +68,38 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "lisnata-lampa-cover.jpg",
+      "lisnata-lampa-1.jpg",
+      "lisnata-lampa-2.jpg"
+    ]
   },
   {
-    "name": "Valovita lampa",
-    "description": "Valovito sjenilo na rebrastom postolju. Topla, razigrana svjetlost. Uključeni su odgovarajući LED izvor, grlo i kabl; samo LED osvjetljenje.",
+    "name": "Talasasta lampa",
+    "description": "Lampa s talasastim sjenilom i rebrastim postoljem. Uključeni su LED izvor svjetla, grlo i kabl. Koristi isključivo LED osvjetljenje.",
     "price": 72,
     "category": "Lampe",
     "slug": "valovita-lampa",
     "imageCount": 2,
     "primaryImage": "valovita-lampa-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Valovita lampa"
+    ],
+    "galleryImages": [
+      "valovita-lampa-cover.jpg"
+    ]
   },
   {
     "name": "Origami lampica",
-    "description": "Mala origami lampica na tri nožice koja toplo svijetli uz LED čajnu svijeću.",
+    "description": "Mala lampica na tri nožice, sa sjenilom u stilu origamija. Svijetli uz LED čajnu svijeću.",
     "price": 25,
     "category": "Svijećnjaci",
     "slug": "origami-lampica",
@@ -81,7 +109,12 @@
     "suggested": false,
     "bestSelling": true,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "origami-lampica-cover.jpg",
+      "origami-lampica-1.jpg"
+    ]
   },
   {
     "name": "Saćasta vaza",
@@ -92,24 +125,35 @@
     "imageCount": 1,
     "primaryImage": "curved-vaza-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "curved-vaza-cover.jpg",
+      "curved-vaza-1.jpg"
+    ]
   },
   {
     "name": "Zephyr vaza",
-    "description": "Uska vaza za jedan cvijet, nježnih mekih krivina. Za suho cvijeće; za vodu koristiti stakleni umetak.",
+    "description": "Uska vaza za jedan cvijet. Za suvo cvijeće. Za upotrebu s vodom potreban je stakleni umetak.",
     "price": 22,
     "category": "Vaze",
     "slug": "zephyr-vaza",
     "imageCount": 2,
     "primaryImage": "zephyr-vaza-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "zephyr-vaza-cover.jpg",
+      "zephyr-vaza-1.jpg",
+      "zephyr-vaza-2.jpg"
+    ]
   },
   {
     "name": "ZARA vaza",
@@ -120,14 +164,19 @@
     "imageCount": 1,
     "primaryImage": "zara-vaza-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "zara-vaza-cover.jpg",
+      "zara-vaza-1.jpg"
+    ]
   },
   {
     "name": "Aurelia vaze",
-    "description": "Par skandinavskih rebrastih vaza u dvije visine. Za suho cvijeće; za vodu koristiti stakleni umetak.",
+    "description": "Par rebrastih vaza različitih visina. Za suvo cvijeće. Za upotrebu s vodom potreban je stakleni umetak.",
     "price": 45,
     "category": "Vaze",
     "slug": "aurelia-vaza",
@@ -136,12 +185,16 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "aurelia-vaza-cover.jpg"
+    ]
   },
   {
     "name": "Rebrasta vaza",
-    "description": "Trbušasta vaza s finim rebrima, jednostavna i topla. Za suho cvijeće; za vodu koristiti stakleni umetak.",
+    "description": "Zaobljena vaza s uskim otvorom i rebrastim zidovima. Za suvo cvijeće. Za upotrebu s vodom potreban je stakleni umetak.",
     "price": 29,
     "category": "Vaze",
     "slug": "rebrasta-vaza",
@@ -151,11 +204,15 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-vaza-cover.jpg"
+    ]
   },
   {
     "name": "Japandi set",
-    "description": "Mala rebrasta vaza, svijećnjak za čajnu svijeću i pladanj. Mirna japandi kompozicija. Za suho cvijeće; za vodu koristiti stakleni umetak.",
+    "description": "Set koji čine rebrasta vaza, svijećnjak za čajnu svijeću i pladanj. Za suvo cvijeće. Za upotrebu s vodom potreban je stakleni umetak.",
     "price": 35,
     "category": "Vaze",
     "slug": "japandi-set",
@@ -165,11 +222,16 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "japandi-set-cover.jpg",
+      "japandi-set-1.jpg"
+    ]
   },
   {
     "name": "Geometrijske saksije",
-    "description": "Tri male geometrijske saksije za sukulente. Ukrasna saksija za unutrašnju posudu; biljka nije uključena.",
+    "description": "Tri ukrasne saksije geometrijskog oblika za sukulente. Koriste se s unutrašnjom posudom. Biljke nisu uključene.",
     "price": 35,
     "category": "Saksije",
     "slug": "geometrijska-saksija",
@@ -179,7 +241,13 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "geometrijska-saksija-cover.jpg",
+      "geometrijska-saksija-1.jpg",
+      "geometrijska-saksija-2.jpg"
+    ]
   },
   {
     "name": "Duga rebrasta saksija",
@@ -192,12 +260,19 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "duga-saksija-cover.jpg",
+      "duga-saksija-1.jpg",
+      "duga-saksija-2.jpg",
+      "duga-saksija-3.jpg"
+    ]
   },
   {
-    "name": "Mačka saksija",
-    "description": "Saksija u obliku mačke koja se proteže. Za kaktuse i sukulente. Ukrasna saksija za unutrašnju posudu; biljka nije uključena.",
+    "name": "Saksija u obliku mačke",
+    "description": "Ukrasna saksija u obliku mačke koja se proteže, za kaktuse i sukulente. Koristi se s unutrašnjom posudom. Biljka nije uključena.",
     "price": 25,
     "category": "Saksije",
     "slug": "macka-saksija",
@@ -207,11 +282,18 @@
     "suggested": true,
     "bestSelling": true,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Mačka saksija"
+    ],
+    "galleryImages": [
+      "macka-saksija-cover.jpg",
+      "macka-saksija-2.jpg"
+    ]
   },
   {
     "name": "Zidna saksija",
-    "description": "Zidna saksija s art deco lukovima. Ukrasna saksija za unutrašnju posudu; biljka nije uključena.",
+    "description": "Ukrasna zidna saksija s uzorkom lukova. Koristi se s unutrašnjom posudom. Biljka nije uključena.",
     "price": 31,
     "category": "Zidne saksije",
     "slug": "zidna-saksija",
@@ -220,12 +302,17 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "zidna-saksija-cover.jpg",
+      "zidna-saksija-1.jpg"
+    ]
   },
   {
     "name": "Jastučasta saksija",
-    "description": "Mala saksija od tri mekana prstena, za sobno bilje. Ukrasna saksija za unutrašnju posudu; biljka nije uključena.",
+    "description": "Mala ukrasna saksija s tri zaobljena prstena, za sobne biljke. Koristi se s unutrašnjom posudom. Biljka nije uključena.",
     "price": 19,
     "category": "Saksije",
     "slug": "jastucasta-saksija",
@@ -234,8 +321,13 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "jastucasta-saksija-cover.jpg",
+      "jastucasta-saksija-1.jpg"
+    ]
   },
   {
     "name": "Rebrasta zdjela",
@@ -246,10 +338,16 @@
     "imageCount": 2,
     "primaryImage": "rebrasta-zdjela-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-zdjela-cover.jpg",
+      "rebrasta-zdjela-1.jpg",
+      "rebrasta-zdjela-2.jpg"
+    ]
   },
   {
     "name": "Mrežasta zdjela",
@@ -262,12 +360,18 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "mrezasta-zdjela-cover.jpg",
+      "mrezasta-zdjela-1.jpg",
+      "mrezasta-zdjela-2.jpg"
+    ]
   },
   {
     "name": "Okrugla posudica",
-    "description": "Plitka okrugla posudica valovitog ruba za nakit i sitnice.",
+    "description": "Plitka okrugla posudica talasaste ivice za nakit i sitnice.",
     "price": 15,
     "category": "Posudice i pladnjevi",
     "slug": "okrugla-posudica",
@@ -277,7 +381,12 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "okrugla-posudica-cover.jpg",
+      "okrugla-posudica-1.jpg"
+    ]
   },
   {
     "name": "Posudica srce",
@@ -289,27 +398,38 @@
     "primaryImage": "posudica-srce-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "posudica-srce-cover.jpg",
+      "posudica-srce-1.jpg"
+    ]
   },
   {
     "name": "Japandi svijećnjaci",
-    "description": "Dva rebrasta svijećnjaka za tanke LED svijeće, u dvije visine. Koristiti isključivo LED svijeće; otvoreni plamen nije pogodan za plastiku.",
+    "description": "Dva rebrasta svijećnjaka različitih visina za tanke LED svijeće. Koristi isključivo LED svijeće. Otvoreni plamen nije pogodan za plastiku.",
     "price": 25,
     "category": "Svijećnjaci",
     "slug": "japandi-svijecnjak",
     "imageCount": 2,
     "primaryImage": "japandi-svijecnjak-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "japandi-svijecnjak-cover.jpg",
+      "japandi-svijecnjak-1.jpg",
+      "japandi-svijecnjak-2.jpg"
+    ]
   },
   {
-    "name": "Svijećnjaci štapići",
-    "description": "Jednostavni svijećnjaci za LED svijeće, u dvije visine. Koristiti isključivo LED svijeće; otvoreni plamen nije pogodan za plastiku.",
+    "name": "Svijećnjaci za tanke svijeće",
+    "description": "Par svijećnjaka različitih visina za tanke LED svijeće. Koristi isključivo LED svijeće. Otvoreni plamen nije pogodan za plastiku.",
     "price": 22,
     "category": "Svijećnjaci",
     "slug": "svijecnjaci-stapici",
@@ -319,11 +439,18 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Svijećnjaci štapići"
+    ],
+    "galleryImages": [
+      "svijecnjaci-stapici-cover.jpg",
+      "svijecnjaci-stapici-1.jpg"
+    ]
   },
   {
-    "name": "Rebrasta jelka lampa",
-    "description": "Bijela jelka u slojevitim rebrima, kao ukras ili lampa s LED svjetlom.",
+    "name": "Rebrasta jelka s LED svjetlom",
+    "description": "Rebrasta jelka koja služi kao ukras ili lampa s LED svjetlom.",
     "price": 49,
     "category": "Lampe",
     "slug": "rebrasta-jelka",
@@ -333,25 +460,37 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Rebrasta jelka lampa"
+    ],
+    "galleryImages": [
+      "rebrasta-jelka-cover.jpg",
+      "rebrasta-jelka-1.jpg",
+      "rebrasta-jelka-2.jpg"
+    ]
   },
   {
     "name": "Japandi jelka",
-    "description": "Mala jelka u tri sloja finih rebara, za policu ili prazničnu trpezu.",
+    "description": "Mala rebrasta jelka s tri nivoa za policu ili praznični sto.",
     "price": 19,
     "category": "Novogodišnji ukrasi",
     "slug": "japandi-jelka",
     "imageCount": 1,
-    "primaryImage": "japandi-jelka-cover.jpg",
+    "primaryImage": "japandi-jelka-1.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "japandi-jelka-1.jpg"
+    ]
   },
   {
     "name": "Spiralna jelka",
-    "description": "Skulpturalna spiralna jelka za LED čajnu svijeću.",
+    "description": "Ukrasna jelka spiralnog oblika za LED čajnu svijeću.",
     "price": 25,
     "category": "Svijećnjaci",
     "slug": "spiralna-jelka",
@@ -361,11 +500,15 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "spiralna-jelka-1.jpg"
+    ]
   },
   {
     "name": "Origami zvijezda",
-    "description": "Ukras koji izgleda kao presavijena papirna zvijezda. Za jelku ili prozor.",
+    "description": "Ukras u obliku presavijene zvijezde, za jelku ili prozor.",
     "price": 9,
     "category": "Novogodišnji ukrasi",
     "slug": "origami-zvijezde",
@@ -375,11 +518,16 @@
     "suggested": false,
     "bestSelling": true,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "origami-zvijezde-cover.jpg",
+      "origami-zvijezde-1.jpg"
+    ]
   },
   {
     "name": "Čipkasta pahulja",
-    "description": "Okrugla čipkasta 3D pahulja za jelku.",
+    "description": "Okrugli ukras s čipkastim uzorkom pahulje, za jelku.",
     "price": 9,
     "category": "Novogodišnji ukrasi",
     "slug": "cipkasta-pahulja",
@@ -389,11 +537,16 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "cipkasta-pahulja-cover.jpg",
+      "cipkasta-pahulja-1.jpg"
+    ]
   },
   {
     "name": "Zvjezdasta pahulja",
-    "description": "3D pahulja u obliku zvijezde, za jelku ili prozor.",
+    "description": "Ukras u obliku zvjezdaste pahulje, za jelku ili prozor.",
     "price": 9,
     "category": "Novogodišnji ukrasi",
     "slug": "zvjezdasta-pahulja",
@@ -403,7 +556,12 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "zvjezdasta-pahulja-cover.jpg",
+      "zvjezdasta-pahulja-1.jpg"
+    ]
   },
   {
     "name": "Orašar",
@@ -417,7 +575,13 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "orasar-studio.png",
+      "orasar-1.jpg",
+      "orasar-2.jpg"
+    ]
   },
   {
     "name": "Jelen",
@@ -431,7 +595,12 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "jelen-studio.png",
+      "jelen-1.jpg"
+    ]
   },
   {
     "name": "Meda s kapom",
@@ -445,7 +614,13 @@
     "suggested": false,
     "bestSelling": true,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "meda-kapa-studio.png",
+      "meda-kapa-1.jpg",
+      "meda-kapa-2.jpg"
+    ]
   },
   {
     "name": "Anđeo svijećnjak",
@@ -459,11 +634,16 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "andjeo-svijecnjak-studio.png",
+      "andjeo-svijecnjak-1.jpg"
+    ]
   },
   {
-    "name": "Listić posudice",
-    "description": "Dvije bijele posudice u obliku lista za prstenje, minđuše i sitnice.",
+    "name": "Posudice u obliku lista",
+    "description": "Dvije posudice u obliku lista za prstenje, minđuše i sitnice.",
     "price": 19,
     "category": "Posudice i pladnjevi",
     "slug": "listic-posudice",
@@ -473,11 +653,19 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Listić posudice"
+    ],
+    "galleryImages": [
+      "listic-posudice-cover.jpg",
+      "listic-posudice-1.jpg",
+      "listic-posudice-2.jpg"
+    ]
   },
   {
     "name": "Rebrasta kutija",
-    "description": "Okrugla rebrasta kutija s poklopcem. Za nakit i male uspomene.",
+    "description": "Okrugla rebrasta kutija s poklopcem za nakit i sitnice.",
     "price": 43,
     "category": "Kutije",
     "slug": "rebrasta-kutija",
@@ -485,9 +673,15 @@
     "primaryImage": "rebrasta-kutija-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-kutija-cover.jpg",
+      "rebrasta-kutija-1.jpg",
+      "rebrasta-kutija-2.jpg"
+    ]
   },
   {
     "name": "Kutija s ladicama",
@@ -500,8 +694,14 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "kutija-ladice-cover.jpg",
+      "kutija-ladice-1.jpg",
+      "kutija-ladice-2.jpg"
+    ]
   },
   {
     "name": "Stalak za ogrlice",
@@ -512,10 +712,16 @@
     "imageCount": 2,
     "primaryImage": "stalak-ogrlice-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "stalak-ogrlice-cover.jpg",
+      "stalak-ogrlice-1.jpg",
+      "stalak-ogrlice-2.jpg"
+    ]
   },
   {
     "name": "Konus za prstenje",
@@ -527,23 +733,34 @@
     "primaryImage": "konus-prstenje-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "konus-prstenje-cover.jpg",
+      "konus-prstenje-1.jpg",
+      "konus-prstenje-2.jpg"
+    ]
   },
   {
     "name": "Rebrasta kutijica",
-    "description": "Duguljasta rebrasta kutijica s poklopcem, za sitnice.",
+    "description": "Duguljasta rebrasta kutijica s poklopcem za sitnice.",
     "price": 38,
     "category": "Kutije",
     "slug": "rebrasta-kutijica",
     "imageCount": 1,
     "primaryImage": "rebrasta-kutijica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-kutijica-cover.jpg",
+      "rebrasta-kutijica-1.jpg"
+    ]
   },
   {
     "name": "Kutija s uzorkom",
@@ -556,8 +773,14 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "kutija-uzorak-cover.jpg",
+      "kutija-uzorak-1.jpg",
+      "kutija-uzorak-2.jpg"
+    ]
   },
   {
     "name": "Kutija sa šarkom",
@@ -570,26 +793,37 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "kutija-sarka-cover.jpg",
+      "kutija-sarka-1.jpg",
+      "kutija-sarka-2.jpg"
+    ]
   },
   {
     "name": "Rebrasta čaša za četkice",
-    "description": "Bijela čaša s mekim rebrima za četkice za šminku ili olovke.",
+    "description": "Rebrasta čaša za četkice za šminku ili olovke.",
     "price": 19,
     "category": "Nakit i kozmetika",
     "slug": "rebrasta-casa",
     "imageCount": 2,
     "primaryImage": "rebrasta-casa-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-casa-cover.jpg",
+      "rebrasta-casa-1.jpg"
+    ]
   },
   {
     "name": "Torbica za četkice",
-    "description": "Držač za četkice u obliku torbice s vezicom. Razigran detalj za toaletni stolić.",
+    "description": "Držač za četkice u obliku torbice s vezicom, za toaletni sto.",
     "price": 29,
     "category": "Nakit i kozmetika",
     "slug": "torbica-cetkice",
@@ -598,22 +832,36 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "torbica-cetkice-cover.jpg",
+      "torbica-cetkice-1.jpg",
+      "torbica-cetkice-2.jpg"
+    ]
   },
   {
-    "name": "Nordijski organizer",
-    "description": "Rebrasti organizer s tri pregrade za kozmetiku, četkice i sitnice.",
+    "name": "Nordijski organizator",
+    "description": "Rebrasti organizator s tri pregrade za kozmetiku, četkice i sitnice.",
     "price": 39,
     "category": "Nakit i kozmetika",
     "slug": "nordijski-organizer",
     "imageCount": 2,
     "primaryImage": "nordijski-organizer-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Nordijski organizer"
+    ],
+    "galleryImages": [
+      "nordijski-organizer-cover.jpg",
+      "nordijski-organizer-1.jpg",
+      "nordijski-organizer-2.jpg"
+    ]
   },
   {
     "name": "Kutija za vatu i štapiće",
@@ -627,11 +875,18 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "organizer-vata-cover.jpg",
+      "organizer-vata-1.jpg",
+      "organizer-vata-2.jpg",
+      "organizer-vata-3.jpg"
+    ]
   },
   {
-    "name": "Rebrasti organizer za četkice",
-    "description": "Pravougaoni rebrasti organizer za četkice i olovke.",
+    "name": "Rebrasti organizator za četkice",
+    "description": "Pravougaoni rebrasti držač za četkice i olovke.",
     "price": 25,
     "category": "Nakit i kozmetika",
     "slug": "rebrasti-organizer",
@@ -641,25 +896,40 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Rebrasti organizer za četkice"
+    ],
+    "galleryImages": [
+      "rebrasti-organizer-cover.jpg",
+      "rebrasti-organizer-1.jpg",
+      "rebrasti-organizer-2.jpg"
+    ]
   },
   {
-    "name": "Balerina za gumice",
-    "description": "Stalak za gumice za kosu u obliku balerine.",
+    "name": "Stalak za gumice u obliku balerine",
+    "description": "Stalak u obliku balerine za gumice za kosu.",
     "price": 25,
     "category": "Nakit i kozmetika",
     "slug": "balerina-gumice",
     "imageCount": 2,
-    "primaryImage": "balerina-gumice-cover.jpg",
+    "primaryImage": "balerina-gumice-2.jpg",
     "personalizable": false,
     "suggested": true,
     "bestSelling": true,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Balerina za gumice"
+    ],
+    "galleryImages": [
+      "balerina-gumice-2.jpg",
+      "balerina-gumice-1.jpg"
+    ]
   },
   {
     "name": "Stalak za gumice",
-    "description": "Jednostavan stalak za gumice i trakice za kosu.",
+    "description": "Stalak za gumice i trake za kosu.",
     "price": 15,
     "category": "Nakit i kozmetika",
     "slug": "stalak-gumice",
@@ -669,7 +939,13 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "stalak-gumice-cover.jpg",
+      "stalak-gumice-1.jpg",
+      "stalak-gumice-2.jpg"
+    ]
   },
   {
     "name": "Biserni okvir",
@@ -680,14 +956,19 @@
     "imageCount": 1,
     "primaryImage": "biserni-okvir-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "biserni-okvir-cover.jpg",
+      "biserni-okvir-1.jpg"
+    ]
   },
   {
     "name": "Instax okvir",
-    "description": "Okvir s mjehurićima za Instax Mini fotografije, sa stalkom ili magnetima.",
+    "description": "Okvir s ukrasnim ispupčenjima za Instax Mini fotografije. Postavlja se na stalak ili magnete.",
     "price": 15,
     "category": "Okviri za slike",
     "slug": "instax-okvir",
@@ -696,12 +977,18 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "instax-okvir-cover.jpg",
+      "instax-okvir-1.jpg",
+      "instax-okvir-2.jpg"
+    ]
   },
   {
-    "name": "Srce za polaroid",
-    "description": "Mali stalak u obliku srca koji drži polaroid fotografiju.",
+    "name": "Držač za fotografije u obliku srca",
+    "description": "Mali stalak u obliku srca za polaroid fotografiju.",
     "price": 9,
     "category": "Okviri za slike",
     "slug": "srce-polaroid",
@@ -711,11 +998,17 @@
     "suggested": false,
     "bestSelling": true,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Srce za polaroid"
+    ],
+    "galleryImages": [
+      "srce-polaroid-cover.jpg"
+    ]
   },
   {
     "name": "Kumo okvir",
-    "description": "Rebrasti japandi okvir za fotografiju 10 × 15 cm.",
+    "description": "Rebrasti okvir za fotografiju formata 10 × 15 cm.",
     "price": 29,
     "category": "Okviri za slike",
     "slug": "kumo-okvir",
@@ -724,8 +1017,13 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "kumo-okvir-cover.jpg",
+      "kumo-okvir-1.jpg"
+    ]
   },
   {
     "name": "Polarni medvjed",
@@ -739,7 +1037,13 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "polarni-medvjed-studio.png",
+      "polarni-medvjed-1.jpg",
+      "polarni-medvjed-2.jpg"
+    ]
   },
   {
     "name": "Mali meda",
@@ -753,7 +1057,13 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "mali-meda-studio.png",
+      "mali-meda-1.jpg",
+      "mali-meda-2.jpg"
+    ]
   },
   {
     "name": "Flusso skulptura",
@@ -767,11 +1077,17 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "flusso-skulptura-studio.png",
+      "flusso-skulptura-1.jpg",
+      "flusso-skulptura-2.jpg"
+    ]
   },
   {
     "name": "Stalak za slušalice",
-    "description": "Organska, blago zakrivljena forma koja drži slušalice uredno na stolu.",
+    "description": "Blago zakrivljen stalak za odlaganje slušalica na stolu.",
     "price": 49,
     "category": "Radni sto",
     "slug": "stalak-slusalice",
@@ -781,11 +1097,17 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "stalak-slusalice-cover.jpg",
+      "stalak-slusalice-1.jpg",
+      "stalak-slusalice-2.jpg"
+    ]
   },
   {
-    "name": "Maca stalak za telefon",
-    "description": "Bijeli stalak za telefon s mačjim licem. Jednostavan, iz jednog komada.",
+    "name": "Stalak za telefon s mačkom",
+    "description": "Stalak za telefon s mačjim licem, izrađen iz jednog komada.",
     "price": 19,
     "category": "Radni sto",
     "slug": "maca-stalak-telefon",
@@ -795,11 +1117,19 @@
     "suggested": false,
     "bestSelling": true,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Maca stalak za telefon"
+    ],
+    "galleryImages": [
+      "maca-stalak-telefon-cover.jpg",
+      "maca-stalak-telefon-1.jpg",
+      "maca-stalak-telefon-2.jpg"
+    ]
   },
   {
-    "name": "Mašna stalak za telefon",
-    "description": "Stalak za telefon u obliku mašne. Nježan detalj za radni sto.",
+    "name": "Stalak za telefon s mašnom",
+    "description": "Stalak za telefon u obliku mašne, za radni sto.",
     "price": 19,
     "category": "Radni sto",
     "slug": "masna-stalak-telefon",
@@ -809,11 +1139,18 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Mašna stalak za telefon"
+    ],
+    "galleryImages": [
+      "masna-stalak-telefon-cover.jpg",
+      "masna-stalak-telefon-2.jpg"
+    ]
   },
   {
     "name": "Stalak za tablet",
-    "description": "Mekan luk koji drži tablet uspravno, za gledanje, crtanje i recepte.",
+    "description": "Lučni stalak koji drži tablet uspravno tokom gledanja, crtanja ili čitanja recepata.",
     "price": 35,
     "category": "Radni sto",
     "slug": "stalak-tablet",
@@ -823,11 +1160,16 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "stalak-tablet-cover.jpg",
+      "stalak-tablet-1.jpg"
+    ]
   },
   {
     "name": "Futrola za AirPods Pro 2",
-    "description": "Lagana futrola sa saćastom teksturom za AirPods Pro 2.",
+    "description": "Lagana futrola sa saćastim uzorkom za AirPods Pro 2.",
     "price": 15,
     "category": "Radni sto",
     "slug": "futrola-airpods",
@@ -836,26 +1178,41 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "futrola-airpods-cover.jpg",
+      "futrola-airpods-1.jpg",
+      "futrola-airpods-2.jpg"
+    ]
   },
   {
-    "name": "Spirala podmetači",
-    "description": "Okrugli podmetači od dvije spirale koje se prepliću, s malim postoljem. Set od četiri podmetača s pripadajućim držačem.",
+    "name": "Spiralni podmetači",
+    "description": "Set od četiri podmetača s držačem. Svaki podmetač čine dvije isprepletene spirale.",
     "price": 29,
     "category": "Podmetači",
     "slug": "spirala-podmetaci",
     "imageCount": 3,
     "primaryImage": "spirala-podmetaci-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Spirala podmetači"
+    ],
+    "galleryImages": [
+      "spirala-podmetaci-cover.jpg",
+      "spirala-podmetaci-1.jpg",
+      "spirala-podmetaci-2.jpg",
+      "spirala-podmetaci-3.jpg"
+    ]
   },
   {
-    "name": "Monstera podmetači",
-    "description": "Podmetači u obliku lista monstere, složeni u malu saksiju. Set od četiri podmetača s pripadajućim držačem.",
+    "name": "Podmetači u obliku lista monstere",
+    "description": "Set od četiri podmetača u obliku lista monstere. Odlažu se u pripadajući držač u obliku saksije.",
     "price": 35,
     "category": "Podmetači",
     "slug": "monstera-podmetaci",
@@ -865,11 +1222,19 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Monstera podmetači"
+    ],
+    "galleryImages": [
+      "monstera-podmetaci-cover.jpg",
+      "monstera-podmetaci-1.jpg",
+      "monstera-podmetaci-2.jpg"
+    ]
   },
   {
-    "name": "Jelka podmetači",
-    "description": "Podmetači koji se slažu u jelku sa zvjezdicom. Praznični detalj za trpezu. Set od četiri podmetača s pripadajućim držačem.",
+    "name": "Podmetači u obliku jelke",
+    "description": "Set od četiri podmetača s držačem koji, kada je složen, ima oblik jelke sa zvjezdicom.",
     "price": 35,
     "category": "Podmetači",
     "slug": "jelka-podmetaci",
@@ -877,9 +1242,16 @@
     "primaryImage": "jelka-podmetaci-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Jelka podmetači"
+    ],
+    "galleryImages": [
+      "jelka-podmetaci-cover.jpg",
+      "jelka-podmetaci-1.jpg"
+    ]
   },
   {
     "name": "Zen podmetači",
@@ -890,10 +1262,16 @@
     "imageCount": 2,
     "primaryImage": "podmetac-zen-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "podmetac-zen-cover.jpg",
+      "podmetac-zen-1.jpg",
+      "podmetac-zen-2.jpg"
+    ]
   },
   {
     "name": "Podmetači s držačem",
@@ -906,8 +1284,14 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "podmetaci-set-cover.jpg",
+      "podmetaci-set-1.jpg",
+      "podmetaci-set-2.jpg"
+    ]
   },
   {
     "name": "Cvjetni podmetač",
@@ -921,11 +1305,16 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "cvjetni-podmetac-cover.jpg",
+      "cvjetni-podmetac-1.jpg"
+    ]
   },
   {
     "name": "Cvjetni straničnici",
-    "description": "Četiri straničnika-spajalice s cvijetom na vrhu. Lagani i nježni.",
+    "description": "Četiri spajalice s cvijetom na vrhu za obilježavanje stranica u knjizi ili planeru.",
     "price": 12,
     "category": "Straničnici",
     "slug": "cvjetni-stranicnici",
@@ -935,7 +1324,13 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "cvjetni-stranicnici-cover.jpg",
+      "cvjetni-stranicnici-1.jpg",
+      "cvjetni-stranicnici-2.jpg"
+    ]
   },
   {
     "name": "Čipkasti straničnik",
@@ -948,8 +1343,13 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "cipkasti-stranicnik-cover.jpg",
+      "cipkasti-stranicnik-1.jpg"
+    ]
   },
   {
     "name": "Slovo s imenom",
@@ -963,7 +1363,11 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "slovo-ime-1.jpg"
+    ]
   },
   {
     "name": "Ime u pisanim slovima",
@@ -977,7 +1381,12 @@
     "suggested": false,
     "bestSelling": true,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "ime-ukras-studio.png",
+      "ime-ukras-1.jpg"
+    ]
   },
   {
     "name": "Ime za policu",
@@ -991,21 +1400,30 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "ime-bijelo-studio.png",
+      "ime-bijelo-1.jpg"
+    ]
   },
   {
     "name": "Ukras s imenom",
-    "description": "Okrugli novogodišnji ukras s imenom koje upisuješ, iz jednog komada.",
+    "description": "Okrugli novogodišnji ukras s imenom po tvom izboru, izrađen iz jednog komada.",
     "price": 12,
     "category": "Novogodišnji ukrasi",
     "slug": "ukras-s-imenom",
     "imageCount": 2,
     "primaryImage": "ukras-s-imenom-cover.jpg",
     "personalizable": true,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "ukras-s-imenom-cover.jpg"
+    ]
   },
   {
     "name": "Držač za olovke s imenom",
@@ -1019,7 +1437,12 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "drzac-olovke-ime-1.jpg",
+      "drzac-olovke-ime-2.jpg"
+    ]
   },
   {
     "name": "Topper za tortu s imenom",
@@ -1033,7 +1456,12 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "topper-ime-studio.png",
+      "topper-ime-1.jpg"
+    ]
   },
   {
     "name": "Ovalna tacna",
@@ -1044,10 +1472,14 @@
     "imageCount": 0,
     "primaryImage": "ovalna-tacna-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "ovalna-tacna-cover.jpg"
+    ]
   },
   {
     "name": "Mjesečeva posudica",
@@ -1058,10 +1490,14 @@
     "imageCount": 0,
     "primaryImage": "mjesec-posudica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "mjesec-posudica-cover.jpg"
+    ]
   },
   {
     "name": "Rebrasta klizna kutija",
@@ -1075,11 +1511,15 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": false,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-klizna-kutija-studio.webp"
+    ]
   },
   {
     "name": "Rebrasta kvadratna posudica",
-    "description": "Kvadratna posudica za nakit i sitnice, s rebrastim stranicama i zaobljenim uglovima.",
+    "description": "Kvadratna posudica za nakit i sitnice, s rebrastim zidovima i zaobljenim uglovima.",
     "price": 15,
     "category": "Posudice i pladnjevi",
     "slug": "rebrasta-kvadratna-posudica",
@@ -1089,35 +1529,47 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": 12
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-kvadratna-posudica-cover.jpg"
+    ]
   },
   {
     "name": "Rebrasta okrugla posudica",
-    "description": "Okrugla rebrasta posudica za svakodnevne male predmete. Posudice se mogu slagati.",
+    "description": "Okrugla rebrasta posudica za nakit i sitnice. Više posudica može se složiti jedna na drugu.",
     "price": 15,
     "category": "Posudice i pladnjevi",
     "slug": "rebrasta-okrugla-posudica",
     "imageCount": 0,
     "primaryImage": "rebrasta-okrugla-posudica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-okrugla-posudica-cover.jpg"
+    ]
   },
   {
     "name": "Rebrasta cvjetna posudica",
-    "description": "Posudica s pet blagih latica i finim rebrima. Za nakit na toaletnom stoliću.",
+    "description": "Rebrasta posudica u obliku cvijeta s pet latica, za nakit i sitnice.",
     "price": 15,
     "category": "Posudice i pladnjevi",
     "slug": "rebrasta-cvjetna-posudica",
     "imageCount": 0,
     "primaryImage": "rebrasta-cvjetna-posudica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": 12
+    "isActive": false,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasta-cvjetna-posudica-cover.jpg"
+    ]
   },
   {
     "name": "Zidna saksija s pliticom",
@@ -1128,10 +1580,16 @@
     "imageCount": 2,
     "primaryImage": "zidna-saksija-plitica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "zidna-saksija-plitica-cover.jpg",
+      "zidna-saksija-plitica-1.jpg",
+      "zidna-saksija-plitica-2.jpg"
+    ]
   },
   {
     "name": "Saksije na drvenoj šipki",
@@ -1142,10 +1600,16 @@
     "imageCount": 2,
     "primaryImage": "saksija-na-sipki-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "saksija-na-sipki-cover.jpg",
+      "saksija-na-sipki-1.jpg",
+      "saksija-na-sipki-2.jpg"
+    ]
   },
   {
     "name": "Japandi zidna vaza",
@@ -1158,8 +1622,14 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "zidna-vaza-cover.jpg",
+      "zidna-vaza-1.jpg",
+      "zidna-vaza-2.jpg"
+    ]
   },
   {
     "name": "Zidni nosač za drvene šipke",
@@ -1172,12 +1642,17 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "nosac-sipki-cover.jpg",
+      "nosac-sipki-1.jpg"
+    ]
   },
   {
-    "name": "Zidna stanica za reznice",
-    "description": "Mala zidna kocka s epruvetom za reznice biljaka. Kači se na ekser ili magnet.",
+    "name": "Zidni držač za reznice",
+    "description": "Mali zidni držač s epruvetom za reznice biljaka. Postavlja se na ekser ili magnet.",
     "price": 15,
     "category": "Zidne saksije",
     "slug": "stanica-reznice",
@@ -1186,8 +1661,14 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [
+      "Zidna stanica za reznice"
+    ],
+    "galleryImages": [
+      "stanica-reznice-cover.jpg"
+    ]
   },
   {
     "name": "Saksija od užeta",
@@ -1200,12 +1681,18 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "saksija-uze-cover.jpg",
+      "saksija-uze-1.jpg",
+      "saksija-uze-2.jpg"
+    ]
   },
   {
     "name": "Postolje za biljke",
-    "description": "Jednostavno okruglo postolje za saksiju, u dvije visine.",
+    "description": "Okruglo postolje za saksiju, dostupno u dvije visine.",
     "price": 35,
     "category": "Saksije",
     "slug": "postolje-biljke",
@@ -1214,12 +1701,17 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "postolje-biljke-cover.jpg",
+      "postolje-biljke-1.jpg"
+    ]
   },
   {
     "name": "Lučni držač za salvete",
-    "description": "Držač za salvete od mekih lukova.",
+    "description": "Držač za salvete u obliku složenih lukova.",
     "price": 19,
     "category": "Kuhinja i kupatilo",
     "slug": "lucni-salvete",
@@ -1229,10 +1721,14 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": null
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "lucni-salvete-cover.jpg"
+    ]
   },
   {
-    "name": "Monstera držač za salvete",
+    "name": "Držač za salvete u obliku lista monstere",
     "description": "Držač za salvete u obliku lista monstere.",
     "price": 22,
     "category": "Kuhinja i kupatilo",
@@ -1242,12 +1738,19 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [
+      "Monstera držač za salvete"
+    ],
+    "galleryImages": [
+      "monstera-salvete-cover.jpg",
+      "monstera-salvete-1.jpg"
+    ]
   },
   {
     "name": "Rebrasta kutija za maramice",
-    "description": "Rebrasta kutija za papirne maramice, čistih linija.",
+    "description": "Rebrasta kutija za papirne maramice.",
     "price": 35,
     "category": "Kuhinja i kupatilo",
     "slug": "kutija-maramice",
@@ -1257,7 +1760,12 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": null
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "kutija-maramice-cover.jpg",
+      "kutija-maramice-1.jpg"
+    ]
   },
   {
     "name": "Samoocjedna posudica za sapun",
@@ -1269,9 +1777,15 @@
     "primaryImage": "posudica-sapun-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "posudica-sapun-cover.jpg",
+      "posudica-sapun-1.jpg",
+      "posudica-sapun-2.jpg"
+    ]
   },
   {
     "name": "Mačka posudica za sapun",
@@ -1284,8 +1798,13 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "macka-sapun-cover.jpg",
+      "macka-sapun-1.jpg"
+    ]
   },
   {
     "name": "Pladanj Aura",
@@ -1296,10 +1815,14 @@
     "imageCount": 2,
     "primaryImage": "pladanj-aura-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "pladanj-aura-cover.jpg"
+    ]
   },
   {
     "name": "Mjehurasti pladanj",
@@ -1312,12 +1835,18 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "pladanj-mjehurici-cover.jpg",
+      "pladanj-mjehurici-1.jpg",
+      "pladanj-mjehurici-2.jpg"
+    ]
   },
   {
     "name": "Japandi rebrasti pladanj",
-    "description": "Duguljasti pladanj s finim rebrima, za sto, kupatilo ili predsoblje.",
+    "description": "Duguljasti rebrasti pladanj za sitnice u kupatilu ili predsoblju.",
     "price": 25,
     "category": "Posudice i pladnjevi",
     "slug": "pladanj-japandi",
@@ -1326,12 +1855,18 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "pladanj-japandi-cover.jpg",
+      "pladanj-japandi-1.jpg",
+      "pladanj-japandi-2.jpg"
+    ]
   },
   {
-    "name": "Ovalni valoviti pladanj",
-    "description": "Plitki ovalni pladanj valovitog ruba.",
+    "name": "Ovalni pladanj talasaste ivice",
+    "description": "Plitki ovalni pladanj talasaste ivice.",
     "price": 22,
     "category": "Posudice i pladnjevi",
     "slug": "pladanj-ovalni",
@@ -1341,11 +1876,19 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": null
+    "restoreQuantityInStock": null,
+    "previousNames": [
+      "Ovalni valoviti pladanj"
+    ],
+    "galleryImages": [
+      "pladanj-ovalni-cover.jpg",
+      "pladanj-ovalni-1.jpg",
+      "pladanj-ovalni-2.jpg"
+    ]
   },
   {
     "name": "Rebrasta korpica",
-    "description": "Kvadratna rebrasta korpica za kozmetiku ili sitnice.",
+    "description": "Kvadratna rebrasta korpica za kozmetiku i sitnice.",
     "price": 29,
     "category": "Nakit i kozmetika",
     "slug": "rebrasti-pladanj",
@@ -1354,8 +1897,13 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasti-pladanj-cover.jpg",
+      "rebrasti-pladanj-2.jpg"
+    ]
   },
   {
     "name": "Bloom zdjelica",
@@ -1369,11 +1917,17 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": null
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "bloom-zdjelica-cover.jpg",
+      "bloom-zdjelica-1.jpg",
+      "bloom-zdjelica-2.jpg"
+    ]
   },
   {
     "name": "Svjetleća kugla",
-    "description": "Glatka kugla koja toplo svijetli uz LED čajnu svijeću.",
+    "description": "Glatka ukrasna kugla koja svijetli uz LED čajnu svijeću.",
     "price": 19,
     "category": "Svijećnjaci",
     "slug": "svjetleca-kugla",
@@ -1383,11 +1937,16 @@
     "suggested": true,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": null
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "svjetleca-kugla-cover.jpg",
+      "svjetleca-kugla-2.jpg"
+    ]
   },
   {
     "name": "Rebrasti svijećnjak za čajnu svijeću",
-    "description": "Nizak rebrasti svijećnjak za LED čajnu svijeću.",
+    "description": "Nizak rebrasti držač za LED čajnu svijeću.",
     "price": 9,
     "category": "Svijećnjaci",
     "slug": "rebrasti-cajni-svijecnjak",
@@ -1397,25 +1956,35 @@
     "suggested": false,
     "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": null
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "rebrasti-cajni-svijecnjak-cover.jpg",
+      "rebrasti-cajni-svijecnjak-1.jpg"
+    ]
   },
   {
     "name": "VØID DROP vaza",
-    "description": "Vaza u obliku kapi s otvorom; u udubljenje stane pladanj za mirisni štapić ili LED svijeću.",
+    "description": "Vaza u obliku kapi. U udubljenje može da se postavi pladanj za mirisni štapić ili LED svijeću.",
     "price": 39,
     "category": "Vaze",
     "slug": "void-drop",
     "imageCount": 2,
     "primaryImage": "void-drop-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "void-drop-cover.jpg",
+      "void-drop-1.jpg"
+    ]
   },
   {
     "name": "Polica s kukicama za ključeve",
-    "description": "Mala zidna polica s kukicama za ključeve i naočale.",
+    "description": "Mala zidna polica s kukicama za ključeve i naočare.",
     "price": 29,
     "category": "Zidni nosači",
     "slug": "polica-kljucevi",
@@ -1424,12 +1993,18 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "polica-kljucevi-cover.jpg",
+      "polica-kljucevi-1.jpg",
+      "polica-kljucevi-2.jpg"
+    ]
   },
   {
-    "name": "Odlagalište za ključeve",
-    "description": "Zidni držač s kukicama i pliticom za ključeve i sitnice iz džepa.",
+    "name": "Zidni držač za ključeve",
+    "description": "Zidni držač s kukicama i plitkom posudicom za ključeve i sitnice iz džepa.",
     "price": 25,
     "category": "Zidni nosači",
     "slug": "odlagaliste-kljucevi",
@@ -1438,8 +2013,16 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [
+      "Odlagalište za ključeve"
+    ],
+    "galleryImages": [
+      "odlagaliste-kljucevi-cover.jpg",
+      "odlagaliste-kljucevi-1.jpg",
+      "odlagaliste-kljucevi-2.jpg"
+    ]
   },
   {
     "name": "Zidna kuka",
@@ -1451,13 +2034,18 @@
     "primaryImage": "zidna-kuka-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "zidna-kuka-cover.jpg",
+      "zidna-kuka-1.jpg"
+    ]
   },
   {
-    "name": "Rebrasti organizer za kozmetiku",
-    "description": "Duguljasti rebrasti organizer za kreme i kozmetiku.",
+    "name": "Rebrasti organizator za kozmetiku",
+    "description": "Duguljasti rebrasti organizator za kreme i kozmetiku.",
     "price": 25,
     "category": "Nakit i kozmetika",
     "slug": "rebrasti-organizer-kozmetika",
@@ -1466,12 +2054,19 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
-    "restoreQuantityInStock": null
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [
+      "Rebrasti organizer za kozmetiku"
+    ],
+    "galleryImages": [
+      "rebrasti-organizer-kozmetika-cover.jpg",
+      "rebrasti-organizer-kozmetika-2.jpg"
+    ]
   },
   {
     "name": "Mrežasta čaša",
-    "description": "Čaša s mrežastim zidovima za olovke, četkice ili četkice za zube.",
+    "description": "Čaša s mrežastim zidovima za olovke, četkice za šminku ili četkice za zube.",
     "price": 15,
     "category": "Radni sto",
     "slug": "mrezasta-casa",
@@ -1480,7 +2075,220 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
+    "isActive": false,
+    "restoreQuantityInStock": null,
+    "previousNames": [],
+    "galleryImages": [
+      "mrezasta-casa-cover.jpg",
+      "mrezasta-casa-1.jpg"
+    ]
+  },
+  {
+    "name": "Rebrasta duga za fotografije",
+    "description": "Mali držač u obliku duge za fotografiju ili poruku.",
+    "price": 9,
+    "category": "Okviri za slike",
+    "slug": "duga-drzac-fotografija",
+    "imageCount": 0,
+    "primaryImage": "duga-drzac-fotografija-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
     "isActive": true,
-    "restoreQuantityInStock": null
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "duga-drzac-fotografija-cover.jpg"
+    ]
+  },
+  {
+    "name": "Pleteno srce za fotografije",
+    "description": "Mali držač u obliku srca s uzorkom pletenice za fotografiju ili poruku.",
+    "price": 9,
+    "category": "Okviri za slike",
+    "slug": "pleteno-srce-fotografija",
+    "imageCount": 1,
+    "primaryImage": "pleteno-srce-fotografija-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "pleteno-srce-fotografija-cover.jpg"
+    ]
+  },
+  {
+    "name": "Cvijet za fotografije",
+    "description": "Držač u obliku cvijeta za malu fotografiju ili poruku. Sastoji se od dva dijela koja se spajaju.",
+    "price": 9,
+    "category": "Okviri za slike",
+    "slug": "cvijet-drzac-fotografija",
+    "imageCount": 1,
+    "primaryImage": "cvijet-drzac-fotografija-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "cvijet-drzac-fotografija-cover.jpg"
+    ]
+  },
+  {
+    "name": "Mašna za fotografije",
+    "description": "Mali držač u obliku mašne za Instax Mini fotografiju, karticu s imenom ili poruku.",
+    "price": 8,
+    "category": "Okviri za slike",
+    "slug": "masna-drzac-fotografija",
+    "imageCount": 1,
+    "primaryImage": "masna-drzac-fotografija-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "masna-drzac-fotografija-cover.jpg"
+    ]
+  },
+  {
+    "name": "Mini vaza s magnetom",
+    "description": "Mala okrugla vaza s magnetom za frižider, za suve grančice.",
+    "price": 9,
+    "category": "Vaze",
+    "slug": "mini-vaza-magnet",
+    "imageCount": 0,
+    "primaryImage": "mini-vaza-magnet-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Mini vaza magnet"
+    ],
+    "galleryImages": [
+      "mini-vaza-magnet-cover.jpg"
+    ]
+  },
+  {
+    "name": "Kutijica za kabl u obliku makarona",
+    "description": "Kutijica u obliku makarona za namotavanje i čuvanje kabla. Kabl nije uključen.",
+    "price": 15,
+    "category": "Radni sto",
+    "slug": "makaron-kablovi",
+    "imageCount": 0,
+    "primaryImage": "makaron-kablovi-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Makaron kutijica za kabl"
+    ],
+    "galleryImages": [
+      "makaron-kablovi-cover.jpg"
+    ]
+  },
+  {
+    "name": "Cvjetna futrola za balzam",
+    "description": "Futrola s cvjetnim uzorkom, poklopcem i privjeskom za balzam za usne. Balzam nije uključen.",
+    "price": 12,
+    "category": "Nakit i kozmetika",
+    "slug": "cvjetna-futrola-balzam",
+    "imageCount": 0,
+    "primaryImage": "cvjetna-futrola-balzam-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "cvjetna-futrola-balzam-cover.jpg"
+    ]
+  },
+  {
+    "name": "Privjesak u obliku baletanki",
+    "description": "Privjesak u obliku minijaturnih baletanki s mašnom, za ključeve ili torbu.",
+    "price": 10,
+    "category": "Nakit i kozmetika",
+    "slug": "baletanke-privjesak",
+    "imageCount": 0,
+    "primaryImage": "baletanke-privjesak-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Baletanke privjesak"
+    ],
+    "galleryImages": [
+      "baletanke-privjesak-cover.jpg"
+    ]
+  },
+  {
+    "name": "Cvjetna kutijica za prsten",
+    "description": "Mala kutijica za prsten ili nakit s cvjetnim poklopcem na zavrtanje. Može se zakačiti za ključeve ili torbu. Nakit nije uključen.",
+    "price": 10,
+    "category": "Nakit i kozmetika",
+    "slug": "cvjetna-kutijica-prsten",
+    "imageCount": 0,
+    "primaryImage": "cvjetna-kutijica-prsten-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [],
+    "galleryImages": [
+      "cvjetna-kutijica-prsten-cover.jpg"
+    ]
+  },
+  {
+    "name": "Spajalica s mašnom",
+    "description": "Spajalica s mašnom za knjigu, planer ili bilješke.",
+    "price": 5,
+    "category": "Straničnici",
+    "slug": "masna-spajalica",
+    "imageCount": 0,
+    "primaryImage": "masna-spajalica-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Mašna spajalica"
+    ],
+    "galleryImages": [
+      "masna-spajalica-cover.jpg"
+    ]
+  },
+  {
+    "name": "Spajalica u obliku šolje kafe",
+    "description": "Spajalica u obliku šolje kafe za knjigu, planer ili bilješke.",
+    "price": 5,
+    "category": "Straničnici",
+    "slug": "kafa-spajalica",
+    "imageCount": 0,
+    "primaryImage": "kafa-spajalica-cover.jpg",
+    "personalizable": false,
+    "suggested": true,
+    "bestSelling": false,
+    "isActive": true,
+    "restoreQuantityInStock": 12,
+    "previousNames": [
+      "Kafa spajalica"
+    ],
+    "galleryImages": [
+      "kafa-spajalica-cover.jpg"
+    ]
   }
 ]

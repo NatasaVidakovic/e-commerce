@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Data\SeedData\nana-catalog.json" />
+    <EmbeddedResource Include="Data\SeedData\nana-print-models.json" />
     <None Include="Data\SeedData\**" CopyToOutputDirectory="PreserveNewest" />
     <ProjectReference Include="..\Core\Core.csproj" />
   </ItemGroup>

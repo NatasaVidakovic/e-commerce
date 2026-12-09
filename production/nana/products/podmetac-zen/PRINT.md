@@ -1,6 +1,6 @@
 # Zen podmetači
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/145
 
 Dizajn: Zen Ring Coaster, Japandi-style (stackable) — user_3006526167
 Izvor: https://makerworld.com/en/models/2766283-zen-ring-coaster-japandi-style-stackable

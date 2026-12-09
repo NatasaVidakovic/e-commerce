@@ -1,6 +1,6 @@
 # Biserni okvir
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/129
 
 Dizajn: Pearl Bubble Picture Frame — Hotsyk
 Izvor: https://makerworld.com/en/models/3081822-pearl-bubble-picture-frame

@@ -1,0 +1,77 @@
+[
+  {
+    "id": 80,
+    "name": "Lampa na tronošcu",
+    "slug": "tronozac-lampa",
+    "primaryImage": "tronozac-lampa-cover.jpg",
+    "reason": "Oba modela imaju geometrijsko sjenilo i tri nožice. Zadržana je manja lampica za LED čajnu svijeću, s manjom procijenjenom potrošnjom materijala i vremenom štampe.",
+    "estimatedGrams": 286.0,
+    "estimatedHours": 13.0,
+    "retained": {
+      "name": "Origami lampica",
+      "slug": "origami-lampica",
+      "estimatedGrams": 32.0,
+      "estimatedHours": 3.0
+    }
+  },
+  {
+    "id": 124,
+    "name": "Nordijski organizator",
+    "slug": "nordijski-organizer",
+    "primaryImage": "nordijski-organizer-cover.jpg",
+    "reason": "Sličan rebrasti organizator za četkice i kozmetiku. Zadržan je jednostavniji pravougaoni model s manjom procijenjenom potrošnjom materijala.",
+    "estimatedGrams": 188.0,
+    "estimatedHours": 14.0,
+    "retained": {
+      "name": "Rebrasti organizator za četkice",
+      "slug": "rebrasti-organizer",
+      "estimatedGrams": 135.0,
+      "estimatedHours": 8.0
+    }
+  },
+  {
+    "id": 186,
+    "name": "Rebrasti organizator za kozmetiku",
+    "slug": "rebrasti-organizer-kozmetika",
+    "primaryImage": "rebrasti-organizer-kozmetika-cover.jpg",
+    "reason": "Sličan svijetli rebrasti organizator za kozmetiku. Zadržan je lakši model za četkice prema postojećoj procjeni materijala.",
+    "estimatedGrams": 186.0,
+    "estimatedHours": 7.4,
+    "retained": {
+      "name": "Rebrasti organizator za četkice",
+      "slug": "rebrasti-organizer",
+      "estimatedGrams": 135.0,
+      "estimatedHours": 8.0
+    }
+  },
+  {
+    "id": 161,
+    "name": "Rebrasta cvjetna posudica",
+    "slug": "rebrasta-cvjetna-posudica",
+    "primaryImage": "rebrasta-cvjetna-posudica-cover.jpg",
+    "reason": "Slična svijetla posudica u obliku cvijeta za nakit. Zadržana je manja Bloom zdjelica s manjom procijenjenom potrošnjom materijala i vremenom štampe.",
+    "estimatedGrams": 64,
+    "estimatedHours": 5,
+    "retained": {
+      "name": "Bloom zdjelica",
+      "slug": "bloom-zdjelica",
+      "estimatedGrams": 18.0,
+      "estimatedHours": 0.7
+    }
+  },
+  {
+    "id": 119,
+    "name": "Rebrasta kutijica",
+    "slug": "rebrasta-kutijica",
+    "primaryImage": "rebrasta-kutijica-cover.jpg",
+    "reason": "Slična duguljasta rebrasta kutija s poklopcem. Zadržana je svjetlija kutija za vatu i štapiće, s manjom procijenjenom potrošnjom materijala i vremenom štampe.",
+    "estimatedGrams": 249.0,
+    "estimatedHours": 16.0,
+    "retained": {
+      "name": "Kutija za vatu i štapiće",
+      "slug": "organizer-vata",
+      "estimatedGrams": 220.0,
+      "estimatedHours": 13.0
+    }
+  }
+]

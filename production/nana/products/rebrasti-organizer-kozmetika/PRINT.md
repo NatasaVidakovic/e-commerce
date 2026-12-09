@@ -1,6 +1,6 @@
-# Rebrasti organizer za kozmetiku
+# Rebrasti organizator za kozmetiku
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Sličan svijetli rebrasti organizator za kozmetiku. Zadržan je lakši model za četkice prema postojećoj procjeni materijala.
 
 Dizajn: Modern Ribbed Multi-Purpose Organizer — biy.shop
 Izvor: https://makerworld.com/en/models/2799359-modern-ribbed-multi-purpose-organizer

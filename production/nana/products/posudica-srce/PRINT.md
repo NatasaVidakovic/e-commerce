@@ -1,6 +1,6 @@
 # Posudica srce
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Vlasnik povukao proizvod 08.12.2026: https://shop.thesmartflow.net/shop/99
 
 Dizajn: Bobbly Tray – Parametric (srce) — josemazcunan
 Izvor: https://makerworld.com/en/models/2894738-bobbly-tray-parametric

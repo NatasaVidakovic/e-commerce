@@ -21,7 +21,7 @@ describe('Product action feedback', () => {
     reaction = jasmine.createSpyObj('NoliReactionService', ['burst']);
     TestBed.configureTestingModule({providers: [
       {provide: CartService, useValue: cart}, {provide: FavouritesService, useValue: favourites},
-      {provide: AccountService, useValue: {}}, {provide: NoliReactionService, useValue: reaction},
+      {provide: AccountService, useValue: {isLoggedIn: () => true}}, {provide: NoliReactionService, useValue: reaction},
       {provide: ChangeDetectorRef, useValue: {markForCheck: () => {}}},
       {provide: SnackbarService, useValue: jasmine.createSpyObj('SnackbarService', ['success','error','errorFrom'])}
     ]});

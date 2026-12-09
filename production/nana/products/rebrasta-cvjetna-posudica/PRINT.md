@@ -1,6 +1,6 @@
 # Rebrasta cvjetna posudica
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Slična svijetla posudica u obliku cvijeta za nakit. Zadržana je manja Bloom zdjelica s manjom procijenjenom potrošnjom materijala i vremenom štampe.
 
 Dizajn: Ultimate Stackable Ribbed Organizer Bowl (Floral Edition - V3) | Interlocking & No-Slip — ahmetutkuozkan
 Izvor: https://www.thingiverse.com/thing:7334154
@@ -24,3 +24,12 @@ Izvorne napomene autora:
 
 Postojeće komercijalne dozvole vlasnik je potvrdio 27.11.2026; dokumenti dozvola nisu pregledani.
 Za nove CC modele: sačuvati navedene kredite i poštovati ShareAlike kada je primjenjivo.
+
+## Potvrđene dimenzije pri 100% veličine
+
+- Širina: 148.06 mm.
+- Dubina: 144.34 mm.
+- Visina: 31.8 mm.
+
+Provjera: mesh-bounds, 2026-12-08.
+Izvor mjera: https://www.thingiverse.com/thing:7334154
