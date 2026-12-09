@@ -1,0 +1,653 @@
+[
+  {
+    "id": 88,
+    "name": "Aurelia vaze",
+    "price": 45.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/aurelia-vaza-cover.jpg"
+  },
+  {
+    "id": 127,
+    "name": "Balerina za gumice",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/balerina-gumice-cover.jpg"
+  },
+  {
+    "id": 129,
+    "name": "Biserni okvir",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/biserni-okvir-cover.jpg"
+  },
+  {
+    "id": 179,
+    "name": "Bloom zdjelica",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/bloom-zdjelica-cover.jpg"
+  },
+  {
+    "id": 107,
+    "name": "Čipkasta pahulja",
+    "price": 9.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/cipkasta-pahulja-cover.jpg"
+  },
+  {
+    "id": 149,
+    "name": "Čipkasti straničnik",
+    "price": 9.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/cipkasti-stranicnik-cover.jpg"
+  },
+  {
+    "id": 79,
+    "name": "Cumulis lampa",
+    "price": 69.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/cumulis-lampa-cover.jpg"
+  },
+  {
+    "id": 147,
+    "name": "Cvjetni podmetač",
+    "price": 9.0,
+    "stock": 11,
+    "pictureUrl": "/brand/nana/products/decor/cvjetni-podmetac-cover.jpg"
+  },
+  {
+    "id": 148,
+    "name": "Cvjetni straničnici",
+    "price": 12.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/cvjetni-stranicnici-cover.jpg"
+  },
+  {
+    "id": 92,
+    "name": "Duga rebrasta saksija",
+    "price": 60.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/duga-saksija-cover.jpg"
+  },
+  {
+    "id": 141,
+    "name": "Futrola za AirPods Pro 2",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/futrola-airpods-cover.jpg"
+  },
+  {
+    "id": 91,
+    "name": "Geometrijske saksije",
+    "price": 35.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/geometrijska-saksija-cover.jpg"
+  },
+  {
+    "id": 130,
+    "name": "Instax okvir",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/instax-okvir-cover.jpg"
+  },
+  {
+    "id": 104,
+    "name": "Japandi jelka",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/japandi-jelka-cover.jpg"
+  },
+  {
+    "id": 176,
+    "name": "Japandi rebrasti pladanj",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/pladanj-japandi-cover.jpg"
+  },
+  {
+    "id": 90,
+    "name": "Japandi set",
+    "price": 35.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/japandi-set-cover.jpg"
+  },
+  {
+    "id": 100,
+    "name": "Japandi svijećnjaci",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/japandi-svijecnjak-cover.jpg"
+  },
+  {
+    "id": 164,
+    "name": "Japandi zidna vaza",
+    "price": 22.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/zidna-vaza-cover.jpg"
+  },
+  {
+    "id": 95,
+    "name": "Jastučasta saksija",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/jastucasta-saksija-cover.jpg"
+  },
+  {
+    "id": 144,
+    "name": "Jelka podmetači",
+    "price": 35.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/jelka-podmetaci-cover.jpg"
+  },
+  {
+    "id": 118,
+    "name": "Konus za prstenje",
+    "price": 9.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/konus-prstenje-cover.jpg"
+  },
+  {
+    "id": 132,
+    "name": "Kumo okvir",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/kumo-okvir-cover.jpg"
+  },
+  {
+    "id": 116,
+    "name": "Kutija s ladicama",
+    "price": 71.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/kutija-ladice-cover.jpg"
+  },
+  {
+    "id": 120,
+    "name": "Kutija s uzorkom",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/kutija-uzorak-cover.jpg"
+  },
+  {
+    "id": 121,
+    "name": "Kutija sa šarkom",
+    "price": 30.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/kutija-sarka-cover.jpg"
+  },
+  {
+    "id": 125,
+    "name": "Kutija za vatu i štapiće",
+    "price": 33.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/organizer-vata-cover.jpg"
+  },
+  {
+    "id": 80,
+    "name": "Lampa na tronošcu",
+    "price": 68.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/tronozac-lampa-cover.jpg"
+  },
+  {
+    "id": 82,
+    "name": "Lampa od listića",
+    "price": 79.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/lisnata-lampa-cover.jpg"
+  },
+  {
+    "id": 114,
+    "name": "Listić posudice",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/listic-posudice-cover.jpg"
+  },
+  {
+    "id": 169,
+    "name": "Lučni držač za salvete",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/lucni-salvete-cover.jpg"
+  },
+  {
+    "id": 138,
+    "name": "Maca stalak za telefon",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/maca-stalak-telefon-cover.jpg"
+  },
+  {
+    "id": 173,
+    "name": "Mačka posudica za sapun",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/macka-sapun-cover.jpg"
+  },
+  {
+    "id": 93,
+    "name": "Mačka saksija",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/macka-saksija-cover.jpg"
+  },
+  {
+    "id": 139,
+    "name": "Mašna stalak za telefon",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/masna-stalak-telefon-cover.jpg"
+  },
+  {
+    "id": 175,
+    "name": "Mjehurasti pladanj",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/pladanj-mjehurici-cover.jpg"
+  },
+  {
+    "id": 157,
+    "name": "Mjesečeva posudica",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/mjesec-posudica-cover.jpg"
+  },
+  {
+    "id": 170,
+    "name": "Monstera držač za salvete",
+    "price": 22.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/monstera-salvete-cover.jpg"
+  },
+  {
+    "id": 143,
+    "name": "Monstera podmetači",
+    "price": 35.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/monstera-podmetaci-cover.jpg"
+  },
+  {
+    "id": 187,
+    "name": "Mrežasta čaša",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/mrezasta-casa-cover.jpg"
+  },
+  {
+    "id": 97,
+    "name": "Mrežasta zdjela",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/mrezasta-zdjela-cover.jpg"
+  },
+  {
+    "id": 124,
+    "name": "Nordijski organizer",
+    "price": 39.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/nordijski-organizer-cover.jpg"
+  },
+  {
+    "id": 184,
+    "name": "Odlagalište za ključeve",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/odlagaliste-kljucevi-cover.jpg"
+  },
+  {
+    "id": 98,
+    "name": "Okrugla posudica",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/okrugla-posudica-cover.jpg"
+  },
+  {
+    "id": 84,
+    "name": "Origami lampica",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/origami-lampica-cover.jpg"
+  },
+  {
+    "id": 106,
+    "name": "Origami zvijezda",
+    "price": 9.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/origami-zvijezde-cover.jpg"
+  },
+  {
+    "id": 156,
+    "name": "Ovalna tacna",
+    "price": 17.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/ovalna-tacna-cover.jpg"
+  },
+  {
+    "id": 177,
+    "name": "Ovalni valoviti pladanj",
+    "price": 22.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/pladanj-ovalni-cover.jpg"
+  },
+  {
+    "id": 174,
+    "name": "Pladanj Aura",
+    "price": 22.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/pladanj-aura-cover.jpg"
+  },
+  {
+    "id": 146,
+    "name": "Podmetači s držačem",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/podmetaci-set-cover.jpg"
+  },
+  {
+    "id": 183,
+    "name": "Polica s kukicama za ključeve",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/polica-kljucevi-cover.jpg"
+  },
+  {
+    "id": 168,
+    "name": "Postolje za biljke",
+    "price": 35.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/postolje-biljke-cover.jpg"
+  },
+  {
+    "id": 99,
+    "name": "Posudica srce",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/posudica-srce-cover.jpg"
+  },
+  {
+    "id": 122,
+    "name": "Rebrasta čaša za četkice",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-casa-cover.jpg"
+  },
+  {
+    "id": 161,
+    "name": "Rebrasta cvjetna posudica",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-cvjetna-posudica-cover.jpg"
+  },
+  {
+    "id": 103,
+    "name": "Rebrasta jelka lampa",
+    "price": 49.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-jelka-cover.jpg"
+  },
+  {
+    "id": 178,
+    "name": "Rebrasta korpica",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasti-pladanj-cover.jpg"
+  },
+  {
+    "id": 115,
+    "name": "Rebrasta kutija",
+    "price": 43.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-kutija-cover.jpg"
+  },
+  {
+    "id": 171,
+    "name": "Rebrasta kutija za maramice",
+    "price": 35.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/kutija-maramice-cover.jpg"
+  },
+  {
+    "id": 119,
+    "name": "Rebrasta kutijica",
+    "price": 38.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-kutijica-cover.jpg"
+  },
+  {
+    "id": 159,
+    "name": "Rebrasta kvadratna posudica",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-kvadratna-posudica-cover.jpg"
+  },
+  {
+    "id": 81,
+    "name": "Rebrasta LED lampa",
+    "price": 60.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-led-lampa-cover.jpg"
+  },
+  {
+    "id": 160,
+    "name": "Rebrasta okrugla posudica",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-okrugla-posudica-cover.jpg"
+  },
+  {
+    "id": 89,
+    "name": "Rebrasta vaza",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-vaza-cover.jpg"
+  },
+  {
+    "id": 96,
+    "name": "Rebrasta zdjela",
+    "price": 40.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasta-zdjela-cover.jpg"
+  },
+  {
+    "id": 126,
+    "name": "Rebrasti organizer za četkice",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasti-organizer-cover.jpg"
+  },
+  {
+    "id": 186,
+    "name": "Rebrasti organizer za kozmetiku",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasti-organizer-kozmetika-cover.jpg"
+  },
+  {
+    "id": 181,
+    "name": "Rebrasti svijećnjak za čajnu svijeću",
+    "price": 9.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/rebrasti-cajni-svijecnjak-cover.jpg"
+  },
+  {
+    "id": 85,
+    "name": "Saćasta vaza",
+    "price": 35.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/curved-vaza-cover.jpg"
+  },
+  {
+    "id": 167,
+    "name": "Saksija od užeta",
+    "price": 22.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/saksija-uze-cover.jpg"
+  },
+  {
+    "id": 163,
+    "name": "Saksije na drvenoj šipki",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/saksija-na-sipki-cover.jpg"
+  },
+  {
+    "id": 172,
+    "name": "Samoocjedna posudica za sapun",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/posudica-sapun-cover.jpg"
+  },
+  {
+    "id": 142,
+    "name": "Spirala podmetači",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/spirala-podmetaci-cover.jpg"
+  },
+  {
+    "id": 105,
+    "name": "Spiralna jelka",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/spiralna-jelka-1.jpg"
+  },
+  {
+    "id": 131,
+    "name": "Srce za polaroid",
+    "price": 9.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/srce-polaroid-cover.jpg"
+  },
+  {
+    "id": 128,
+    "name": "Stalak za gumice",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/stalak-gumice-cover.jpg"
+  },
+  {
+    "id": 117,
+    "name": "Stalak za ogrlice",
+    "price": 39.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/stalak-ogrlice-cover.jpg"
+  },
+  {
+    "id": 137,
+    "name": "Stalak za slušalice",
+    "price": 49.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/stalak-slusalice-cover.jpg"
+  },
+  {
+    "id": 140,
+    "name": "Stalak za tablet",
+    "price": 35.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/stalak-tablet-cover.jpg"
+  },
+  {
+    "id": 102,
+    "name": "Svijećnjaci štapići",
+    "price": 22.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/svijecnjaci-stapici-cover.jpg"
+  },
+  {
+    "id": 180,
+    "name": "Svjetleća kugla",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/svjetleca-kugla-cover.jpg"
+  },
+  {
+    "id": 123,
+    "name": "Torbica za četkice",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/torbica-cetkice-cover.jpg"
+  },
+  {
+    "id": 153,
+    "name": "Ukras s imenom",
+    "price": 12.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/ukras-s-imenom-cover.jpg"
+  },
+  {
+    "id": 83,
+    "name": "Valovita lampa",
+    "price": 72.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/valovita-lampa-cover.jpg"
+  },
+  {
+    "id": 182,
+    "name": "VØID DROP vaza",
+    "price": 39.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/void-drop-cover.jpg"
+  },
+  {
+    "id": 87,
+    "name": "ZARA vaza",
+    "price": 32.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/zara-vaza-cover.jpg"
+  },
+  {
+    "id": 145,
+    "name": "Zen podmetači",
+    "price": 25.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/podmetac-zen-cover.jpg"
+  },
+  {
+    "id": 86,
+    "name": "Zephyr vaza",
+    "price": 22.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/zephyr-vaza-cover.jpg"
+  },
+  {
+    "id": 185,
+    "name": "Zidna kuka",
+    "price": 9.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/zidna-kuka-cover.jpg"
+  },
+  {
+    "id": 94,
+    "name": "Zidna saksija",
+    "price": 31.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/zidna-saksija-cover.jpg"
+  },
+  {
+    "id": 162,
+    "name": "Zidna saksija s pliticom",
+    "price": 29.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/zidna-saksija-plitica-cover.jpg"
+  },
+  {
+    "id": 166,
+    "name": "Zidna stanica za reznice",
+    "price": 15.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/stanica-reznice-cover.jpg"
+  },
+  {
+    "id": 165,
+    "name": "Zidni nosač za drvene šipke",
+    "price": 19.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/nosac-sipki-cover.jpg"
+  },
+  {
+    "id": 108,
+    "name": "Zvjezdasta pahulja",
+    "price": 9.0,
+    "stock": 12,
+    "pictureUrl": "/brand/nana/products/decor/zvjezdasta-pahulja-cover.jpg"
+  }
+]

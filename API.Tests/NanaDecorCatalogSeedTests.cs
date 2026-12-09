@@ -8,6 +8,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Logging.Abstractions;
 using System.Security.Claims;
+using System.Text.Json;
 
 namespace API.Tests;
 
@@ -285,6 +286,114 @@ public class NanaDecorCatalogSeedTests
         Assert.Contains(product.Images, i => i.Url == "/uploads/owner-photo.jpg");
         Assert.Equal(product.PictureUrl, product.Images.Single(i => i.IsPrimary).Url);
         Assert.Equal("Saksija u obliku mačke", product.Images.Single(i => i.IsPrimary).AltText);
+    }
+
+    [Fact]
+    public async Task Startup_corrections_converge_the_93_product_live_catalogue_without_resetting_retained_stock_or_prices()
+    {
+        await using var context = CreateContext();
+        using var stream = typeof(NanaDecorCatalogSeedTests).Assembly
+            .GetManifestResourceStream("API.Tests.Fixtures.nana-legacy-products.json")!;
+        using var fixture = await JsonDocument.ParseAsync(stream);
+        var type = new ProductType { Name = "Legacy catalogue" };
+        foreach (var row in fixture.RootElement.EnumerateArray())
+        {
+            var product = new Product
+            {
+                Id = row.GetProperty("id").GetInt32(), Name = row.GetProperty("name").GetString()!,
+                Description = "Legacy description", Brand = "Nana", ProductType = type,
+                Price = row.GetProperty("price").GetDecimal(), QuantityInStock = row.GetProperty("stock").GetInt32(),
+                PictureUrl = row.GetProperty("pictureUrl").GetString()!
+            };
+            product.Images.Add(new ProductImage { Url = product.PictureUrl, IsPrimary = true });
+            context.Products.Add(product);
+        }
+        context.SiteSettings.Add(new SiteSettings { Key = "Currency", Value = "{\"code\":\"BAM\",\"symbol\":\"KM\",\"spaceBetween\":false}" });
+        await context.SaveChangesAsync();
+        var originals = await context.Products.ToDictionaryAsync(p => p.Id, p => new { p.Price, p.QuantityInStock });
+
+        Assert.True(await NanaDecorCatalogSeed.ApplyCorrectionsAsync(context));
+
+        var products = await context.Products.Include(p => p.Images).Include(p => p.ProductType).ToListAsync();
+        var active = products.Where(p => p.Brand == "Nana").ToList();
+        Assert.Equal(44, active.Count);
+        Assert.Equal(60, products.Count(p => p.Brand == Product.ArchivedBrand));
+        Assert.Equal(104, products.Count); // All 93 IDs survive, and eleven new small products are added.
+        Assert.All(active.Where(p => originals.ContainsKey(p.Id)), p =>
+        {
+            Assert.Equal(originals[p.Id].Price, p.Price);
+            Assert.Equal(originals[p.Id].QuantityInStock, p.QuantityInStock);
+        });
+        Assert.All(originals.Keys, id => Assert.Contains(products, p => p.Id == id));
+        Assert.DoesNotContain(active, p => p.Id is 117 or 123);
+        Assert.Equal(5, active.Count(p => p.ProductType.Name == "Okviri za slike"));
+        Assert.All(active, p => Assert.Equal(p.PictureUrl, p.Images.Single(i => i.IsPrimary).Url));
+        Assert.Single(await context.SiteSettings.Where(s => s.Key == NanaDecorCatalogSeed.AppliedRevisionSetting).ToListAsync());
+        using var currency = JsonDocument.Parse((await context.SiteSettings.SingleAsync(s => s.Key == "Currency")).Value);
+        Assert.True(currency.RootElement.GetProperty("spaceBetween").GetBoolean());
+        Assert.Equal("KM", currency.RootElement.GetProperty("symbol").GetString());
+        Assert.False(await NanaDecorCatalogSeed.ApplyCorrectionsAsync(context));
+        Assert.Equal(104, await context.Products.CountAsync());
+    }
+
+    [Theory]
+    [InlineData("Noli", "/brand/noli/product.jpg")]
+    [InlineData("Nana", "/uploads/owner-product.jpg")]
+    public async Task Startup_corrections_leave_other_and_unmanaged_stores_untouched(string brand, string picture)
+    {
+        await using var context = CreateContext();
+        context.Products.Add(new Product { Name = "Owner product", Description = "Keep", Brand = brand,
+            PictureUrl = picture, Price = 321, QuantityInStock = 7, ProductType = new ProductType { Name = "Owner type" } });
+        await context.SaveChangesAsync();
+
+        Assert.False(await NanaDecorCatalogSeed.ApplyCorrectionsAsync(context));
+        Assert.Equal(1, await context.Products.CountAsync());
+        Assert.Equal(1, await context.ProductTypes.CountAsync());
+        Assert.Empty(await context.SiteSettings.ToListAsync());
+        Assert.Equal(321, (await context.Products.SingleAsync()).Price);
+    }
+
+    [Fact]
+    public async Task Startup_revision_does_not_overwrite_later_administrator_edits_on_restart()
+    {
+        await using var context = CreateContext();
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        Assert.True(await NanaDecorCatalogSeed.ApplyCorrectionsAsync(context));
+        var photo = await context.Products.SingleAsync(p => p.Name == "Cvijet za fotografije");
+        photo.Price = 123;
+        photo.QuantityInStock = 3;
+        photo.Description = "Owner description";
+        photo.Images.Add(new ProductImage { Url = "/uploads/custom-photo.jpg" });
+        await context.SaveChangesAsync();
+
+        Assert.False(await NanaDecorCatalogSeed.ApplyCorrectionsAsync(context));
+        Assert.Equal(123, photo.Price);
+        Assert.Equal(3, photo.QuantityInStock);
+        Assert.Equal("Owner description", photo.Description);
+        Assert.Contains(photo.Images, i => i.Url == "/uploads/custom-photo.jpg");
+    }
+
+    [Fact]
+    public async Task A_new_revision_keeps_manual_archives_and_administrator_uploads()
+    {
+        await using var context = CreateContext();
+        await NanaDecorCatalogSeed.SeedAsync(context);
+        Assert.True(await NanaDecorCatalogSeed.ApplyCorrectionsAsync(context));
+        var product = await context.Products.SingleAsync(p => p.Name == "Cumulis lampa");
+        product.Brand = Product.ArchivedBrand;
+        product.QuantityInStock = 0;
+        var photo = await context.Products.SingleAsync(p => p.Name == "Cvijet za fotografije");
+        photo.Price = 456;
+        photo.Images.Add(new ProductImage { Url = "/uploads/owner-picture.jpg" });
+        (await context.SiteSettings.SingleAsync(s => s.Key == NanaDecorCatalogSeed.AppliedRevisionSetting)).Value = "previous-revision";
+        await context.SaveChangesAsync();
+
+        Assert.True(await NanaDecorCatalogSeed.ApplyCorrectionsAsync(context));
+        Assert.Equal(Product.ArchivedBrand, product.Brand);
+        Assert.Equal(0, product.QuantityInStock);
+        Assert.Equal(456, photo.Price);
+        Assert.Contains(photo.Images, i => i.Url == "/uploads/owner-picture.jpg");
+        Assert.Equal(44, await context.Products.CountAsync());
     }
 
     private static StoreContext CreateContext()

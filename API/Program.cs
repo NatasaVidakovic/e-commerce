@@ -593,6 +593,24 @@ try
     {
         logger.LogInformation("Production environment detected. Skipping automatic migrations.");
     }
+
+    // Demo seeding is opt-in; approved corrections must also reach an existing live Nana store.
+    // The revision and product changes commit together, without resetting live prices or stock.
+    if (await NanaDecorCatalogSeed.ApplyCorrectionsAsync(context))
+    {
+        logger.LogInformation("Applied the bundled Nana catalogue revision to the existing store.");
+        if (redis.IsConnected)
+        {
+            try
+            {
+                await services.GetRequiredService<IResponseCacheService>().RemoveCacheByPattern("api/products");
+            }
+            catch (Exception ex)
+            {
+                logger.LogWarning(ex, "Catalogue updated; product response cache invalidation was unavailable.");
+            }
+        }
+    }
 }
 catch
 {

@@ -258,6 +258,10 @@ Povučeno je 5 sličnih modela, uz zadržavanje svjetlijih i lakših alternativa
 
 Nakon prethodnih povlačenja primijeniti [2026-12-09-withdraw-similar-products.sql](../production/nana/sql/2026-12-09-withdraw-similar-products.sql). Skript izričito štiti kategoriju okvira i držača za slike.
 
+## Automatsko usklađivanje pri objavi
+
+API automatski primjenjuje novu reviziju ovog kataloga na postojeću Nana prodavnicu, uz očuvane ID-jeve, cijene i zalihe zadržanih proizvoda. Revizija i promjene čuvaju se u jednoj transakciji; pri narednim pokretanjima ista revizija se preskače. Raniji SQL skripti su istorija i ručna alternativa za stariji API. [Postupak i provjere](qa/2026-12-09-production-catalog.md).
+
 ## Jezik i fotografije · 09.12.2026.
 
 Pregledane su fotografije i tekstovi kataloga. [Pregled uklonjenih slika](../production/nana/image-quality-review-2026-12-09.json) navodi odabir. [SQL skript](../production/nana/sql/2026-12-09-copy-and-images.sql) osvježava nazive, opise i odabrane galerije te arhivira zidnu kuku, uz očuvanje ID-jeva, cijena, zaliha aktivnih proizvoda i administratorskih fotografija izvan izvorne kolekcije.
