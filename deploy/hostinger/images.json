@@ -1,0 +1,15 @@
+{
+  "api": {
+    "package": "ghcr.io/{repository}/api",
+    "dockerfile": "dockerfile.api",
+    "context": ".",
+    "platform": "linux/amd64",
+    "test_target": "hostinger-test"
+  },
+  "frontend": {
+    "package": "ghcr.io/{repository}/frontend",
+    "dockerfile": "dockerfile.frontend",
+    "context": ".",
+    "platform": "linux/amd64"
+  }
+}

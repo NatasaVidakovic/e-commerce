@@ -37,6 +37,7 @@ capacity() {
 [[ $# == 1 ]] || { echo "Supply exactly one action." >&2; exit 2; }
 case "$1" in
     check) c config --quiet ;;
+    capacity-app) capacity 3000000 ;;
     prepare)
         capacity 4500000
         c pull sql redis nginx jsreport
@@ -75,5 +76,5 @@ case "$1" in
     stop) c --profile publish stop ;;
     status) c --profile publish ps -a ;;
     logs) c --profile publish logs --tail=60 ;;
-    *) echo "Actions: check prepare data migrate app publish unpublish stop status logs" >&2; exit 2 ;;
+    *) echo "Actions: check capacity-app prepare data migrate app publish unpublish stop status logs" >&2; exit 2 ;;
 esac

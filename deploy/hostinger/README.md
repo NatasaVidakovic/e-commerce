@@ -191,3 +191,89 @@ Za povratak cijelog izdanja vrijede uslovi kompatibilnosti baze iz narednog odje
 - Posle ručnog restore-a u ciljnoj bazi mapiraj postojeći SQL login sa `ALTER USER [webshop_app] WITH LOGIN = [webshop_app]`. Ako korisnik nedostaje, kreiraj ga sa `CREATE USER [webshop_app] FOR LOGIN [webshop_app]`. Migrator dodeljuje `db_datareader` i `db_datawriter` i proverava vezu. Čuvaj posebni SQL admin credential; runtime nalog nema DDL prava.
 - Slike su u webshop volumenu `images` na `/app/wwwroot/images`. U pauzi webshop upisa napravi zaseban arhiv volumena. Kopiraj sadržaj kroz potvrđeni webshop API kontejner u njegov mount, obnovi vlasništvo prema UID-u procesa i proveri relativne URL-ove, uključujući galeriju. Uvezi u postojeći volume uz backup, bez zamene drugih mountova. Volume `identity-keys` na `/app/data-protection` čuva prijavu i ne prepisuje se slikama.
 - Zaseban prenos baze je u [runbooku migracije](../../docs/hostinger-db-migration.md). [Poreklo ovog deploya](../../docs/hostinger-deploy-missing-code.md) beleži razliku između starih `:first` image-a i nove verzije. GitHub Actions workflow za generički stack je ručno pokretljiv. Za ovaj Hostinger koristi gornji postupak.
+
+
+## Automatska objava preko GHCR-a
+
+Push na `main` pokrece workflow **Build Hostinger release**. Poslije provjera i builda
+oba image-a workflow objavljuje njihove reference po digestu u `release.json` na grani
+`hostinger-production`. Server svakih pet minuta cita taj manifest i primjenjuje najnovije
+izdanje. U GHCR-u odobrite ovom repozitorijumu Actions pristup paketima `api` i
+`frontend`. Na grani `hostinger-production` zabranite brisanje i force push. Dozvolite
+obican push GitHub Actions tokenu i ovlastenim operaterima.
+
+### Rucna objava kad je potrosena Actions kvota
+
+Na Windowsu koristite Docker Desktop u Linux rezimu. Iz korijena checkouta izgradite
+namjenski Ubuntu kontejner. Docker socket daje kontejneru pristup lokalnom Docker Engineu,
+pa koristite vlastiti pouzdani checkout i lokalni Docker kontekst.
+
+```powershell
+docker build -t ghcr-image-builder tools/ghcr-image-builder
+docker run --rm --name ghcr-image-builder --mount type=bind,source=/var/run/docker.sock,target=/var/run/docker.sock -e GHCR_USER -e GHCR_TOKEN -e GITHUB_RELEASE_TOKEN --entrypoint python3 ghcr-image-builder /opt/ghcr-image-builder/publish-webshop.py NatasaVidakovic/e-commerce
+```
+
+U sesiji iz koje pozivate Docker postavite `GHCR_USER`, GHCR token s `write:packages`
+i zaseban `GITHUB_RELEASE_TOKEN` koji ima upis u sadrzaj tog repozitorijuma i pravo na
+granu manifesta. Naslijedite ih iz lokalnog spremista tajni. Nemojte unositi vrijednosti u
+komandu, repozitorijum ili build kontekst. Koristite `--revision <puni-SHA>` na kraju komande
+ako zelite odabrati commit iz istorije udaljenog `main`. Bez argumenta alat uzima vrh
+udaljenog `main`. Build radi u privremenom cistom klonu i uspjeh ispisuje kao
+`Published <SHA>`. Oba image digesta mozete procitati iz `release.json` na grani
+`hostinger-production`. Ovaj put ne trosi Actions minute.
+
+Za drugi projekat koristite isti kontejner uz konfiguraciju u sljedecem formatu.
+Putanje su relativne u odnosu na montirani projekat.
+
+```json
+{
+  "api": {
+    "package": "ghcr.io/owner/drugi-projekat/api",
+    "dockerfile": "Dockerfile",
+    "context": ".",
+    "platform": "linux/amd64"
+  }
+}
+```
+
+Za genericki build prvo se prijavite na GHCR u zasebnoj lokalnoj Docker konfiguraciji
+sa `docker login ghcr.io --username <korisnik> --password-stdin`. U Ubuntu kontejner
+montirajte tu konfiguraciju u `/root/.docker`, lokalni Docker socket i projekat u
+`/project`. Koristite konfiguraciju bez host-specificnog credential helpera.
+Argumenti zadatog entrypointa su
+`images.json --root /project --revision <puni-SHA> --output /project/images-result.json`.
+Fajl s izlazom sadrzi pune reference po digestu za deploy tog projekta.
+
+### Prvo ukljucivanje Hostinger tajmera
+
+1. Instalirajte Git, Python 3 i curl. Na VPS-u podesite Git pristup samo za citanje
+   i GHCR prijavu s `read:packages` pod lokalnim administratorskim nalogom koji
+   pokrece servis. Za Git SSH prethodno potvrdite kljuc GitHub hosta u pouzdanom izvoru.
+2. Napravite poseban klon repozitorijuma bez checkouta u
+   `/srv/webshop/release-repository` s ispravno podesenim `origin` remoteom. Instalirajte
+   `deploy-release.py` i `release.py` pod `/srv/webshop/deploy/hostinger/`.
+   Instalirajte novu verziju postojece skripte kao `/srv/webshop/webshop-compose.sh`.
+   Skripte i njihove direktorijume drzite pod administratorskom kontrolom.
+3. Iz postojećeg release zapisa utvrdite puni SHA commita koji odgovara objema verzijama
+   u produkciji. Pokrenite
+   `python3 /srv/webshop/deploy/hostinger/deploy-release.py seed --commit <puni-SHA>`.
+   Skripta zapisuje provjerene reference i ID-eve oba aktivna image-a.
+4. Pokrenite `python3 /srv/webshop/deploy/hostinger/deploy-release.py check` da provjerite
+   plan bez preuzimanja image-a. Ako je prvo izdanje blokirano zbog instaliranih deploy
+   datoteka, pregledajte ispisanu razliku. Nakon sto potvrdite da je instalirana ciljna
+   konfiguracija i da su sve potrebne migracije izvrsene po rucnom postupku, zabiljezite
+   pregled sa `python3 /srv/webshop/deploy/hostinger/deploy-release.py approve --commit <puni-SHA>`.
+5. Instalirajte `webshop-deploy.service` i `webshop-deploy.timer` u `/etc/systemd/system/`,
+   pokrenite `systemctl daemon-reload`, pa `systemctl start webshop-deploy.service`
+   za prvu kontrolisanu objavu. Provjerite `journalctl -u webshop-deploy.service -n 60`,
+   javni webshop i postojece aplikacije na VPS-u. Zatim pokrenite
+   `systemctl enable --now webshop-deploy.timer`.
+
+Ako treba rucno intervenirati na Compose projektu, prvo zaustavite tajmer i
+sacekajte da se servis zavrsi. Ako je rollback pauziran, otklonite zabiljezeni
+problem i koristite `python3 /srv/webshop/deploy/hostinger/deploy-release.py recover`
+prije ponovnog ukljucivanja. Sacuvajte image-e prethodnog izdanja do potvrde da
+vise nisu potrebni za rollback. Stanje u `/srv/webshop/release-state` pripada
+servisu. Pri rucnoj zamjeni aktivnih kontejnera, dok je servis zaustavljen i
+nema nedovrsenog deploya, arhivirajte stari `state.json` i ponovo izvrsite
+`seed` s provjerenim aktivnim commitom.

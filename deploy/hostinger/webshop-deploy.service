@@ -1,0 +1,13 @@
+[Unit]
+Description=Check and deploy the published webshop image pair
+After=network-online.target docker.service
+Wants=network-online.target
+ConditionPathExists=/srv/webshop/deploy/hostinger/deploy-release.py
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/webshop
+Environment=GIT_TERMINAL_PROMPT=0
+ExecStart=/usr/bin/python3 /srv/webshop/deploy/hostinger/deploy-release.py apply
+UMask=0077
+TimeoutStartSec=20min
