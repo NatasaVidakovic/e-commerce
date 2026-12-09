@@ -1,0 +1,1 @@
+{"version": 1, "commit": "890d8dd69d3821fb398295e81547a9303a6bff35", "images": {"api": "ghcr.io/natasavidakovic/e-commerce/api@sha256:4c8a60a980c096906d475bc256e5f3461ce3d7af1ae850bea2ec1dc28a93a5c7", "frontend": "ghcr.io/natasavidakovic/e-commerce/frontend@sha256:3bee5aac1b0e8b9e68fd3a2ae59ccf363633431e6400314648fe8849be3c605f"}}
