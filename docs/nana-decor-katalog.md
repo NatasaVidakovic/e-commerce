@@ -1,6 +1,6 @@
 # Nana katalog
 
-Ažurirano 09.12.2026. Aktivnih proizvoda: 49. Povučenih zapisa iz prethodne kolekcije: 68.
+Ažurirano 09.12.2026. Aktivnih proizvoda: 44. Povučenih zapisa iz prethodne kolekcije: 73.
 
 Po ispravci vlasnika vraćena je prethodna kolekcija, fotografije i cijene. Povučen je proizvod 158 — Rebrasta klizna kutija. Vlasnik je 27.11.2026. uklonio i figurice bez funkcije (Polarni medvjed, Mali meda, Flusso skulptura, Jelen, Orašar, Meda s kapom, Anđeo svijećnjak); one su arhivirane, ne obrisane. ID-jevi i istorijske reference su sačuvani.
 
@@ -25,7 +25,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Proizvod | Status | Kategorija | KM | Plan g / h | Autor i izvor | Original lokalno |
 |---|---|---|---:|---:|---|---|
 | Cumulis lampa | Aktivan | Lampe | 69 | 188 / 8 | [DryftHome](https://makerworld.com/en/models/2012709-cumulis-table-lamp) | Nije preuzet |
-| Lampa na tronošcu | Aktivan | Lampe | 68 | 286 / 13 | [janberrydesign](https://makerworld.com/en/models/1532481-table-lamp-with-tripod) | Nije preuzet |
+| Lampa na tronošcu | Povučen | Lampe | 68 | 286 / 13 | [janberrydesign](https://makerworld.com/en/models/1532481-table-lamp-with-tripod) | Nije preuzet |
 | Rebrasta LED lampa | Povučen | Lampe | 60 | 269 / 9 | [Andy94](https://makerworld.com/en/models/1299361-led-lamp-kit-001) | Nije preuzet |
 | Lampa od listića | Povučen | Lampe | 79 | 290 / 18 | [Ymmit](https://makerworld.com/en/models/1141880-leaf-lamp) | Nije preuzet |
 | Talasasta lampa | Povučen | Lampe | 72 | 325 / 14 | [NEILIME](https://makerworld.com/en/models/2837108-lampe-wavy-design-moderne-ambiance-cosy) | Nije preuzet |
@@ -62,12 +62,12 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Kutija s ladicama | Povučen | Kutije | 71 | 590 / 22 | [drewbot88](https://makerworld.com/en/models/1168960-earring-jewelry-box-with-drawer-organizing-options) | Nije preuzet |
 | Stalak za ogrlice | Povučen | Nakit i kozmetika | 39 | 123 / 7 | [Inari101](https://makerworld.com/en/models/1697335-jewelry-organizer-necklace-earring-ring-stand) | Nije preuzet |
 | Konus za prstenje | Povučen | Nakit i kozmetika | 9 | 4 / 0.6 | [gary.oldefendt](https://makerworld.com/en/models/2455639-it-s-a-cone) | Nije preuzet |
-| Rebrasta kutijica | Aktivan | Kutije | 38 | 249 / 16 | [janberrydesign](https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design) | Nije preuzet |
+| Rebrasta kutijica | Povučen | Kutije | 38 | 249 / 16 | [janberrydesign](https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design) | Nije preuzet |
 | Kutija s uzorkom | Povučen | Kutije | 29 | 83 / 4 | [Marcove](https://makerworld.com/en/models/1094730-storage-box) | Nije preuzet |
 | Kutija sa šarkom | Povučen | Kutije | 30 | 235 / 8 | [jlbsck](https://makerworld.com/en/models/191430-print-in-place-box-container-with-lid) | Nije preuzet |
 | Rebrasta čaša za četkice | Povučen | Nakit i kozmetika | 19 | 73 / 5 | [idlemade](https://makerworld.com/en/models/1959937-fluted-makeup-brush-holder-pen-pencil-cup) | Nije preuzet |
 | Torbica za četkice | Povučen | Nakit i kozmetika | 29 | 140 / 8 | [TheHexArtist](https://makerworld.com/en/models/1997613-sculptural-drawstring-makeup-brush-organizer) | Nije preuzet |
-| Nordijski organizator | Aktivan | Nakit i kozmetika | 39 | 188 / 14 | [vale426](https://makerworld.com/en/models/3109968-nordic-ribbed-multi-organizer) | Nije preuzet |
+| Nordijski organizator | Povučen | Nakit i kozmetika | 39 | 188 / 14 | [vale426](https://makerworld.com/en/models/3109968-nordic-ribbed-multi-organizer) | Nije preuzet |
 | Kutija za vatu i štapiće | Aktivan | Kuhinja i kupatilo | 33 | 220 / 13 | [markiel3d](https://makerworld.com/en/models/3431613-cotton-swab-pad-organizer) | Nije preuzet |
 | Rebrasti organizator za četkice | Aktivan | Nakit i kozmetika | 25 | 135 / 8 | [idlemade](https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle) | Nije preuzet |
 | Stalak za gumice u obliku balerine | Aktivan | Nakit i kozmetika | 25 | 85 / 7 | [Chemzy](https://makerworld.com/en/models/1384274-ballerina-2-tier-scrunchie-holder-stand) | Nije preuzet |
@@ -103,7 +103,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Rebrasta klizna kutija | Povučen | Odlaganje | 15 | 53 / 4 | [Wilson_stl](https://www.thingiverse.com/thing:7293642) | Da |
 | Rebrasta kvadratna posudica | Aktivan | Posudice i pladnjevi | 15 | 45 / 3.5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334153) | Da |
 | Rebrasta okrugla posudica | Povučen | Posudice i pladnjevi | 15 | 39 / 3 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7333543) | Da |
-| Rebrasta cvjetna posudica | Aktivan | Posudice i pladnjevi | 15 | 64 / 5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334154) | Da |
+| Rebrasta cvjetna posudica | Povučen | Posudice i pladnjevi | 15 | 64 / 5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334154) | Da |
 | Zidna saksija s pliticom | Povučen | Zidne saksije | 29 | 197 / 6.3 | [nordicreativa](https://makerworld.com/en/models/1690677-wall-mounted-plant-pot-with-removable-drip-tray) | Nije preuzet |
 | Saksije na drvenoj šipki | Povučen | Zidne saksije | 25 | 409 / 15.2 | [The_Print](https://makerworld.com/en/models/2782588-vertical-pot-planter) | Nije preuzet |
 | Japandi zidna vaza | Povučen | Zidne saksije | 22 | 118 / 6.5 | [zidri](https://makerworld.com/en/models/2068891-japandi-vase-for-an-acoustic-wall) | Nije preuzet |
@@ -128,7 +128,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Polica s kukicama za ključeve | Povučen | Zidni nosači | 29 | 187 / 3.7 | [Q_Craft](https://makerworld.com/en/models/2694438-modern-shelf-with-hooks-q_craft) | Nije preuzet |
 | Zidni držač za ključeve | Povučen | Zidni nosači | 25 | 58 / 2.3 | [lab_creator](https://makerworld.com/en/models/3452100-key-holder-pocket-organizer-storage) | Nije preuzet |
 | Zidna kuka | Povučen | Zidni nosači | 9 | 10 / 0.4 | [yekta](https://makerworld.com/en/models/2124904-wall-hook-coat-hanger-towel-rack) | Nije preuzet |
-| Rebrasti organizator za kozmetiku | Aktivan | Nakit i kozmetika | 25 | 186 / 7.4 | [biy.shop](https://makerworld.com/en/models/2799359-modern-ribbed-multi-purpose-organizer) | Nije preuzet |
+| Rebrasti organizator za kozmetiku | Povučen | Nakit i kozmetika | 25 | 186 / 7.4 | [biy.shop](https://makerworld.com/en/models/2799359-modern-ribbed-multi-purpose-organizer) | Nije preuzet |
 | Mrežasta čaša | Povučen | Radni sto | 15 | 153 / 11.2 | [janberrydesign](https://makerworld.com/en/models/1802748-mesh-cup-universal-storage-container) | Nije preuzet |
 | Rebrasta duga za fotografije | Aktivan | Okviri za slike | 9 | 12 / 0.7 | [Brana 3D](https://makerworld.com/en/models/2647856-photo-holder#profileId-2926902) | Nije preuzet |
 | Pleteno srce za fotografije | Aktivan | Okviri za slike | 9 | 7 / 0.74 | [OrangeSs](https://makerworld.com/en/models/2280729-knitted-heart-photo-stand#profileId-2487075) | Nije preuzet |
@@ -171,10 +171,11 @@ Svi direktni linkovi za besplatnu štampu, licence i planovi po komadu: [Slatke-
 
 ## Povučeno po odabiru i odobrenom pregledu · 08–09.12.2026.
 
-Povučeno je 55 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
+Povučeno je 60 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
 
 | ID na sajtu | Proizvod |
 |---|---|
+| 80 | Lampa na tronošcu |
 | 81 | Rebrasta LED lampa |
 | 82 | Lampa od listića |
 | 83 | Talasasta lampa |
@@ -194,10 +195,12 @@ Povučeno je 55 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 116 | Kutija s ladicama |
 | 117 | Stalak za ogrlice |
 | 118 | Konus za prstenje |
+| 119 | Rebrasta kutijica |
 | 120 | Kutija s uzorkom |
 | 121 | Kutija sa šarkom |
 | 122 | Rebrasta čaša za četkice |
 | 123 | Torbica za četkice |
+| 124 | Nordijski organizator |
 | 129 | Biserni okvir |
 | 130 | Instax okvir |
 | 132 | Kumo okvir |
@@ -211,6 +214,7 @@ Povučeno je 55 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 156 | Ovalna tacna |
 | 157 | Mjesečeva posudica |
 | 160 | Rebrasta okrugla posudica |
+| 161 | Rebrasta cvjetna posudica |
 | 162 | Zidna saksija s pliticom |
 | 163 | Saksije na drvenoj šipki |
 | 164 | Japandi zidna vaza |
@@ -229,6 +233,7 @@ Povučeno je 55 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 183 | Polica s kukicama za ključeve |
 | 184 | Zidni držač za ključeve |
 | 185 | Zidna kuka |
+| 186 | Rebrasti organizator za kozmetiku |
 | 187 | Mrežasta čaša |
 
 Izvorni odabir: [withdrawn-2026-12-08.json](../production/nana/withdrawn-2026-12-08.json). Za postojeću SQL Server prodavnicu primijeniti [2026-12-08-withdraw-selected.sql](../production/nana/sql/2026-12-08-withdraw-selected.sql), koji provjerava ID, naziv i putanju slike iz Nana kataloga prije arhiviranja.
@@ -246,6 +251,12 @@ Poslije skripta za tekstove i slike primijeniti [2026-12-09-withdraw-screenshots
 Dodatno je povučeno 7 proizvoda u crnoj ili vrlo tamnoj boji na naslovnim fotografijama. [Odabir i razlozi](../production/nana/withdrawn-dark-products-2026-12-09.json).
 
 Poslije prethodnih povlačenja primijeniti [2026-12-09-withdraw-dark-products.sql](../production/nana/sql/2026-12-09-withdraw-dark-products.sql). ID-jevi, datoteke i istorija narudžbi ostaju sačuvani.
+
+## Vizuelno slični proizvodi · 09.12.2026.
+
+Povučeno je 5 sličnih modela, uz zadržavanje svjetlijih i lakših alternativa prema postojećim procjenama materijala. Držači za fotografije nisu mijenjani. [Poređenje i zadržani proizvodi](../production/nana/withdrawn-similar-products-2026-12-09.json).
+
+Nakon prethodnih povlačenja primijeniti [2026-12-09-withdraw-similar-products.sql](../production/nana/sql/2026-12-09-withdraw-similar-products.sql). Skript izričito štiti kategoriju okvira i držača za slike.
 
 ## Jezik i fotografije · 09.12.2026.
 

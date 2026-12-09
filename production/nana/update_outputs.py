@@ -178,6 +178,11 @@ if (HERE / 'withdrawn-dark-products-2026-12-09.json').exists():
     doc += ['', '## Crni i tamni proizvodi · 09.12.2026.', '',
             f"Dodatno je povučeno {len(dark)} proizvoda u crnoj ili vrlo tamnoj boji na naslovnim fotografijama. [Odabir i razlozi](../production/nana/withdrawn-dark-products-2026-12-09.json).", '',
             'Poslije prethodnih povlačenja primijeniti [2026-12-09-withdraw-dark-products.sql](../production/nana/sql/2026-12-09-withdraw-dark-products.sql). ID-jevi, datoteke i istorija narudžbi ostaju sačuvani.']
+if (HERE / 'withdrawn-similar-products-2026-12-09.json').exists():
+    similar = json.loads((HERE / 'withdrawn-similar-products-2026-12-09.json').read_text(encoding='utf-8'))
+    doc += ['', '## Vizuelno slični proizvodi · 09.12.2026.', '',
+            f"Povučeno je {len(similar)} sličnih modela, uz zadržavanje svjetlijih i lakših alternativa prema postojećim procjenama materijala. Držači za fotografije nisu mijenjani. [Poređenje i zadržani proizvodi](../production/nana/withdrawn-similar-products-2026-12-09.json).", '',
+            'Nakon prethodnih povlačenja primijeniti [2026-12-09-withdraw-similar-products.sql](../production/nana/sql/2026-12-09-withdraw-similar-products.sql). Skript izričito štiti kategoriju okvira i držača za slike.']
 doc += ['', '## Jezik i fotografije · 09.12.2026.', '',
         'Pregledane su fotografije i tekstovi kataloga. [Pregled uklonjenih slika](../production/nana/image-quality-review-2026-12-09.json) navodi odabir. [SQL skript](../production/nana/sql/2026-12-09-copy-and-images.sql) osvježava nazive, opise i odabrane galerije te arhivira zidnu kuku, uz očuvanje ID-jeva, cijena, zaliha aktivnih proizvoda i administratorskih fotografija izvan izvorne kolekcije.']
 (ROOT / 'docs/nana-decor-katalog.md').write_text('\n'.join(doc) + '\n', encoding='utf-8')

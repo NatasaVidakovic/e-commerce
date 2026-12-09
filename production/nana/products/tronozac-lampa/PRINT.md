@@ -1,6 +1,6 @@
 # Lampa na tronošcu
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Oba modela imaju geometrijsko sjenilo i tri nožice. Zadržana je manja lampica za LED čajnu svijeću, s manjom procijenjenom potrošnjom materijala i vremenom štampe.
 
 Dizajn: Table Lamp – with Tripod — janberrydesign
 Izvor: https://makerworld.com/en/models/1532481-table-lamp-with-tripod

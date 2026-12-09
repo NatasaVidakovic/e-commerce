@@ -28,38 +28,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
       "noteKey": "SHADE_ONLY"
     }
   },
-  "Lampa na tronošcu": {
-    "originalDesign": "Table Lamp – with Tripod",
-    "designer": "janberrydesign",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 1,
-    "homeSize": "large",
-    "homeGallery": true,
-    "dimensions": {
-      "status": "complete",
-      "scalePercent": 100,
-      "measurements": [
-        {
-          "kind": "height",
-          "millimetres": 230
-        },
-        {
-          "kind": "baseDiameter",
-          "millimetres": 140
-        },
-        {
-          "kind": "shadeDiameter",
-          "millimetres": 130
-        },
-        {
-          "kind": "shadeHeight",
-          "millimetres": 150
-        }
-      ]
-    }
-  },
   "Origami lampica": {
     "originalDesign": "Table Tealight Lamp Set 2",
     "designer": "3D_Fun_Factory",
@@ -203,26 +171,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 51,
     "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Rebrasta kutijica": {
-    "originalDesign": "Ribbed Storage Box – Print Only or Hybrid Design",
-    "designer": "janberrydesign",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 47,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Nordijski organizator": {
-    "originalDesign": "Nordic ribbed multi-organizer",
-    "designer": "vale426",
-    "license": "Standard Digital File (lično); autor nudi komercijalnu",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 23,
-    "homeSize": "large",
     "homeGallery": true
   },
   "Kutija za vatu i štapiće": {
@@ -391,34 +339,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
       ]
     }
   },
-  "Rebrasta cvjetna posudica": {
-    "originalDesign": "Ultimate Stackable Ribbed Organizer Bowl (Floral Edition - V3) | Interlocking & No-Slip",
-    "designer": "ahmetutkuozkan",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "material": "PLA",
-    "imageKind": "stl-render",
-    "homeOrder": 59,
-    "homeSize": "small",
-    "homeGallery": true,
-    "dimensions": {
-      "status": "complete",
-      "scalePercent": 100,
-      "measurements": [
-        {
-          "kind": "width",
-          "millimetres": 148.06
-        },
-        {
-          "kind": "depth",
-          "millimetres": 144.34
-        },
-        {
-          "kind": "height",
-          "millimetres": 31.8
-        }
-      ]
-    }
-  },
   "Lučni držač za salvete": {
     "originalDesign": "Arch Napkin Holder",
     "designer": "BedriddenDesign",
@@ -476,16 +396,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 99,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Rebrasti organizator za kozmetiku": {
-    "originalDesign": "Modern Ribbed Multi-Purpose Organizer",
-    "designer": "biy.shop",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 104,
     "homeSize": "medium",
     "homeGallery": true
   },

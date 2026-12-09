@@ -1,6 +1,6 @@
 # Rebrasta cvjetna posudica
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Slična svijetla posudica u obliku cvijeta za nakit. Zadržana je manja Bloom zdjelica s manjom procijenjenom potrošnjom materijala i vremenom štampe.
 
 Dizajn: Ultimate Stackable Ribbed Organizer Bowl (Floral Edition - V3) | Interlocking & No-Slip — ahmetutkuozkan
 Izvor: https://www.thingiverse.com/thing:7334154

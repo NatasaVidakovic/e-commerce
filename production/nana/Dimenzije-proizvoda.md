@@ -7,15 +7,13 @@ Unose se samo potvrđene mjere. Prečnik magneta i format kompatibilne fotografi
 | Proizvod | Potvrđene mjere | Obuhvat | Izvor |
 |---|---|---|---|
 | Cumulis lampa | Širina sjenila: 160 mm; Visina sjenila: 200 mm. Ovo su mjere sjenila. Ukupna visina lampe zavisi od izabranog postolja. | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/2012709-cumulis-table-lamp) |
-| Lampa na tronošcu | Visina: 230 mm; Prečnik osnove: 140 mm; Prečnik sjenila: 130 mm; Visina sjenila: 150 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/1532481-table-lamp-with-tripod) |
 | Saksija u obliku mačke | Prečnik otvora za biljku: 55 mm; Dubina otvora za biljku: 50 mm. Ovo su unutrašnje mjere otvora. Spoljašnje mjere saksije još nisu potvrđene. | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/1904396-planter-cat) |
 | Rebrasti organizator za četkice | Širina: 168 mm; Dubina: 93 mm; Visina: 105 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle) |
 | Rebrasta kvadratna posudica | Širina: 101.98 mm; Dubina: 101.98 mm; Visina: 31.93 mm.  | Spoljašnje mjere | [STL geometrija](https://www.thingiverse.com/thing:7334153) |
-| Rebrasta cvjetna posudica | Širina: 148.06 mm; Dubina: 144.34 mm; Visina: 31.8 mm.  | Spoljašnje mjere | [STL geometrija](https://www.thingiverse.com/thing:7334154) |
 | Spajalica s mašnom | Širina: 29 mm; Visina: 51 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345) |
 | Spajalica u obliku šolje kafe | Širina: 19 mm; Visina: 61 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380) |
 
-Bez potvrđenih mjera: 41 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
+Bez potvrđenih mjera: 38 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
 
 | Proizvod | Original za provjeru |
 |---|---|
@@ -31,8 +29,6 @@ Bez potvrđenih mjera: 41 proizvoda. Za njih su potrebni originalni STL/3MF fajl
 | Čipkasta pahulja | [cipkasta-pahulja](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) |
 | Zvjezdasta pahulja | [zvjezdasta-pahulja](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) |
 | Posudice u obliku lista | [listic-posudice](https://makerworld.com/en/models/1975425-leaf-dishes) |
-| Rebrasta kutijica | [rebrasta-kutijica](https://makerworld.com/en/models/3372755-ribbed-storage-box-print-only-or-hybrid-design) |
-| Nordijski organizator | [nordijski-organizer](https://makerworld.com/en/models/3109968-nordic-ribbed-multi-organizer) |
 | Kutija za vatu i štapiće | [organizer-vata](https://makerworld.com/en/models/3431613-cotton-swab-pad-organizer) |
 | Stalak za gumice u obliku balerine | [balerina-gumice](https://makerworld.com/en/models/1384274-ballerina-2-tier-scrunchie-holder-stand) |
 | Stalak za gumice | [stalak-gumice](https://makerworld.com/en/models/2103952-hair-scrunchie-holder-stand-compact-organizer) |
@@ -50,7 +46,6 @@ Bez potvrđenih mjera: 41 proizvoda. Za njih su potrebni originalni STL/3MF fajl
 | Bloom zdjelica | [bloom-zdjelica](https://makerworld.com/en/models/3058613-bloom-bowl) |
 | Svjetleća kugla | [svjetleca-kugla](https://makerworld.com/en/models/2027232-glowing-tealight-balls-cozy-lamp) |
 | Rebrasti svijećnjak za čajnu svijeću | [rebrasti-cajni-svijecnjak](https://makerworld.com/en/models/3532886-minimalist-candle-holder-for-led-candles) |
-| Rebrasti organizator za kozmetiku | [rebrasti-organizer-kozmetika](https://makerworld.com/en/models/2799359-modern-ribbed-multi-purpose-organizer) |
 | Rebrasta duga za fotografije | [duga-drzac-fotografija](https://makerworld.com/en/models/2647856-photo-holder#profileId-2926902) |
 | Pleteno srce za fotografije | [pleteno-srce-fotografija](https://makerworld.com/en/models/2280729-knitted-heart-photo-stand#profileId-2487075) |
 | Cvijet za fotografije | [cvijet-drzac-fotografija](https://makerworld.com/en/models/1383207-flower-photo-stand#profileId-1432051) |

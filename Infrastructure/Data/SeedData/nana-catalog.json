@@ -27,9 +27,9 @@
     "imageCount": 1,
     "primaryImage": "tronozac-lampa-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -752,9 +752,9 @@
     "imageCount": 1,
     "primaryImage": "rebrasta-kutijica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -850,9 +850,9 @@
     "imageCount": 2,
     "primaryImage": "nordijski-organizer-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [
       "Nordijski organizer"
@@ -1562,9 +1562,9 @@
     "imageCount": 0,
     "primaryImage": "rebrasta-cvjetna-posudica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -2054,7 +2054,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [
       "Rebrasti organizer za kozmetiku"

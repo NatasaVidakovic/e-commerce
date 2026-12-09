@@ -102,7 +102,7 @@
     "slug": "tronozac-lampa",
     "imageCount": 1,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 286.0,
     "hours": 13.0,
@@ -149,12 +149,12 @@
     "imageKind": "edited-photo",
     "primaryImage": "tronozac-lampa-cover.jpg",
     "homeOrder": 1,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Oba modela imaju geometrijsko sjenilo i tri nožice. Zadržana je manja lampica za LED čajnu svijeću, s manjom procijenjenom potrošnjom materijala i vremenom štampe.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "dimensions": {
       "status": "complete",
       "scalePercent": 100,
@@ -185,7 +185,9 @@
     },
     "galleryImages": [
       "tronozac-lampa-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 80
   },
   {
     "name": "Rebrasta LED lampa",
@@ -2702,7 +2704,7 @@
     "slug": "rebrasta-kutijica",
     "imageCount": 1,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 249.0,
     "hours": 16.0,
@@ -2749,15 +2751,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "rebrasta-kutijica-cover.jpg",
     "homeOrder": 47,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Slična duguljasta rebrasta kutija s poklopcem. Zadržana je svjetlija kutija za vatu i štapiće, s manjom procijenjenom potrošnjom materijala i vremenom štampe.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "rebrasta-kutijica-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 119
   },
   {
     "name": "Kutija s uzorkom",
@@ -3042,7 +3046,7 @@
     "slug": "nordijski-organizer",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 188.0,
     "hours": 14.0,
@@ -3089,19 +3093,21 @@
     "imageKind": "edited-photo",
     "primaryImage": "nordijski-organizer-cover.jpg",
     "homeOrder": 23,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Sličan rebrasti organizator za četkice i kozmetiku. Zadržan je jednostavniji pravougaoni model s manjom procijenjenom potrošnjom materijala.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "previousNames": [
       "Nordijski organizer"
     ],
     "galleryImages": [
       "nordijski-organizer-1.jpg",
       "nordijski-organizer-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 124
   },
   {
     "name": "Kutija za vatu i štapiće",
@@ -5508,7 +5514,7 @@
     "slug": "rebrasta-cvjetna-posudica",
     "imageCount": 0,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 64,
     "hours": 5,
@@ -5557,12 +5563,12 @@
       31.8
     ],
     "homeOrder": 59,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Slična svijetla posudica u obliku cvijeta za nakit. Zadržana je manja Bloom zdjelica s manjom procijenjenom potrošnjom materijala i vremenom štampe.",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true,
+    "homeGallery": false,
     "dimensions": {
       "status": "complete",
       "scalePercent": 100,
@@ -5593,7 +5599,9 @@
         "checkedOn": "2026-12-08"
       }
     },
-    "galleryImages": []
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 161
   },
   {
     "name": "Zidna saksija s pliticom",
@@ -7230,18 +7238,20 @@
     "imageKind": "edited-photo",
     "primaryImage": "rebrasti-organizer-kozmetika-cover.jpg",
     "homeOrder": 104,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno nakon odobrenog pregleda vizuelno sličnih proizvoda. Sličan svijetli rebrasti organizator za kozmetiku. Zadržan je lakši model za četkice prema postojećoj procjeni materijala.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "previousNames": [
       "Rebrasti organizer za kozmetiku"
     ],
     "galleryImages": [
       "rebrasti-organizer-kozmetika-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 186
   },
   {
     "name": "Mrežasta čaša",
