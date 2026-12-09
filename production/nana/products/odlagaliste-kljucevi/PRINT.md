@@ -1,6 +1,6 @@
 # Zidni držač za ključeve
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Key holder, pocket organizer, storage — lab_creator
 Izvor: https://makerworld.com/en/models/3452100-key-holder-pocket-organizer-storage

@@ -60,26 +60,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
       ]
     }
   },
-  "Rebrasta LED lampa": {
-    "originalDesign": "LED Lamp – Kit 001",
-    "designer": "Andy94",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 4,
-    "homeSize": "large",
-    "homeGallery": true
-  },
-  "Talasasta lampa": {
-    "originalDesign": "Lampe Wavy – Design Moderne & Ambiance Cosy",
-    "designer": "NEILIME",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 3,
-    "homeSize": "large",
-    "homeGallery": true
-  },
   "Origami lampica": {
     "originalDesign": "Table Tealight Lamp Set 2",
     "designer": "3D_Fun_Factory",
@@ -87,26 +67,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 14,
-    "homeSize": "large",
-    "homeGallery": true
-  },
-  "Zephyr vaza": {
-    "originalDesign": "Zephyr Vase",
-    "designer": "Clockspring",
-    "license": "MyMiniFactory Exclusive – Credit – Noncommercial",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 10,
-    "homeSize": "large",
-    "homeGallery": true
-  },
-  "Aurelia vaze": {
-    "originalDesign": "Aurelia – minimalist Scandinavian vases",
-    "designer": "RetronPrint",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 5,
     "homeSize": "large",
     "homeGallery": true
   },
@@ -165,26 +125,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
       "noteKey": "OPENING_ONLY"
     }
   },
-  "Zidna saksija": {
-    "originalDesign": "Arc Textured Wall Planter – Art Deco",
-    "designer": "nordicreativa",
-    "license": "CC BY-ND (prodaja dozvoljena bez izmjena modela)",
-    "material": "PETG",
-    "imageKind": "edited-photo",
-    "homeOrder": 20,
-    "homeSize": "large",
-    "homeGallery": true
-  },
-  "Jastučasta saksija": {
-    "originalDesign": "Planter",
-    "designer": "Karlj00",
-    "license": "CC BY-SA (prodaja dozvoljena uz navođenje autora)",
-    "material": "PETG",
-    "imageKind": "edited-photo",
-    "homeOrder": 21,
-    "homeSize": "large",
-    "homeGallery": true
-  },
   "Okrugla posudica": {
     "originalDesign": "Bobbly Tray – Parametric (okrugla)",
     "designer": "josemazcunan",
@@ -224,26 +164,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeOrder": 28,
     "homeSize": "medium",
     "homeGallery": true
-  },
-  "Japandi jelka": {
-    "originalDesign": "Japandi Christmas Tree",
-    "designer": "CaneForgeStudio",
-    "license": "MakerWorld Exclusive (lično)",
-    "material": "PLA",
-    "imageKind": "source-photo",
-    "homeOrder": 30,
-    "homeSize": "medium",
-    "homeGallery": true,
-    "dimensions": {
-      "status": "partial",
-      "scalePercent": 100,
-      "measurements": [
-        {
-          "kind": "height",
-          "millimetres": 150
-        }
-      ]
-    }
   },
   "Spiralna jelka": {
     "originalDesign": "Minimal Spiral Christmas Tree LED Candle Holder",
@@ -315,36 +235,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Kutija s uzorkom": {
-    "originalDesign": "Storage Box",
-    "designer": "Marcove",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 48,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Rebrasta čaša za četkice": {
-    "originalDesign": "Fluted Makeup Brush Holder / Pen Cup",
-    "designer": "idlemade",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 42,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Torbica za četkice": {
-    "originalDesign": "Sculptural Drawstring Makeup Brush Organizer",
-    "designer": "TheHexArtist",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 45,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
   "Nordijski organizator": {
     "originalDesign": "Nordic ribbed multi-organizer",
     "designer": "vale426",
@@ -413,16 +303,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "Instax okvir": {
-    "originalDesign": "Instax Mini Bubble Frame – All Magnets + Stand",
-    "designer": "dpappo",
-    "license": "MakerWorld Exclusive (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 63,
-    "homeSize": "small",
-    "homeGallery": true
-  },
   "Držač za fotografije u obliku srca": {
     "originalDesign": "Heart Photo Stand for Polaroids",
     "designer": "israpalomar",
@@ -431,16 +311,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 64,
     "homeSize": "small",
-    "homeGallery": true
-  },
-  "Kumo okvir": {
-    "originalDesign": "Kumo Frame – Japandi Snap-Fit Photo Frame 10x15 cm",
-    "designer": "NuPa03",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 16,
-    "homeSize": "large",
     "homeGallery": true
   },
   "Stalak za slušalice": {
@@ -481,16 +351,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 36,
     "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Futrola za AirPods Pro 2": {
-    "originalDesign": "AirPods Pro 2 Honeycomb Case",
-    "designer": "random3design",
-    "license": "CC BY-NC",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 77,
-    "homeSize": "small",
     "homeGallery": true
   },
   "Spiralni podmetači": {
@@ -581,30 +441,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
       ]
     }
   },
-  "Rebrasta okrugla posudica": {
-    "originalDesign": "Ultimate Stackable Ribbed Organizer Bowl (Round Edition - V1) | Interlocking & No-Slip",
-    "designer": "ahmetutkuozkan",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "material": "PLA",
-    "imageKind": "stl-render",
-    "homeOrder": 60,
-    "homeSize": "small",
-    "homeGallery": true,
-    "dimensions": {
-      "status": "complete",
-      "scalePercent": 100,
-      "measurements": [
-        {
-          "kind": "diameter",
-          "millimetres": 101.92
-        },
-        {
-          "kind": "height",
-          "millimetres": 31.9
-        }
-      ]
-    }
-  },
   "Rebrasta cvjetna posudica": {
     "originalDesign": "Ultimate Stackable Ribbed Organizer Bowl (Floral Edition - V3) | Interlocking & No-Slip",
     "designer": "ahmetutkuozkan",
@@ -632,26 +468,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
         }
       ]
     }
-  },
-  "Zidni držač za reznice": {
-    "originalDesign": "Propagation Station The Block",
-    "designer": "anielores",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 84,
-    "homeSize": "medium",
-    "homeGallery": false
-  },
-  "Postolje za biljke": {
-    "originalDesign": "Plant Stand",
-    "designer": "Fodelec",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 86,
-    "homeSize": "medium",
-    "homeGallery": false
   },
   "Lučni držač za salvete": {
     "originalDesign": "Arch Napkin Holder",
@@ -682,26 +498,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeOrder": 89,
     "homeSize": "medium",
     "homeGallery": false
-  },
-  "Pladanj Aura": {
-    "originalDesign": "Bandeja Aura (Tray Aura)",
-    "designer": "clube",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 92,
-    "homeSize": "medium",
-    "homeGallery": false
-  },
-  "Japandi rebrasti pladanj": {
-    "originalDesign": "Japandi Ribbed Harmony Tray",
-    "designer": "Dot.Design",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 94,
-    "homeSize": "medium",
-    "homeGallery": true
   },
   "Ovalni pladanj talasaste ivice": {
     "originalDesign": "Oval Tray – Customizable Size",
@@ -753,36 +549,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "medium",
     "homeGallery": true
   },
-  "VØID DROP vaza": {
-    "originalDesign": "VØID DROP, Multi-functional Mindfulness Vase",
-    "designer": "duemakers",
-    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 100,
-    "homeSize": "medium",
-    "homeGallery": false
-  },
-  "Polica s kukicama za ključeve": {
-    "originalDesign": "Modern shelf with hooks",
-    "designer": "Q_Craft",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 101,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Zidni držač za ključeve": {
-    "originalDesign": "Key holder, pocket organizer, storage",
-    "designer": "lab_creator",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 102,
-    "homeSize": "medium",
-    "homeGallery": false
-  },
   "Rebrasti organizator za kozmetiku": {
     "originalDesign": "Modern Ribbed Multi-Purpose Organizer",
     "designer": "biy.shop",
@@ -790,16 +556,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "material": "PLA",
     "imageKind": "edited-photo",
     "homeOrder": 104,
-    "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Mrežasta čaša": {
-    "originalDesign": "Mesh Cup – Universal Storage Container",
-    "designer": "janberrydesign",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 105,
     "homeSize": "medium",
     "homeGallery": true
   },

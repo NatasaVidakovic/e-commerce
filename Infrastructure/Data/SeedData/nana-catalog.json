@@ -46,9 +46,9 @@
     "imageCount": 2,
     "primaryImage": "rebrasta-led-lampa-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -86,9 +86,9 @@
     "imageCount": 2,
     "primaryImage": "valovita-lampa-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [
       "Valovita lampa"
@@ -144,9 +144,9 @@
     "imageCount": 2,
     "primaryImage": "zephyr-vaza-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -185,7 +185,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -302,7 +302,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -321,7 +321,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -479,9 +479,9 @@
     "imageCount": 1,
     "primaryImage": "japandi-jelka-1.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -773,7 +773,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -811,9 +811,9 @@
     "imageCount": 2,
     "primaryImage": "rebrasta-casa-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -832,7 +832,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -977,7 +977,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -1017,7 +1017,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -1178,7 +1178,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -1544,9 +1544,9 @@
     "imageCount": 0,
     "primaryImage": "rebrasta-okrugla-posudica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -1661,7 +1661,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [
       "Zidna stanica za reznice"
@@ -1701,7 +1701,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [],
     "galleryImages": [
@@ -1815,9 +1815,9 @@
     "imageCount": 2,
     "primaryImage": "pladanj-aura-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [],
     "galleryImages": [
@@ -1855,7 +1855,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [],
     "galleryImages": [
@@ -1972,9 +1972,9 @@
     "imageCount": 2,
     "primaryImage": "void-drop-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [],
     "galleryImages": [
@@ -1993,7 +1993,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [],
     "galleryImages": [
@@ -2013,7 +2013,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [
       "Odlagalište za ključeve"
@@ -2075,7 +2075,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": null,
     "previousNames": [],
     "galleryImages": [

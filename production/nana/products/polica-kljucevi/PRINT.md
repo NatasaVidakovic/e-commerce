@@ -1,6 +1,6 @@
 # Polica s kukicama za ključeve
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Modern shelf with hooks — Q_Craft
 Izvor: https://makerworld.com/en/models/2694438-modern-shelf-with-hooks-q_craft

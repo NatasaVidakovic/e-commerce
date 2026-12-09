@@ -139,12 +139,16 @@
                   <p>{{ 'NANA.DIMENSIONS.UNVERIFIED' | translate }}</p>
                 }
               </section>
-              <details class="nana-product-provenance">
-                <summary>{{ 'NANA.MATERIAL_AND_DESIGN' | translate }}</summary>
-                <p>{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>
-                <p>{{ 'NANA.DESIGN_BY' | translate }} {{ data.designer }}</p>
-                <app-product-print-model [productId]="product.id" />
-              </details>
+              @if (accountService.isAdmin()) {
+                <details class="nana-product-provenance">
+                  <summary>{{ 'NANA.MATERIAL_AND_DESIGN' | translate }}</summary>
+                  <p>{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>
+                  <p>{{ 'NANA.DESIGN_BY' | translate }} {{ data.designer }}</p>
+                  <app-product-print-model [productId]="product.id" />
+                </details>
+              } @else {
+                <p class="nana-product-material">{{ data.material }} · {{ 'NANA.PRINTED_COLOUR' | translate }}</p>
+              }
             }
 
             <!-- Colour the piece is printed in -->

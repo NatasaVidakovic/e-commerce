@@ -168,6 +168,11 @@ if withdrawn:
     doc += ['', 'Izvorni odabir: [withdrawn-2026-12-08.json](../production/nana/withdrawn-2026-12-08.json). Za postojeću SQL Server prodavnicu primijeniti [2026-12-08-withdraw-selected.sql](../production/nana/sql/2026-12-08-withdraw-selected.sql), koji provjerava ID, naziv i putanju slike iz Nana kataloga prije arhiviranja.']
     if (HERE / 'reviewed-withdrawals-2026-12-08.json').exists():
         doc += ['', 'Dodatnih sedam proizvoda povučeno je nakon odobrenog pregleda slika i složenosti: [odabir i razlozi](../production/nana/reviewed-withdrawals-2026-12-08.json). Za njih koristiti zaseban [SQL skript pregleda](../production/nana/sql/2026-12-08-reviewed-withdrawals.sql).']
+if (HERE / 'withdrawn-from-screenshots-2026-12-09.json').exists():
+    selected = json.loads((HERE / 'withdrawn-from-screenshots-2026-12-09.json').read_text(encoding='utf-8'))
+    doc += ['', '## Izbor s poslatih slika · 09.12.2026.', '',
+            f"Povučeno je {len(selected)} različitih proizvoda koje je vlasnica označila na slikama. [Odabir](../production/nana/withdrawn-from-screenshots-2026-12-09.json) čuva nazive, lokalne ID-jeve i izvorne oznake proizvoda.", '',
+            'Poslije skripta za tekstove i slike primijeniti [2026-12-09-withdraw-screenshots.sql](../production/nana/sql/2026-12-09-withdraw-screenshots.sql). Javni katalog ne prikazuje ove proizvode; istorija narudžbi i datoteke su sačuvani.']
 doc += ['', '## Jezik i fotografije · 09.12.2026.', '',
         'Pregledane su fotografije i tekstovi kataloga. [Pregled uklonjenih slika](../production/nana/image-quality-review-2026-12-09.json) navodi odabir. [SQL skript](../production/nana/sql/2026-12-09-copy-and-images.sql) osvježava nazive, opise i odabrane galerije te arhivira zidnu kuku, uz očuvanje ID-jeva, cijena, zaliha aktivnih proizvoda i administratorskih fotografija izvan izvorne kolekcije.']
 (ROOT / 'docs/nana-decor-katalog.md').write_text('\n'.join(doc) + '\n', encoding='utf-8')

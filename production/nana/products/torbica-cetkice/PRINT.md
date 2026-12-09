@@ -1,6 +1,6 @@
 # Torbica za četkice
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Sculptural Drawstring Makeup Brush Organizer — TheHexArtist
 Izvor: https://makerworld.com/en/models/1997613-sculptural-drawstring-makeup-brush-organizer

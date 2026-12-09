@@ -195,7 +195,7 @@
     "slug": "rebrasta-led-lampa",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 269.0,
     "hours": 9.0,
@@ -245,16 +245,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "rebrasta-led-lampa-cover.jpg",
     "homeOrder": 4,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "rebrasta-led-lampa-1.jpg",
       "rebrasta-led-lampa-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 81
   },
   {
     "name": "Lampa od listića",
@@ -328,7 +330,7 @@
     "slug": "valovita-lampa",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 325.0,
     "hours": 14.0,
@@ -375,16 +377,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "valovita-lampa-cover.jpg",
     "homeOrder": 3,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "previousNames": [
       "Valovita lampa"
     ],
-    "galleryImages": []
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 83
   },
   {
     "name": "Origami lampica",
@@ -530,8 +534,8 @@
     "slug": "zephyr-vaza",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
+    "suggested": false,
+    "bestSelling": false,
     "grams": 85.0,
     "hours": 5.0,
     "material": "PLA",
@@ -571,16 +575,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "zephyr-vaza-cover.jpg",
     "homeOrder": 10,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "zephyr-vaza-1.jpg",
       "zephyr-vaza-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 86
   },
   {
     "name": "ZARA vaza",
@@ -728,13 +734,15 @@
     "imageKind": "edited-photo",
     "primaryImage": "aurelia-vaza-cover.jpg",
     "homeOrder": 5,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
-    "galleryImages": []
+    "homeGallery": false,
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 88
   },
   {
     "name": "Rebrasta vaza",
@@ -1165,15 +1173,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "zidna-saksija-cover.jpg",
     "homeOrder": 20,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "zidna-saksija-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 94
   },
   {
     "name": "Jastučasta saksija",
@@ -1232,15 +1242,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "jastucasta-saksija-cover.jpg",
     "homeOrder": 21,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "jastucasta-saksija-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 95
   },
   {
     "name": "Rebrasta zdjela",
@@ -1742,8 +1754,8 @@
     "slug": "japandi-jelka",
     "imageCount": 1,
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
+    "suggested": false,
+    "bestSelling": false,
     "grams": 25.0,
     "hours": 2.0,
     "material": "PLA",
@@ -1789,12 +1801,12 @@
     "imageKind": "source-photo",
     "primaryImage": "japandi-jelka-1.jpg",
     "homeOrder": 30,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "dimensions": {
       "status": "partial",
       "scalePercent": 100,
@@ -1813,7 +1825,9 @@
     },
     "galleryImages": [
       "japandi-jelka-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 104
   },
   {
     "name": "Spiralna jelka",
@@ -2800,16 +2814,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "kutija-uzorak-cover.jpg",
     "homeOrder": 48,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "kutija-uzorak-1.jpg",
       "kutija-uzorak-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 120
   },
   {
     "name": "Kutija sa šarkom",
@@ -2885,8 +2901,8 @@
     "slug": "rebrasta-casa",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
+    "suggested": false,
+    "bestSelling": false,
     "grams": 73.0,
     "hours": 5.0,
     "material": "PLA",
@@ -2934,15 +2950,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "rebrasta-casa-cover.jpg",
     "homeOrder": 42,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "rebrasta-casa-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 122
   },
   {
     "name": "Torbica za četkice",
@@ -2999,16 +3017,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "torbica-cetkice-cover.jpg",
     "homeOrder": 45,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "torbica-cetkice-1.jpg",
       "torbica-cetkice-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 123
   },
   {
     "name": "Nordijski organizator",
@@ -3504,16 +3524,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "instax-okvir-cover.jpg",
     "homeOrder": 63,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "instax-okvir-1.jpg",
       "instax-okvir-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 130
   },
   {
     "name": "Držač za fotografije u obliku srca",
@@ -3636,15 +3658,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "kumo-okvir-cover.jpg",
     "homeOrder": 16,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "kumo-okvir-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 132
   },
   {
     "name": "Polarni medvjed",
@@ -4159,16 +4183,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "futrola-airpods-cover.jpg",
     "homeOrder": 77,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "futrola-airpods-1.jpg",
       "futrola-airpods-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 141
   },
   {
     "name": "Spiralni podmetači",
@@ -5379,7 +5405,7 @@
     "slug": "rebrasta-okrugla-posudica",
     "imageCount": 0,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 39,
     "hours": 3,
@@ -5428,12 +5454,12 @@
       31.9
     ],
     "homeOrder": 60,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true,
+    "homeGallery": false,
     "dimensions": {
       "status": "complete",
       "scalePercent": 100,
@@ -5460,7 +5486,9 @@
         "checkedOn": "2026-12-08"
       }
     },
-    "galleryImages": []
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 160
   },
   {
     "name": "Rebrasta cvjetna posudica",
@@ -5868,16 +5896,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "stanica-reznice-cover.jpg",
     "homeOrder": 84,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
     "homeGallery": false,
     "previousNames": [
       "Zidna stanica za reznice"
     ],
-    "galleryImages": []
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 166
   },
   {
     "name": "Saksija od užeta",
@@ -5998,15 +6028,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "postolje-biljke-cover.jpg",
     "homeOrder": 86,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
     "homeGallery": false,
     "galleryImages": [
       "postolje-biljke-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 168
   },
   {
     "name": "Lučni držač za salvete",
@@ -6340,7 +6372,7 @@
     "slug": "pladanj-aura",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 63.0,
     "hours": 1.3,
@@ -6387,13 +6419,15 @@
     "imageKind": "edited-photo",
     "primaryImage": "pladanj-aura-cover.jpg",
     "homeOrder": 92,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
     "homeGallery": false,
-    "galleryImages": []
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 174
   },
   {
     "name": "Mjehurasti pladanj",
@@ -6514,16 +6548,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "pladanj-japandi-cover.jpg",
     "homeOrder": 94,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "pladanj-japandi-1.jpg",
       "pladanj-japandi-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 176
   },
   {
     "name": "Ovalni pladanj talasaste ivice",
@@ -6863,7 +6899,7 @@
     "slug": "void-drop",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 302.0,
     "hours": 6.6,
@@ -6910,15 +6946,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "void-drop-cover.jpg",
     "homeOrder": 100,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
     "homeGallery": false,
     "galleryImages": [
       "void-drop-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 182
   },
   {
     "name": "Polica s kukicama za ključeve",
@@ -6975,16 +7013,18 @@
     "imageKind": "edited-photo",
     "primaryImage": "polica-kljucevi-cover.jpg",
     "homeOrder": 101,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "polica-kljucevi-1.jpg",
       "polica-kljucevi-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 183
   },
   {
     "name": "Zidni držač za ključeve",
@@ -7041,9 +7081,9 @@
     "imageKind": "edited-photo",
     "primaryImage": "odlagaliste-kljucevi-cover.jpg",
     "homeOrder": 102,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
     "homeGallery": false,
@@ -7053,7 +7093,9 @@
     "galleryImages": [
       "odlagaliste-kljucevi-1.jpg",
       "odlagaliste-kljucevi-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 184
   },
   {
     "name": "Zidna kuka",
@@ -7242,15 +7284,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "mrezasta-casa-cover.jpg",
     "homeOrder": 105,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.",
     "restoreQuantityInStock": null,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "mrezasta-casa-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 187
   },
   {
     "name": "Rebrasta duga za fotografije",

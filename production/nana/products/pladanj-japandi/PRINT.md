@@ -1,6 +1,6 @@
 # Japandi rebrasti pladanj
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Japandi Ribbed Harmony Tray — Dot.Design
 Izvor: https://makerworld.com/en/models/2455048-japandi-ribbed-harmony-tray

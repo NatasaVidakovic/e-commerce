@@ -7,7 +7,7 @@ Nalog `natasa.vidakovic97@gmail.com` ima ulogu **Admin** i podešen je s lozinko
 ## Pregled modela
 
 - Admin: **Administracija → Katalog → detalji proizvoda → Model za štampu**. Ista kontrola dostupna je u „Materijal i dizajn“ na javnoj stranici proizvoda kada je prijavljen admin.
-- Kupac i gost: opis, potvrđene mjere odnosno njihov status, cijena, boje i slike ostaju dostupni. Link za model i kontrola za njegovo preuzimanje nisu prikazani.
+- Kupac i gost: opis, potvrđene mjere odnosno njihov status, cijena, boje i slike ostaju dostupni. Materijal je prikazan kao običan tekst, na primjer „PLA · Boja po tvom izboru“. Nema sklopivog odjeljka, oznake „Dizajn:“ ni kontrole za preuzimanje modela.
 - `GET /api/admin/products/{id}/print-model` provjerava serversku ulogu Admin. Gost dobija 401, običan korisnik 403, admin 200. Odgovor se ne kešira.
 - URL-ovi modela više nisu dio javnog `nana-product-data.ts` fajla ili frontend paketa. Generišu se u privatni API resurs `Infrastructure/Data/SeedData/nana-print-models.json` iz izvornog kataloga.
 
@@ -19,8 +19,8 @@ Nalog iz lokalne baze **ne prenosi se Git pushom ili objavom aplikacije**. Za dr
 
 ## Katalog nakon pregleda
 
-Aktivno je **78 proizvoda**. Sedam dodatno povučenih proizvoda i razlozi nalaze se u [reviewed-withdrawals-2026-12-08.json](../production/nana/reviewed-withdrawals-2026-12-08.json). Poslije pregleda fotografija povučena je i zidna kuka (185), jer je proizvod zaklonjen na svim dostupnim slikama. Odabir slika i novi tekstovi primijenjeni su lokalno pomoću [skripta za tekstove i galerije](../production/nana/sql/2026-12-09-copy-and-images.sql). ID-jevi, cijene i zalihe aktivnih proizvoda, istorija narudžbi i izvorne datoteke ostaju sačuvani.
+Aktivno je **56 proizvoda**. Prvobitna povlačenja, naknadni pregled i najnoviji [odabir 22 proizvoda sa slika](../production/nana/withdrawn-from-screenshots-2026-12-09.json) primijenjeni su lokalno. ID-jevi, cijene i zalihe aktivnih proizvoda, istorija narudžbi i izvorne datoteke ostaju sačuvani. Fotografije odabranih proizvoda uklonjene su i iz „Naše priče“.
 
-Za postojeću bazu pri kasnijoj objavi redom primijeniti skripte koji još nisu primijenjeni: dodavanje držača fotografija, dodavanje sitnica, prvobitnih 18 povlačenja, sedam povlačenja nakon pregleda i na kraju `2026-12-09-copy-and-images.sql`. Svi su u `production/nana/sql`. Sam deploy aplikacije ne ažurira postojeći katalog. Završni skript traži svih 78 aktivnih proizvoda i zidnu kuku, prepoznaje stare i nove nazive, a u slučaju nepotpunog podudaranja prekida cijelu transakciju.
+Za postojeću bazu pri kasnijoj objavi redom primijeniti skripte koji još nisu primijenjeni: dodavanje držača fotografija, dodavanje sitnica, prvobitnih 18 povlačenja, sedam povlačenja nakon pregleda, `2026-12-09-copy-and-images.sql` i zatim [2026-12-09-withdraw-screenshots.sql](../production/nana/sql/2026-12-09-withdraw-screenshots.sql). Svi su u `production/nana/sql`. Sam deploy aplikacije ne ažurira postojeći katalog. Skript za tekstove očekuje stanje prije najnovijih 22 povlačenja, pa redoslijed mora biti očuvan. Skripti u slučaju nepotpunog podudaranja prekidaju cijelu transakciju. Završni skript povlačenja može se ponoviti.
 
-Potvrđene mjere nakon povlačenja postoje za 10 aktivnih proizvoda, pet od njih djelimično. Za 68 proizvoda još nedostaju originalni modeli ili potpune specifikacije. Brojke se ne procjenjuju iz slika. Spisak je u [Dimenzije-proizvoda.md](../production/nana/Dimenzije-proizvoda.md).
+Potvrđene mjere nakon povlačenja postoje za osam aktivnih proizvoda, četiri od njih djelimično. Za 48 proizvoda još nedostaju originalni modeli ili potpune specifikacije. Brojke se ne procjenjuju iz slika. Spisak je u [Dimenzije-proizvoda.md](../production/nana/Dimenzije-proizvoda.md).

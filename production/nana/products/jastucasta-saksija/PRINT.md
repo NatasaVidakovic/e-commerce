@@ -1,6 +1,6 @@
 # Jastučasta saksija
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Planter — Karlj00
 Izvor: https://makerworld.com/en/models/1972600-planter

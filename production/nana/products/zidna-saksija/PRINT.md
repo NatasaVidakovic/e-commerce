@@ -1,6 +1,6 @@
 # Zidna saksija
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Arc Textured Wall Planter – Art Deco — nordicreativa
 Izvor: https://makerworld.com/en/models/1266126-arc-textured-wall-planter-art-deco

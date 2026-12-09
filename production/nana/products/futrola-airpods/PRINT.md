@@ -1,6 +1,6 @@
 # Futrola za AirPods Pro 2
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: AirPods Pro 2 Honeycomb Case — random3design
 Izvor: https://makerworld.com/en/models/1931388-airpods-pro-2-honeycomb-case

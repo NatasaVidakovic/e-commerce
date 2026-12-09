@@ -1,6 +1,6 @@
 # Mrežasta čaša
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Mesh Cup – Universal Storage Container — janberrydesign
 Izvor: https://makerworld.com/en/models/1802748-mesh-cup-universal-storage-container

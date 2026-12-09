@@ -1,6 +1,6 @@
 # Instax okvir
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po izričitom odabiru vlasnice na poslatim fotografijama 09.12.2026.
 
 Dizajn: Instax Mini Bubble Frame – All Magnets + Stand — dpappo
 Izvor: https://makerworld.com/en/models/3201572-instax-mini-bubble-frame-all-magnets-stand
