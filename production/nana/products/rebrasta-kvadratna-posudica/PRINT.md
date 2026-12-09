@@ -1,6 +1,6 @@
 # Rebrasta kvadratna posudica
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.
 
 Dizajn: Ultimate Stackable Ribbed Organizer Bowl (Square Edition - V2) | Interlocking & No-Slip — ahmetutkuozkan
 Izvor: https://www.thingiverse.com/thing:7334153

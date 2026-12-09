@@ -1,6 +1,6 @@
 # Origami zvijezda
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.
 
 Dizajn: FoldStar – Origami Look Christmas Star Ornaments — HeyitsSara
 Izvor: https://makerworld.com/en/models/3471972-foldstar-origami-look-christmas-star-ornaments

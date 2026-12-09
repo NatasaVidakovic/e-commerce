@@ -604,10 +604,11 @@ try
             try
             {
                 await services.GetRequiredService<IResponseCacheService>().RemoveCacheByPattern("api/products");
+                await services.GetRequiredService<IResponseCacheService>().RemoveCacheByPattern("api/sitesettings");
             }
             catch (Exception ex)
             {
-                logger.LogWarning(ex, "Catalogue updated; product response cache invalidation was unavailable.");
+                logger.LogWarning(ex, "Catalogue updated; storefront response cache invalidation was unavailable.");
             }
         }
     }

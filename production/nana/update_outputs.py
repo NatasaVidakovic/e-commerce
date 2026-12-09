@@ -183,6 +183,10 @@ if (HERE / 'withdrawn-similar-products-2026-12-09.json').exists():
     doc += ['', '## Vizuelno slični proizvodi · 09.12.2026.', '',
             f"Povučeno je {len(similar)} sličnih modela, uz zadržavanje svjetlijih i lakših alternativa prema postojećim procjenama materijala. Držači za fotografije nisu mijenjani. [Poređenje i zadržani proizvodi](../production/nana/withdrawn-similar-products-2026-12-09.json).", '',
             'Nakon prethodnih povlačenja primijeniti [2026-12-09-withdraw-similar-products.sql](../production/nana/sql/2026-12-09-withdraw-similar-products.sql). Skript izričito štiti kategoriju okvira i držača za slike.']
+if (HERE / 'withdrawn-final-selection-2026-12-09.json').exists():
+    final_selection = json.loads((HERE / 'withdrawn-final-selection-2026-12-09.json').read_text(encoding='utf-8'))
+    doc += ['', '## Dodatno povučeno · 09.12.2026.', '',
+            f"Još {len(final_selection)} proizvoda povučeno je po dodatnom izričitom odabiru vlasnice. [Spisak](../production/nana/withdrawn-final-selection-2026-12-09.json). Svih pet držača za fotografije ostaje sačuvano. Nova revizija automatski se primjenjuje pri objavi API-ja."]
 doc += ['', '## Automatsko usklađivanje pri objavi', '',
         'API automatski primjenjuje novu reviziju ovog kataloga na postojeću Nana prodavnicu, uz očuvane ID-jeve, cijene i zalihe zadržanih proizvoda. Revizija i promjene čuvaju se u jednoj transakciji; pri narednim pokretanjima ista revizija se preskače. Raniji SQL skripti su istorija i ručna alternativa za stariji API. [Postupak i provjere](qa/2026-12-09-production-catalog.md).']
 doc += ['', '## Jezik i fotografije · 09.12.2026.', '',

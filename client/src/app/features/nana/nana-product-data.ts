@@ -38,16 +38,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeSize": "large",
     "homeGallery": true
   },
-  "Rebrasta vaza": {
-    "originalDesign": "Vase (ribbed bulb vase)",
-    "designer": "namu3d",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 6,
-    "homeSize": "large",
-    "homeGallery": true
-  },
   "Japandi set": {
     "originalDesign": "Japandi Deko Set – Kleine Blume",
     "designer": "pascobeck",
@@ -66,41 +56,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "edited-photo",
     "homeOrder": 19,
     "homeSize": "large",
-    "homeGallery": true
-  },
-  "Saksija u obliku mačke": {
-    "originalDesign": "Planter Cat",
-    "designer": "Sevro",
-    "license": "Standard Digital File (lično)",
-    "material": "PETG",
-    "imageKind": "edited-photo",
-    "homeOrder": 35,
-    "homeSize": "medium",
-    "homeGallery": true,
-    "dimensions": {
-      "status": "partial",
-      "scalePercent": 100,
-      "measurements": [
-        {
-          "kind": "openingDiameter",
-          "millimetres": 55
-        },
-        {
-          "kind": "openingDepth",
-          "millimetres": 50
-        }
-      ],
-      "noteKey": "OPENING_ONLY"
-    }
-  },
-  "Okrugla posudica": {
-    "originalDesign": "Bobbly Tray – Parametric (okrugla)",
-    "designer": "josemazcunan",
-    "license": "MakerWorld Exclusive (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 52,
-    "homeSize": "medium",
     "homeGallery": true
   },
   "Svijećnjaci za tanke svijeće": {
@@ -131,16 +86,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "imageKind": "original-photo",
     "homeOrder": 29,
     "homeSize": "medium",
-    "homeGallery": true
-  },
-  "Origami zvijezda": {
-    "originalDesign": "FoldStar – Origami Look Christmas Star Ornaments",
-    "designer": "HeyitsSara",
-    "license": "Standard Digital File (lično)",
-    "material": "PLA",
-    "imageKind": "edited-photo",
-    "homeOrder": 72,
-    "homeSize": "small",
     "homeGallery": true
   },
   "Čipkasta pahulja": {
@@ -310,34 +255,6 @@ export const NANA_PRODUCT_DATA: Readonly<Record<string, NanaProductData>> = {
     "homeOrder": 79,
     "homeSize": "small",
     "homeGallery": false
-  },
-  "Rebrasta kvadratna posudica": {
-    "originalDesign": "Ultimate Stackable Ribbed Organizer Bowl (Square Edition - V2) | Interlocking & No-Slip",
-    "designer": "ahmetutkuozkan",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "material": "PLA",
-    "imageKind": "stl-render",
-    "homeOrder": 58,
-    "homeSize": "small",
-    "homeGallery": true,
-    "dimensions": {
-      "status": "complete",
-      "scalePercent": 100,
-      "measurements": [
-        {
-          "kind": "width",
-          "millimetres": 101.98
-        },
-        {
-          "kind": "depth",
-          "millimetres": 101.98
-        },
-        {
-          "kind": "height",
-          "millimetres": 31.93
-        }
-      ]
-    }
   },
   "Lučni držač za salvete": {
     "originalDesign": "Arch Napkin Holder",

@@ -1,6 +1,6 @@
 # Okrugla posudica
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.
 
 Dizajn: Bobbly Tray – Parametric (okrugla) — josemazcunan
 Izvor: https://makerworld.com/en/models/2894738-bobbly-tray-parametric

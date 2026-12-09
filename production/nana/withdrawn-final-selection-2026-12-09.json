@@ -1,0 +1,32 @@
+[
+  {
+    "id": 106,
+    "name": "Origami zvijezda",
+    "slug": "origami-zvijezde",
+    "primaryImage": "origami-zvijezde-cover.jpg"
+  },
+  {
+    "id": 159,
+    "name": "Rebrasta kvadratna posudica",
+    "slug": "rebrasta-kvadratna-posudica",
+    "primaryImage": "rebrasta-kvadratna-posudica-cover.jpg"
+  },
+  {
+    "id": 98,
+    "name": "Okrugla posudica",
+    "slug": "okrugla-posudica",
+    "primaryImage": "okrugla-posudica-cover.jpg"
+  },
+  {
+    "id": 89,
+    "name": "Rebrasta vaza",
+    "slug": "rebrasta-vaza",
+    "primaryImage": "rebrasta-vaza-cover.jpg"
+  },
+  {
+    "id": 93,
+    "name": "Saksija u obliku mačke",
+    "slug": "macka-saksija",
+    "primaryImage": "macka-saksija-cover.jpg"
+  }
+]

@@ -1,6 +1,6 @@
 # Rebrasta vaza
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.
 
 Dizajn: Vase (ribbed bulb vase) — namu3d
 Izvor: https://makerworld.com/en/models/1655543-vase

@@ -1,6 +1,6 @@
 # Saksija u obliku mačke
 
-Status u prodavnici: aktivan
+Status u prodavnici: povučen — Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.
 
 Dizajn: Planter Cat — Sevro
 Izvor: https://makerworld.com/en/models/1904396-planter-cat

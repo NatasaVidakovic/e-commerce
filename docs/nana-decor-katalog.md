@@ -1,6 +1,6 @@
 # Nana katalog
 
-Ažurirano 09.12.2026. Aktivnih proizvoda: 44. Povučenih zapisa iz prethodne kolekcije: 73.
+Ažurirano 09.12.2026. Aktivnih proizvoda: 39. Povučenih zapisa iz prethodne kolekcije: 78.
 
 Po ispravci vlasnika vraćena je prethodna kolekcija, fotografije i cijene. Povučen je proizvod 158 — Rebrasta klizna kutija. Vlasnik je 27.11.2026. uklonio i figurice bez funkcije (Polarni medvjed, Mali meda, Flusso skulptura, Jelen, Orašar, Meda s kapom, Anđeo svijećnjak); one su arhivirane, ne obrisane. ID-jevi i istorijske reference su sačuvani.
 
@@ -34,23 +34,23 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Zephyr vaza | Povučen | Vaze | 22 | 85 / 5 | [Clockspring](https://www.myminifactory.com/object/3d-print-zephyr-vase-81577) | Nije preuzet |
 | ZARA vaza | Povučen | Vaze | 32 | 139 / 9 | [slimprint](https://makerworld.com/en/models/1906003-japandi-vase-zara-minimalist-wavy-design) | Nije preuzet |
 | Aurelia vaze | Povučen | Vaze | 45 | 263 / 20 | [RetronPrint](https://makerworld.com/en/models/2075596-aurelia-minimalist-scandinavian-vases) | Nije preuzet |
-| Rebrasta vaza | Aktivan | Vaze | 29 | 128 / 11 | [namu3d](https://makerworld.com/en/models/1655543-vase) | Nije preuzet |
+| Rebrasta vaza | Povučen | Vaze | 29 | 128 / 11 | [namu3d](https://makerworld.com/en/models/1655543-vase) | Nije preuzet |
 | Japandi set | Aktivan | Vaze | 35 | 221 / 13 | [pascobeck](https://makerworld.com/en/models/3496927-japandi-decor-set-small-flower) | Nije preuzet |
 | Geometrijske saksije | Aktivan | Saksije | 35 | 210 / 12 | [SchulteGeileTechnik](https://www.thingiverse.com/thing:4591435) | Nije preuzet |
 | Duga rebrasta saksija | Povučen | Saksije | 60 | 434 / 22 | [3dagon](https://makerworld.com/en/models/2128161-stackable-long-modern-planter-organizer-with-lid) | Nije preuzet |
-| Saksija u obliku mačke | Aktivan | Saksije | 25 | 145 / 8 | [Sevro](https://makerworld.com/en/models/1904396-planter-cat) | Nije preuzet |
+| Saksija u obliku mačke | Povučen | Saksije | 25 | 145 / 8 | [Sevro](https://makerworld.com/en/models/1904396-planter-cat) | Nije preuzet |
 | Zidna saksija | Povučen | Zidne saksije | 31 | 221 / 10 | [nordicreativa](https://makerworld.com/en/models/1266126-arc-textured-wall-planter-art-deco) | Nije preuzet |
 | Jastučasta saksija | Povučen | Saksije | 19 | 85 / 5 | [Karlj00](https://makerworld.com/en/models/1972600-planter) | Nije preuzet |
 | Rebrasta zdjela | Povučen | Posudice i pladnjevi | 40 | 284 / 13 | [3dagon](https://makerworld.com/en/models/2016351-a-modern-bowl-for-various-things) | Nije preuzet |
 | Mrežasta zdjela | Povučen | Posudice i pladnjevi | 29 | 107 / 16 | [janberrydesign](https://makerworld.com/en/models/1761983-mesh-bowl-2-0) | Nije preuzet |
-| Okrugla posudica | Aktivan | Posudice i pladnjevi | 15 | 45 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
+| Okrugla posudica | Povučen | Posudice i pladnjevi | 15 | 45 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
 | Posudica srce | Povučen | Posudice i pladnjevi | 15 | 50 / 3 | [josemazcunan](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) | Nije preuzet |
 | Japandi svijećnjaci | Povučen | Svijećnjaci | 25 | 110 / 6 | [3D2K](https://makerworld.com/en/models/1889152-modern-candleholder-japandi-duo) | Nije preuzet |
 | Svijećnjaci za tanke svijeće | Aktivan | Svijećnjaci | 22 | 110 / 7 | [MKB_6040](https://makerworld.com/en/models/1930558-simple-and-modern-candle-stick) | Nije preuzet |
 | Rebrasta jelka s LED svjetlom | Aktivan | Lampe | 49 | 70 / 5 | [LucasAbooo](https://makerworld.com/en/models/796415-modern-christmas-tree-lamp) | Nije preuzet |
 | Japandi jelka | Povučen | Novogodišnji ukrasi | 19 | 25 / 2 | [CaneForgeStudio](https://makerworld.com/en/models/3454676-japandi-christmas-tree) | Nije preuzet |
 | Spiralna jelka | Aktivan | Svijećnjaci | 25 | 60 / 5 | [TheHexArtist](https://makerworld.com/en/models/1973719-minimal-spiral-christmas-tree-led-candle-holder) | Nije preuzet |
-| Origami zvijezda | Aktivan | Novogodišnji ukrasi | 9 | 12 / 1 | [HeyitsSara](https://makerworld.com/en/models/3471972-foldstar-origami-look-christmas-star-ornaments) | Nije preuzet |
+| Origami zvijezda | Povučen | Novogodišnji ukrasi | 9 | 12 / 1 | [HeyitsSara](https://makerworld.com/en/models/3471972-foldstar-origami-look-christmas-star-ornaments) | Nije preuzet |
 | Čipkasta pahulja | Aktivan | Novogodišnji ukrasi | 9 | 18 / 1.8 | [vaclav.klich](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) | Nije preuzet |
 | Zvjezdasta pahulja | Aktivan | Novogodišnji ukrasi | 9 | 18 / 1.8 | [vaclav.klich](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) | Nije preuzet |
 | Orašar | Povučen | Novogodišnji ukrasi | 25 | 31 / 4 | [TheHexArtist](https://makerworld.com/en/models/1989936-minimalist-nutcracker-figurine) | Nije preuzet |
@@ -101,7 +101,7 @@ Za šest novih komada odabrani su zatvoreni STL-ovi koji staju na 220 × 220 mm.
 | Ovalna tacna | Povučen | Posudice i pladnjevi | 17 | 85 / 6 | [wilson05](https://www.thingiverse.com/thing:2333962) | Da |
 | Mjesečeva posudica | Povučen | Posudice i pladnjevi | 15 | 44 / 3.5 | [JohnHopkins](https://www.thingiverse.com/thing:4898859) | Da |
 | Rebrasta klizna kutija | Povučen | Odlaganje | 15 | 53 / 4 | [Wilson_stl](https://www.thingiverse.com/thing:7293642) | Da |
-| Rebrasta kvadratna posudica | Aktivan | Posudice i pladnjevi | 15 | 45 / 3.5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334153) | Da |
+| Rebrasta kvadratna posudica | Povučen | Posudice i pladnjevi | 15 | 45 / 3.5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334153) | Da |
 | Rebrasta okrugla posudica | Povučen | Posudice i pladnjevi | 15 | 39 / 3 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7333543) | Da |
 | Rebrasta cvjetna posudica | Povučen | Posudice i pladnjevi | 15 | 64 / 5 | [ahmetutkuozkan](https://www.thingiverse.com/thing:7334154) | Da |
 | Zidna saksija s pliticom | Povučen | Zidne saksije | 29 | 197 / 6.3 | [nordicreativa](https://makerworld.com/en/models/1690677-wall-mounted-plant-pot-with-removable-drip-tray) | Nije preuzet |
@@ -171,7 +171,7 @@ Svi direktni linkovi za besplatnu štampu, licence i planovi po komadu: [Slatke-
 
 ## Povučeno po odabiru i odobrenom pregledu · 08–09.12.2026.
 
-Povučeno je 60 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
+Povučeno je 65 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija narudžbi; javni katalog, detalji i galerije ih ne prikazuju.
 
 | ID na sajtu | Proizvod |
 |---|---|
@@ -183,14 +183,18 @@ Povučeno je 60 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 86 | Zephyr vaza |
 | 87 | ZARA vaza |
 | 88 | Aurelia vaze |
+| 89 | Rebrasta vaza |
 | 92 | Duga rebrasta saksija |
+| 93 | Saksija u obliku mačke |
 | 94 | Zidna saksija |
 | 95 | Jastučasta saksija |
 | 96 | Rebrasta zdjela |
 | 97 | Mrežasta zdjela |
+| 98 | Okrugla posudica |
 | 99 | Posudica srce |
 | 100 | Japandi svijećnjaci |
 | 104 | Japandi jelka |
+| 106 | Origami zvijezda |
 | 115 | Rebrasta kutija |
 | 116 | Kutija s ladicama |
 | 117 | Stalak za ogrlice |
@@ -213,6 +217,7 @@ Povučeno je 60 odabranih proizvoda. Ostaju sačuvani ID-jevi, slike i istorija 
 | 153 | Ukras s imenom |
 | 156 | Ovalna tacna |
 | 157 | Mjesečeva posudica |
+| 159 | Rebrasta kvadratna posudica |
 | 160 | Rebrasta okrugla posudica |
 | 161 | Rebrasta cvjetna posudica |
 | 162 | Zidna saksija s pliticom |
@@ -257,6 +262,10 @@ Poslije prethodnih povlačenja primijeniti [2026-12-09-withdraw-dark-products.sq
 Povučeno je 5 sličnih modela, uz zadržavanje svjetlijih i lakših alternativa prema postojećim procjenama materijala. Držači za fotografije nisu mijenjani. [Poređenje i zadržani proizvodi](../production/nana/withdrawn-similar-products-2026-12-09.json).
 
 Nakon prethodnih povlačenja primijeniti [2026-12-09-withdraw-similar-products.sql](../production/nana/sql/2026-12-09-withdraw-similar-products.sql). Skript izričito štiti kategoriju okvira i držača za slike.
+
+## Dodatno povučeno · 09.12.2026.
+
+Još 5 proizvoda povučeno je po dodatnom izričitom odabiru vlasnice. [Spisak](../production/nana/withdrawn-final-selection-2026-12-09.json). Svih pet držača za fotografije ostaje sačuvano. Nova revizija automatski se primjenjuje pri objavi API-ja.
 
 ## Automatsko usklađivanje pri objavi
 

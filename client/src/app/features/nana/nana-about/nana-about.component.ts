@@ -21,7 +21,7 @@ export class NanaAboutComponent {
     { image: '/brand/nana/products/decor/mini-vaza-magnet-cover.jpg', name: 'Mini vaza s magnetom', caption: 'Mini vaza', shape: 'tall' },
     { image: '/brand/nana/products/decor/geometrijska-saksija-1.jpg', name: 'Geometrijske saksije', caption: 'Saksije', shape: 'square' },
     { image: '/brand/nana/products/decor/bloom-zdjelica-cover.jpg', name: 'Bloom zdjelica', caption: 'Bloom zdjelica', shape: 'wide' },
-    { image: '/brand/nana/products/decor/macka-saksija-2.jpg', name: 'Saksija u obliku mačke', caption: 'Saksija', shape: 'tall' },
+    { image: '/brand/nana/products/decor/cvjetna-futrola-balzam-cover.jpg', name: 'Cvjetna futrola za balzam', caption: 'Futrola', shape: 'tall' },
     { image: '/brand/nana/products/decor/maca-stalak-telefon-1.jpg', name: 'Stalak za telefon s mačkom', caption: 'Stalak za telefon', shape: 'square' },
     { image: '/brand/nana/products/decor/cvijet-drzac-fotografija-cover.jpg', name: 'Cvijet za fotografije', caption: 'Cvijet', shape: 'wide' },
   ];

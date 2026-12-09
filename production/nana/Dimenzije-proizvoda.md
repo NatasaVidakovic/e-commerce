@@ -7,25 +7,20 @@ Unose se samo potvrđene mjere. Prečnik magneta i format kompatibilne fotografi
 | Proizvod | Potvrđene mjere | Obuhvat | Izvor |
 |---|---|---|---|
 | Cumulis lampa | Širina sjenila: 160 mm; Visina sjenila: 200 mm. Ovo su mjere sjenila. Ukupna visina lampe zavisi od izabranog postolja. | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/2012709-cumulis-table-lamp) |
-| Saksija u obliku mačke | Prečnik otvora za biljku: 55 mm; Dubina otvora za biljku: 50 mm. Ovo su unutrašnje mjere otvora. Spoljašnje mjere saksije još nisu potvrđene. | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/1904396-planter-cat) |
 | Rebrasti organizator za četkice | Širina: 168 mm; Dubina: 93 mm; Visina: 105 mm.  | Spoljašnje mjere | [Specifikacija autora](https://makerworld.com/en/models/1964039-fluted-makeup-brush-organizer-ribbed-rectangle) |
-| Rebrasta kvadratna posudica | Širina: 101.98 mm; Dubina: 101.98 mm; Visina: 31.93 mm.  | Spoljašnje mjere | [STL geometrija](https://www.thingiverse.com/thing:7334153) |
 | Spajalica s mašnom | Širina: 29 mm; Visina: 51 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101345) |
 | Spajalica u obliku šolje kafe | Širina: 19 mm; Visina: 61 mm.  | Djelimično potvrđeno | [Specifikacija autora](https://makerworld.com/en/models/3581786-bow-coffee-cup-paper-clips-cute-planner-clips#profileId-4101380) |
 
-Bez potvrđenih mjera: 38 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
+Bez potvrđenih mjera: 35 proizvoda. Za njih su potrebni originalni STL/3MF fajlovi ili jasna specifikacija autora za izabranu varijantu. Na sajtu je status vidljiv; brojke nisu procijenjene iz fotografija.
 
 | Proizvod | Original za provjeru |
 |---|---|
 | Origami lampica | [origami-lampica](https://makerworld.com/en/models/1871775-table-tealight-lamp-set-2) |
-| Rebrasta vaza | [rebrasta-vaza](https://makerworld.com/en/models/1655543-vase) |
 | Japandi set | [japandi-set](https://makerworld.com/en/models/3496927-japandi-decor-set-small-flower) |
 | Geometrijske saksije | [geometrijska-saksija](https://www.thingiverse.com/thing:4591435) |
-| Okrugla posudica | [okrugla-posudica](https://makerworld.com/en/models/2894738-bobbly-tray-parametric) |
 | Svijećnjaci za tanke svijeće | [svijecnjaci-stapici](https://makerworld.com/en/models/1930558-simple-and-modern-candle-stick) |
 | Rebrasta jelka s LED svjetlom | [rebrasta-jelka](https://makerworld.com/en/models/796415-modern-christmas-tree-lamp) |
 | Spiralna jelka | [spiralna-jelka](https://makerworld.com/en/models/1973719-minimal-spiral-christmas-tree-led-candle-holder) |
-| Origami zvijezda | [origami-zvijezde](https://makerworld.com/en/models/3471972-foldstar-origami-look-christmas-star-ornaments) |
 | Čipkasta pahulja | [cipkasta-pahulja](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) |
 | Zvjezdasta pahulja | [zvjezdasta-pahulja](https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree) |
 | Posudice u obliku lista | [listic-posudice](https://makerworld.com/en/models/1975425-leaf-dishes) |

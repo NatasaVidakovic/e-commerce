@@ -203,7 +203,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -279,9 +279,9 @@
     "imageCount": 2,
     "primaryImage": "macka-saksija-cover.jpg",
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
-    "isActive": true,
+    "suggested": false,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [
       "Mačka saksija"
@@ -380,7 +380,7 @@
     "personalizable": false,
     "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -516,8 +516,8 @@
     "primaryImage": "origami-zvijezde-cover.jpg",
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
-    "isActive": true,
+    "bestSelling": false,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [
@@ -1526,9 +1526,9 @@
     "imageCount": 0,
     "primaryImage": "rebrasta-kvadratna-posudica-cover.jpg",
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
-    "isActive": true,
+    "isActive": false,
     "restoreQuantityInStock": 12,
     "previousNames": [],
     "galleryImages": [

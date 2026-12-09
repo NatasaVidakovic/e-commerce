@@ -803,13 +803,15 @@
     "imageKind": "edited-photo",
     "primaryImage": "rebrasta-vaza-cover.jpg",
     "homeOrder": 6,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "large",
-    "homeGallery": true,
-    "galleryImages": []
+    "homeGallery": false,
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 89
   },
   {
     "name": "Japandi set",
@@ -1039,8 +1041,8 @@
     "slug": "macka-saksija",
     "imageCount": 2,
     "personalizable": false,
-    "suggested": true,
-    "bestSelling": true,
+    "suggested": false,
+    "bestSelling": false,
     "grams": 145.0,
     "hours": 8.0,
     "material": "PETG",
@@ -1086,12 +1088,12 @@
     "imageKind": "edited-photo",
     "primaryImage": "macka-saksija-cover.jpg",
     "homeOrder": 35,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "dimensions": {
       "status": "partial",
       "scalePercent": 100,
@@ -1118,7 +1120,9 @@
     ],
     "galleryImages": [
       "macka-saksija-2.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 93
   },
   {
     "name": "Zidna saksija",
@@ -1463,15 +1467,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "okrugla-posudica-cover.jpg",
     "homeOrder": 52,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "medium",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "okrugla-posudica-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 98
   },
   {
     "name": "Posudica srce",
@@ -1907,7 +1913,7 @@
     "imageCount": 1,
     "personalizable": false,
     "suggested": false,
-    "bestSelling": true,
+    "bestSelling": false,
     "grams": 12.0,
     "hours": 1.0,
     "material": "PLA",
@@ -1953,15 +1959,17 @@
     "imageKind": "edited-photo",
     "primaryImage": "origami-zvijezde-cover.jpg",
     "homeOrder": 72,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true,
+    "homeGallery": false,
     "galleryImages": [
       "origami-zvijezde-1.jpg"
-    ]
+    ],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 106
   },
   {
     "name": "Čipkasta pahulja",
@@ -5326,7 +5334,7 @@
     "slug": "rebrasta-kvadratna-posudica",
     "imageCount": 0,
     "personalizable": false,
-    "suggested": true,
+    "suggested": false,
     "bestSelling": false,
     "grams": 45,
     "hours": 3.5,
@@ -5375,12 +5383,12 @@
       31.93
     ],
     "homeOrder": 58,
-    "isActive": true,
-    "storefrontStatus": "active",
-    "archivalReason": "",
+    "isActive": false,
+    "storefrontStatus": "archived",
+    "archivalReason": "Povučeno po dodatnom izričitom odabiru vlasnice na slikama i linku 09.12.2026.",
     "restoreQuantityInStock": 12,
     "homeSize": "small",
-    "homeGallery": true,
+    "homeGallery": false,
     "dimensions": {
       "status": "complete",
       "scalePercent": 100,
@@ -5411,7 +5419,9 @@
         "checkedOn": "2026-12-08"
       }
     },
-    "galleryImages": []
+    "galleryImages": [],
+    "withdrawnOn": "2026-12-09",
+    "withdrawnStorefrontId": 159
   },
   {
     "name": "Rebrasta okrugla posudica",
